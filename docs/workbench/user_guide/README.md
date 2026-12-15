@@ -21,7 +21,7 @@ Test the built-in strategy with fast averages of 8, 10 and 12 bars. Keep the slo
 
 ## 1. Download the data
 
-**[Download the one-minute CSV ↓](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv)**
+**[Download the one-minute CSV ↓](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/data/rb99_SHFE_import.csv)**
 
 Save `rb99_SHFE_import.csv` in your Downloads folder. The file contains 427,664 one-minute bars for rb99.SHFE and is about 43 MB.
 
@@ -32,7 +32,7 @@ The first row is 2 Jan 2018 at 09:00 and the last is 30 Mar 2023 at 22:59, both 
 
 If your browser opens a page of text, save the file with the `.csv` extension. If you inspect the data in a spreadsheet, close it without saving to preserve the timestamp format.
 
-[CSV format and data source](../examples/README.md#read-the-csv-format)
+[CSV format and data source](../data/README.md#read-the-csv-format)
 
 </details>
 

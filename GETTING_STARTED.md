@@ -10,7 +10,7 @@ Use this community to find product information, follow updates, and get help wit
 2. [Import the CSV](docs/workbench/user_guide/README.md#3-import-the-minute-bars) and [run your first backtest](docs/workbench/user_guide/README.md#4-run-the-baseline).
 3. [Read the report](docs/workbench/user_guide/README.md#5-read-the-report), [compare three settings](docs/workbench/user_guide/README.md#6-compare-three-settings) and [open a second report](docs/workbench/user_guide/README.md#7-open-a-second-report).
 
-The desktop preview is [available by invitation](docs/workbench/README.md#early-access). The [CSV reference](docs/workbench/examples/README.md) is public.
+The desktop preview is [available by invitation](docs/workbench/README.md#early-access). The [Historical Market Data](docs/workbench/data/README.md) page is public.
 
 ## Start with Darwin
 

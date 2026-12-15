@@ -1,12 +1,12 @@
 <sub>[← Quanta Workbench Community](../README.md)</sub>
 
-# CSV reference
+# Historical Market Data
 
 Use the sample for your first backtest. If you have your own prices, [check the required columns](#read-the-csv-format) before importing.
 
 ## Download the data
 
-**[Download the one-minute CSV ↓](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv)**
+**[Download the one-minute CSV ↓](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/data/rb99_SHFE_import.csv)**
 
 | File | rb99_SHFE_import.csv |
 | --- | --- |
@@ -63,7 +63,7 @@ The import file omits that row. All other rows are unchanged. We did not estimat
 
 The original contains 427,665 rows. Keep it for reference only.
 
-- [Original source file](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE.csv)
+- [Original source file](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/data/rb99_SHFE.csv)
 - [SHA-256 checksums for both files](../SHA256SUMS)
 
 </details>

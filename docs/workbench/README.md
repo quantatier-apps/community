@@ -18,8 +18,8 @@ How much does a change to one moving average affect trading costs and drawdown? 
 
 | Your task | Where to begin |
 | --- | --- |
-| Try the example | [Download the one-minute CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) for 427,664 bars of rb99.SHFE. |
-| Bring your own prices | [Check the CSV format](examples/README.md#read-the-csv-format) before you import. |
+| Try the example | [Download the one-minute CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/data/rb99_SHFE_import.csv) for 427,664 bars of rb99.SHFE. |
+| Bring your own prices | [Check the CSV format](data/README.md#read-the-csv-format) before you import. |
 | Test a strategy | [Run a first backtest](user_guide/README.md#4-run-the-baseline) with the example settings. |
 | Review the trade-offs | [Compare three settings](user_guide/README.md#6-compare-three-settings) on the same period. |
 
