@@ -4,9 +4,11 @@
 
 Edit a Python strategy, inspect historical prices and run a backtest in one local workspace.
 
-> **[Request an invitation](#early-access)** to try the desktop app. There is no public installer yet. The first Community version focuses on offline research and includes no broker gateway.
+**[User Guide](user_guide/README.md)** · Follow the steps from installation and CSV import to your first backtest and parameter comparison.
 
-**[User Guide](user_guide/README.md)** · [Download minute data](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) · [CSV format and source](examples/README.md)
+[Download minute data](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) · [CSV format and source](examples/README.md)
+
+> **[Request an invitation](#early-access)** to try the desktop app. There is no public installer yet. The first Community version focuses on offline research and includes no broker gateway.
 
 [Workspace](#start-with-a-question) · [Team review](#share-results-for-review) · [Feedback](#questions-and-feedback) · [Credits](#design-and-credits)
 
