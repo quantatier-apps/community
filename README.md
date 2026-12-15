@@ -32,15 +32,13 @@ This community is a place to learn about the products, ask questions, share idea
 
 **[Request an invitation](docs/workbench/README.md#early-access)** to try the desktop app. There is no public Workbench installer yet.
 
-**[Download the RB sample CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb2505_synthetic_1m.csv)** · [Follow the import and backtest guide](docs/workbench/examples/README.md)
+**[Download one-minute prices for import](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv)** · [CSV format and backtest guide](docs/workbench/examples/README.md)
 
-Explore 1,920 synthetic one-minute bars in a spreadsheet, or use the desktop preview to see how a change in slippage affects the same 45 simulated fills. The first Community version focuses on offline research and includes no broker gateway.
-
-Why did two buys leave the strategy just one contract long? [Follow the trades](docs/workbench/check_a_backtest.md#daily-example) or [trace a 91-day drawdown](docs/workbench/check_a_backtest.md#hourly-example) in a browser or spreadsheet. Both examples use synthetic data.
+Use 427,664 one-minute bars for `rb99.SHFE` to learn the file format. In the desktop preview, import the data and run a strategy locally. The first Community version supports offline research without a broker gateway.
 
 [![Quanta Workbench Community desktop preview by xiang chen](docs/workbench/welcome.png)](docs/workbench/README.md)
 
-[Explore the desktop](docs/workbench/README.md) · [Check a backtest](docs/workbench/check_a_backtest.md) · [Give feedback](SUPPORT.md#workbench-preview) · [Credits and terms](docs/workbench/README.md#design-and-credits)
+[Explore the desktop](docs/workbench/README.md) · [Import your own CSV](docs/workbench/examples/README.md#read-the-csv-format) · [Give feedback](SUPPORT.md#workbench-preview) · [Credits and terms](docs/workbench/README.md#design-and-credits)
 
 ### [Darwin](DOWNLOADS.md#darwin)
 
@@ -75,7 +73,7 @@ Available features and workflows depend on the product version and configuration
 
 ### Start with Workbench
 
-[Follow two buys in the daily example](docs/workbench/check_a_backtest.md#daily-example) and explain why the strategy finished the day with just one long contract.
+[Walk through a first backtest](docs/workbench/examples/README.md) from the CSV header to a report you generate on your computer.
 
 ### Start with Darwin
 

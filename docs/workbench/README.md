@@ -2,64 +2,28 @@
 
 **Desktop research workspace** · Designed and developed by **xiang chen** · Quantatier
 
-Edit a Python strategy, inspect historical prices and trace a backtest from the equity curve to individual trades in one local workspace.
+Edit a Python strategy, inspect historical prices and run a backtest in one local workspace.
 
-> **[Request an invitation](#early-access)** to try the desktop app. There is no public installer yet. The first Community version focuses on offline research and includes no broker gateway. All prices and trades shown here are synthetic.
+> **[Request an invitation](#early-access)** to try the desktop app. There is no public installer yet. The first Community version focuses on offline research and includes no broker gateway.
 
-**[Download the RB sample CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb2505_synthetic_1m.csv)** · [Import and backtest guide](examples/README.md) · [Check results in a spreadsheet](check_a_backtest.md)
+**[Download the one-minute CSV for import](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv)** · [CSV format and backtest guide](examples/README.md) · [Data source and original file](examples/README.md#download-the-data)
 
-[Workspace](#start-with-a-question) · [Data](#check-the-inputs) · [Drawdown](#read-the-drawdown) · [Trades](#follow-a-position-reversal) · [Team review](#share-results-for-review) · [Feedback](#questions-and-feedback) · [Credits](#design-and-credits)
+[Workspace](#start-with-a-question) · [Team review](#share-results-for-review) · [Feedback](#questions-and-feedback) · [Credits](#design-and-credits)
 
 [![Quanta Workbench desktop with a strategy explorer, four research tasks and a terminal.](welcome.png)](welcome.png)
 
-*The Welcome screen comes from a development build. The data, report and trade screenshots below come from earlier desktop tests. Controls may differ.*
+*Welcome screen from the desktop development build.*
 
 ## Start with a question
 
 | Research question | In the desktop workspace |
 | --- | --- |
-| What triggers a trade? | Use **Explore Strategies** to open a strategy, or **Develop a Strategy** to write one. |
-| Which prices will the strategy see? | Open **Import Market Data** to inspect a CSV before testing. |
-| How much does slippage cost? | [Run the RB example twice](examples/README.md). Compare the same 45 simulated fills at two slippage settings. |
-| How long did a loss last? | Open **Run a Backtest** and compare the equity curve with the drawdown. |
+| What triggers a trade? | Open an existing strategy with **Explore Strategies** or write one with **Develop a Strategy**. |
+| How should I prepare my prices? | Check the [CSV columns](examples/README.md#read-the-csv-format), then open **Import Market Data** and choose **View CSV**. |
+| How do I run my first test? | [Import the one-minute history](examples/README.md#import-the-csv) and choose **Backtest With These Bars**. |
+| How sensitive is my strategy to costs? | [Run the backtest](examples/README.md#run-the-backtest), change just the slippage assumption and compare your reports. |
 
-The RB tutorial uses one-minute bars. The screenshots below use two separate datasets. Start with the [hourly report](check_a_backtest.md#hourly-example) to check a drawdown or the [daily trade log](check_a_backtest.md#daily-example) to reconstruct a position.
-
-## Check the inputs
-
-**Hourly example · SYNTH.SHFE**
-
-The file contains eight hourly observations per weekday. Across 522 sessions, the log flags 521 gaps between sessions. For this synthetic schedule those gaps are expected. With your own data, check the trading calendar before treating a gap as a missing observation.
-
-[![Data Manager showing 4,176 synthetic hourly bars and the gap count.](import.png)](import.png)
-
-In **Data Manager**, check the instrument, time zone and interval. **Backtest With These Bars** carries the selection into the backtest.
-
-## Read the drawdown
-
-**How long did it take to recover?** Equity peaked on 5 August 2025, reached its lowest point in that drawdown on 25 September and regained the previous peak on 4 November. That took **91 calendar days**.
-
-*We selected this synthetic example for its rising curve to illustrate the report. It does not represent live returns or expected performance.*
-
-[![Simulated hourly backtest with the largest drawdown marked on the equity curve, monthly returns and costs.](equity.png)](equity.png)
-
-| Hourly bars | Sessions | Simulated fills | Maximum drawdown |
-| ---: | ---: | ---: | ---: |
-| 4,176 | 522 | 389 | −4.425% |
-
-[Verify the three dates and balances](check_a_backtest.md#hourly-example) · [Open the hourly run’s daily ledger](samples/hourly/ledger.csv)
-
-## Follow a position reversal
-
-**Daily example · AUDIT.SHFE**
-
-A separate test uses 265 daily bars and produces 19 simulated fills. On 2 July 2025 the strategy bought twice at 104.89. Why did it finish the day holding just one contract?
-
-[![Trades showing two simulated buys at 104.89 with different offsets, CLOSE and OPEN.](trades.png)](trades.png)
-
-Read the rows from the bottom up. Fill 2 closed the short. Fill 3 opened a long. The position moved from **one short → flat → one long**.
-
-[Reconstruct the position](check_a_backtest.md#daily-example) · [Open the 19 simulated fills](samples/daily/fills.csv)
+The walkthrough uses **427,664 one-minute bars** from `rb99.SHFE`. The import file excludes one invalid row. The [guide](examples/README.md#download-the-data) explains the exclusion and links to the unchanged source file.
 
 ## Share results for review
 
@@ -81,11 +45,11 @@ Please keep your strategy code, market data and account details private.
 
 ## Questions and feedback
 
-Could you explain the two buys using the CSV files alone? If a field or a step was unclear, tell us where you got stuck.
+Did you get from the CSV header to your first report? If a step was unclear, tell us where you got stuck.
 
 [Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) · [Report a documentation or sample issue](../../SUPPORT.md#workbench-preview) · [Follow announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements)
 
-Use the public samples only. Keep personal information, trading accounts, proprietary strategies and licensed data private.
+Please keep personal information, account details, private strategies and restricted data out of public discussions.
 
 ## Design and credits
 

@@ -1,59 +1,77 @@
-# Your first CSV backtest
+# Import one-minute prices and run a backtest
 
-**Quanta Workbench Community** · [Download the RB sample CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb2505_synthetic_1m.csv) · [Preview the rows](rb2505_synthetic_1m.csv)
+[Quanta Workbench Community](../README.md) · [Download the CSV for import](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) · [Request desktop access](../README.md#early-access)
 
-How much would an extra half point of slippage cost over 45 one-contract fills? Use this exercise to check your answer against the backtest report.
+Use the same file to learn the CSV format and run a strategy on your own computer. You can inspect the data without Workbench. To run the backtest, you need the desktop preview. You can work offline without a broker connection.
 
-The file contains **synthetic prices** created for this tutorial. The RB label is illustrative. The prices and schedule do not represent historical exchange data. You can inspect the CSV in a spreadsheet without installing anything. The desktop steps require [preview access](../README.md#early-access) and work offline without a broker account or gateway.
+## Download the data
 
-## Check the file
+**Use [rb99_SHFE_import.csv](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) for the walkthrough.** It contains 427,664 one-minute bars for `rb99.SHFE` from 2 January 2018 through 30 March 2023. The download is about 43 MB. If your browser shows text, save the file with the `.csv` extension.
 
-The first close is **3,509.00** and the last is **3,698.40**. Excluding the header, there are **1,920 rows** from 2 January through 14 February 2025. Each of the 32 weekdays contains one hour of data, from 09:00 through 09:59 UTC.
+<details>
+<summary>Original file and the one excluded row</summary>
 
-Expect **31 gaps** between those 32 blocks. Each block contains 60 consecutive minutes. Leave the gaps in place for this exercise.
+[Download the original rb99_SHFE.csv](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE.csv) for reference. It contains 427,665 data rows. The source file comes from the June 2023 vn.py Gplearn course materials. We use the supplied series label `rb99`. The file does not specify how contracts were combined or rolled.
+
+Workbench rejects the original file at line 132,198, counting the header. At `2019-08-06 09:01:00`, the close of `3652.9742` falls below the low of `3653.3159`. The import copy omits that single row. Every other row is unchanged. We did not estimate a replacement price or fill in the missing minute.
+
+[SHA-256 checksums for both files](../SHA256SUMS)
+
+</details>
+
+## Read the CSV format
+
+The header and first data row look like this.
+
+```csv
+symbol,exchange,datetime,open,high,low,close,volume,turnover,open_interest
+rb99,SHFE,2018-01-02 09:00:00,3789.7143,3797.8226,3785.4944,3788.1972,81382.0,3090731500.0,2922040.0
+```
+
+| Columns | What to put in your own file |
+| --- | --- |
+| `datetime` | Required. Use `YYYY-MM-DD HH:MM:SS` in the source time zone. |
+| `open`, `high`, `low`, `close` | Required. Open and close must fall within the low–high range. |
+| `volume` | Required. Use a nonnegative number. |
+| `turnover`, `open_interest` | Optional. Omitted columns are stored as zero. |
+| `symbol`, `exchange` | Optional in the file. If present, match the import form exactly, including case. |
+
+Save a comma-separated UTF-8 file with one instrument, exchange and interval per file. Keep timestamps unique and in ascending order. You can also choose **Download CSV Template** in the import dialog.
 
 ## Import the CSV
 
-1. Open **Data Manager → Import CSV → Choose CSV…** and select `rb2505_synthetic_1m.csv`.
-2. Check the preview and enter the values below. Use a dedicated symbol because importing matching bars overwrites them.
+1. On the Welcome screen, open **Import Market Data**. In **Data Manager**, choose **View CSV** to inspect the header and first 50 rows.
+2. Choose **Import CSV → Choose CSV…** and select `rb99_SHFE_import.csv`.
+3. Use these settings for this file. For your own CSV, use the time zone in which its timestamps were recorded.
 
    | Field | Value |
    | --- | --- |
-   | Symbol | `RBDEMO` |
+   | Symbol | `rb99` (lowercase) |
    | Exchange | `SHFE` |
    | Interval | `1 minute` |
-   | Source time zone | `UTC` |
+   | Source time zone | `Asia/Shanghai` |
 
-3. Select **Import**. Confirm that 1,920 bars were imported, then choose **Backtest With These Bars**.
+4. Check whether you already have this series in **Data Inventory**. Importing replaces matching bars. Choose **Import** and check that the import count is **427,664**.
+5. Select **Backtest With These Bars**. Workbench carries the instrument, interval and date range into the backtest.
+
+The first timestamp is `2018-01-02 09:00:00` and the last is `2023-03-30 22:59:00` in the source time zone. Local display times can differ. A gap warning counts intervals longer than a minute, including breaks between sessions. Check the trading calendar and source coverage before deciding that a bar is missing.
 
 ## Run the backtest
 
-Check these fields in **Run setup**. The example uses a 10-bar moving average and a 20-bar moving average.
+In **Run setup**, select **DoubleMaStrategy**. Use the following example settings for a first run. The costs and contract settings are assumptions for the exercise.
 
 | Field | Value |
 | --- | --- |
-| Strategy | `DoubleMaStrategy` |
-| Contract | `RBDEMO.SHFE` |
+| Contract | `rb99.SHFE` |
 | Interval | `1 minute` |
-| From / To | `2025-01-02` / `2025-02-14` |
+| From / To | `2018-01-02` / `2023-03-30` |
 | Commission rate | `0.0001` (0.01%) |
-| Slippage | `0.5` |
+| Slippage | `1` |
 | Contract size | `10` |
 | Price tick | `1` |
 | Initial capital | `1000000` |
-| Strategy parameters (JSON) | `{"fast_window": 10, "slow_window": 20}` |
+| Strategy parameters (JSON) | `{"fast_window":10,"slow_window":20}` |
 
-Choose **Run Backtest**. Record **Simulated fills** and **Ending equity**. Then change only **Slippage** to `1` and run again.
+Select **Run Backtest**. When the run finishes, review the equity curve and drawdown in your local report. Choose **Trades** to inspect individual simulated executions. To explore how transaction costs affect this strategy, change only **Slippage**, run it again and compare the two reports.
 
-## Check the difference
-
-| Slippage | Simulated fills | Ending equity |
-| ---: | ---: | ---: |
-| 0.5 | 45 | 1,009,629.03 |
-| 1.0 | 45 | 1,009,404.03 |
-
-The second run ends **225.00 lower**. Each fill is for one contract, so the extra cost is `45 × (1.0 − 0.5) × 10 = 225`. Use **Download trades** to check the quantities. With a different strategy, add up the traded quantities before applying the same calculation.
-
-These are reference results from an offline development run using UTC. If your figures differ, check the bar count, date range, time zone and strategy settings first. The figures illustrate simulated costs and do not predict investment returns.
-
-[Workbench overview](../README.md) · [Daily and hourly examples](../check_a_backtest.md) · [File checksums](../SHA256SUMS) · [Report a problem](../../../SUPPORT.md#workbench-preview)
+[Workbench overview](../README.md) · [Ask for help](../../../SUPPORT.md#workbench-preview)

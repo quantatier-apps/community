@@ -1,22 +1,23 @@
 ---
 name: Workbench preview feedback
-about: Flag an unclear step, a broken link or a mismatch in the synthetic examples
+about: Report a broken link, an unclear step or a CSV import problem
 title: "[Workbench preview] "
 ---
 
 ## Where did you get stuck?
 
-Page and section, or public sample file and date:
+Which page, step or file were you using?
 
 - [ ] Desktop walkthrough
-- [ ] Daily example — position reversal
-- [ ] Hourly example — drawdown
+- [ ] One-minute CSV download or format
+- [ ] Import into Data Manager
+- [ ] Backtest setup
 - [ ] Other documentation or link
 
 ## What did you expect to find?
 
 ## What did you see instead?
 
-For a calculation, include the tool you used, the first differing date or fill ID, and the two values. For a suggestion, describe the decision you were trying to make.
+If an import failed, include the error and the time zone you selected. For the public example, mention which CSV you chose.
 
-This is a public discussion. Use only the supplied synthetic data. Do not include account information, credentials, private strategies, personal details or licensed market data.
+Issues are public. Please omit private data, account information, credentials and strategy code.

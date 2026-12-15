@@ -4,9 +4,9 @@ Choose the channel that best matches your question so others can find and follow
 
 ## Workbench preview
 
-For a question about the [desktop walkthrough](docs/workbench/README.md) or [synthetic examples](docs/workbench/check_a_backtest.md), use [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
+For questions about the [desktop walkthrough](docs/workbench/README.md) or [one-minute CSV guide](docs/workbench/examples/README.md), use [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
 
-For a broken link, an unclear step or a calculation that does not match, [choose **Workbench preview feedback**](https://github.com/quantatier-apps/community/issues/new/choose). Name the page, the example and the first date or fill where the result differs. No installation or product version is required. Use only the public sample data.
+For a broken link or an import problem, [choose **Workbench preview feedback**](https://github.com/quantatier-apps/community/issues/new/choose). Name the file, step and error message. If you used your own file, share only the column names and remove any private information.
 
 ## Ask a usage question
 

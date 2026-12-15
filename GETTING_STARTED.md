@@ -4,11 +4,9 @@ Use this community to find product information, follow updates, and get help wit
 
 ## Start with Quanta Workbench
 
-Start with the [RB example](docs/workbench/examples/README.md). The first Community version supports offline research without a broker gateway. There is no public Workbench installer yet.
-
-1. [Download the CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb2505_synthetic_1m.csv) and open it in a spreadsheet. Look for 32 groups of 60 one-minute bars.
-2. If you have the desktop preview, [import the file and run two backtests](docs/workbench/examples/README.md#import-the-csv). Change only slippage and compare the ending balances.
-3. For a spreadsheet-only exercise, [trace two buys](docs/workbench/check_a_backtest.md#daily-example) or [calculate the recovery period](docs/workbench/check_a_backtest.md#hourly-example) using the separate daily and hourly samples.
+1. [Download the one-minute CSV for import](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) and compare the header with the [CSV format](docs/workbench/examples/README.md#read-the-csv-format).
+2. In the desktop preview, [import the file](docs/workbench/examples/README.md#import-the-csv) using `rb99`, `SHFE`, `1 minute` and `Asia/Shanghai`.
+3. Choose **Backtest With These Bars** and [run a strategy](docs/workbench/examples/README.md#run-the-backtest). Review the report on your own computer.
 
 To try the desktop app, [request a Workbench invitation](docs/workbench/README.md#early-access).
 
