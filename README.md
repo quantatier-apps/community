@@ -32,6 +32,10 @@ This community is a place to learn about the products, ask questions, share idea
 
 **[Request an invitation](docs/workbench/README.md#early-access)** to try the desktop app. There is no public Workbench installer yet.
 
+**[Download the RB sample CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb2505_synthetic_1m.csv)** · [Follow the import and backtest guide](docs/workbench/examples/README.md)
+
+Explore 1,920 synthetic one-minute bars in a spreadsheet, or use the desktop preview to see how a change in slippage affects the same 45 simulated fills. The first Community version focuses on offline research and includes no broker gateway.
+
 Why did two buys leave the strategy just one contract long? [Follow the trades](docs/workbench/check_a_backtest.md#daily-example) or [trace a 91-day drawdown](docs/workbench/check_a_backtest.md#hourly-example) in a browser or spreadsheet. Both examples use synthetic data.
 
 [![Quanta Workbench Community desktop preview by xiang chen](docs/workbench/welcome.png)](docs/workbench/README.md)

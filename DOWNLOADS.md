@@ -2,9 +2,11 @@
 
 ## Workbench
 
-**[Request a Workbench invitation](docs/workbench/README.md#early-access)** to try the desktop app. There is no public Workbench installer. The downloads below are for Darwin.
+**[Download the RB sample CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb2505_synthetic_1m.csv)** · [Preview the data](docs/workbench/examples/rb2505_synthetic_1m.csv) · [Import instructions](docs/workbench/examples/README.md)
 
-You can explore the [Workbench walkthrough](docs/workbench/README.md) and [synthetic CSV files](docs/workbench/check_a_backtest.md) without installing anything.
+The CSV contains 1,920 synthetic one-minute bars. You can also [check the daily and hourly examples](docs/workbench/check_a_backtest.md) in a spreadsheet.
+
+**[Request a Workbench invitation](docs/workbench/README.md#early-access)** to try the desktop app. There is no public Workbench installer. The first Community version covers offline research without a broker gateway. The installers below are for Darwin.
 
 ## [Darwin](https://github.com/quantatier-apps/community/releases/download/darwin-v0.21.5/quantadarwin_client_0.21.5_macos_arm64.dmg)
 

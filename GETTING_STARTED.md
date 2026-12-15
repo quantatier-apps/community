@@ -4,11 +4,11 @@ Use this community to find product information, follow updates, and get help wit
 
 ## Start with Quanta Workbench
 
-The [Workbench guide](docs/workbench/README.md) is a documentation preview. There is no public installer yet. You can check these synthetic examples without running the app.
+Start with the [RB example](docs/workbench/examples/README.md). The first Community version supports offline research without a broker gateway. There is no public Workbench installer yet.
 
-1. [Open the sample files](docs/workbench/check_a_backtest.md). Choose the daily example for a position reversal or the hourly example for a drawdown.
-2. [Trace two buys](docs/workbench/check_a_backtest.md#daily-example) or [calculate the recovery period](docs/workbench/check_a_backtest.md#hourly-example) in a spreadsheet.
-3. [Compare with the screenshots](docs/workbench/README.md#read-the-drawdown) or [send feedback](SUPPORT.md#workbench-preview).
+1. [Download the CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb2505_synthetic_1m.csv) and open it in a spreadsheet. Look for 32 groups of 60 one-minute bars.
+2. If you have the desktop preview, [import the file and run two backtests](docs/workbench/examples/README.md#import-the-csv). Change only slippage and compare the ending balances.
+3. For a spreadsheet-only exercise, [trace two buys](docs/workbench/check_a_backtest.md#daily-example) or [calculate the recovery period](docs/workbench/check_a_backtest.md#hourly-example) using the separate daily and hourly samples.
 
 To try the desktop app, [request a Workbench invitation](docs/workbench/README.md#early-access).
 

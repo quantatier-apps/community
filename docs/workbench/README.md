@@ -4,7 +4,9 @@
 
 Edit a Python strategy, inspect historical prices and trace a backtest from the equity curve to individual trades in one local workspace.
 
-> **[Request an invitation](#early-access)** to try the desktop app. There is no public installer yet. You can [check the sample results](check_a_backtest.md) in a browser or spreadsheet. All prices and trades here are synthetic.
+> **[Request an invitation](#early-access)** to try the desktop app. There is no public installer yet. The first Community version focuses on offline research and includes no broker gateway. All prices and trades shown here are synthetic.
+
+**[Download the RB sample CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb2505_synthetic_1m.csv)** · [Import and backtest guide](examples/README.md) · [Check results in a spreadsheet](check_a_backtest.md)
 
 [Workspace](#start-with-a-question) · [Data](#check-the-inputs) · [Drawdown](#read-the-drawdown) · [Trades](#follow-a-position-reversal) · [Team review](#share-results-for-review) · [Feedback](#questions-and-feedback) · [Credits](#design-and-credits)
 
@@ -18,9 +20,10 @@ Edit a Python strategy, inspect historical prices and trace a backtest from the 
 | --- | --- |
 | What triggers a trade? | Use **Explore Strategies** to open a strategy, or **Develop a Strategy** to write one. |
 | Which prices will the strategy see? | Open **Import Market Data** to inspect a CSV before testing. |
+| How much does slippage cost? | [Run the RB example twice](examples/README.md). Compare the same 45 simulated fills at two slippage settings. |
 | How long did a loss last? | Open **Run a Backtest** and compare the equity curve with the drawdown. |
 
-The following two examples use different datasets. Start with the [hourly report](check_a_backtest.md#hourly-example) to check a drawdown or the [daily trade log](check_a_backtest.md#daily-example) to reconstruct a position.
+The RB tutorial uses one-minute bars. The screenshots below use two separate datasets. Start with the [hourly report](check_a_backtest.md#hourly-example) to check a drawdown or the [daily trade log](check_a_backtest.md#daily-example) to reconstruct a position.
 
 ## Check the inputs
 
