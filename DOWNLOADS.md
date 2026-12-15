@@ -1,8 +1,12 @@
-# Darwin downloads
+# Downloads
 
-For **Apple Silicon Macs running macOS 15 or later**.
+## Workbench
+
+**Documentation preview only.** There is no public Workbench installer. The downloads below are for Darwin. The [Workbench walkthrough](docs/workbench/README.md) and [synthetic CSV files](docs/workbench/check_a_backtest.md) are available without installation.
 
 ## [Darwin](https://github.com/quantatier-apps/community/releases/download/darwin-v0.21.5/quantadarwin_client_0.21.5_macos_arm64.dmg)
+
+For **Apple Silicon Macs running macOS 15 or later**.
 
 Desktop application · 0.21.5 · DMG · [SHA-256](https://github.com/quantatier-apps/community/releases/download/darwin-v0.21.5/quantadarwin_client_0.21.5_macos_arm64.dmg.sha256) · [Release notes](https://github.com/quantatier-apps/community/releases/tag/darwin-v0.21.5)
 

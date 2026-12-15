@@ -4,7 +4,7 @@
 
 Tools for quantitative research and strategy workflows
 
-<a href="#darwin"><img src="./assets/quantatier-badge-darwin-compact.png" width="66" height="26" alt="Darwin"></a>&#8201;&#8201;<a href="#cloud"><img src="./assets/quantatier-badge-cloud-compact.png" width="62" height="26" alt="Cloud"></a>&#8201;&#8201;<a href="https://github.com/quantatier-apps/community/discussions"><img src="./assets/quantatier-badge-community-compact.png" width="96" height="26" alt="Community"></a>
+<a href="docs/workbench/README.md"><img src="./assets/quantatier_badge_workbench.png" width="94" height="26" alt="Workbench"></a>&#8201;&#8201;<a href="#darwin"><img src="./assets/quantatier-badge-darwin-compact.png" width="66" height="26" alt="Darwin"></a>&#8201;&#8201;<a href="#cloud"><img src="./assets/quantatier-badge-cloud-compact.png" width="62" height="26" alt="Cloud"></a>&#8201;&#8201;<a href="https://github.com/quantatier-apps/community/discussions"><img src="./assets/quantatier-badge-community-compact.png" width="96" height="26" alt="Community"></a>
 
 <sub><a href="GETTING_STARTED.md">Getting Started</a>&#8201;·&#8201;<a href="DOWNLOADS.md">Downloads</a>&#8201;·&#8201;<a href="https://github.com/quantatier-apps/community/discussions/categories/announcements">Updates</a>&#8201;·&#8201;<a href="https://github.com/quantatier-apps/community/issues/new/choose">Report&#160;an&#160;Issue</a></sub>
 
@@ -14,7 +14,7 @@ Tools for quantitative research and strategy workflows
 
 ## About Quantatier
 
-Quantatier develops tools for quantitative strategy research and workflows. **Darwin** provides desktop tools for historical backtesting and market-data management. **Cloud** provides strategy version management, backtest task coordination, and report analysis.
+Quantatier develops tools for quantitative strategy research and workflows. **Workbench** combines local strategy editing, data checks and backtesting in one desktop workspace. **Darwin** provides desktop tools for historical backtesting and market-data management. **Cloud** provides strategy version management, backtest task coordination, and report analysis.
 
 This community is a place to learn about the products, ask questions, share ideas, and follow updates.
 
@@ -22,11 +22,21 @@ This community is a place to learn about the products, ask questions, share idea
 
 | Guide | What you will find |
 | --- | --- |
-| [Getting Started](GETTING_STARTED.md) | Product guides and where to begin with Darwin or Cloud. |
+| [Getting Started](GETTING_STARTED.md) | Product guides and where to begin with Workbench, Darwin or Cloud. |
 | [Support](SUPPORT.md) | Where to ask a question, report a problem, and include useful details. |
 | [Contributing](CONTRIBUTING.md) | How to participate in discussions and improve the public documentation. |
 
 ## Products
+
+### [Quanta Workbench Community](docs/workbench/README.md)
+
+**Documentation preview** · No public Workbench installer yet.
+
+Inspect a simulated trade or trace a drawdown using the sample CSVs. You can check both examples in a browser or spreadsheet.
+
+[![Quanta Workbench Community desktop preview by xiang chen](docs/workbench/welcome.png)](docs/workbench/README.md)
+
+[Explore the desktop](docs/workbench/README.md) · [Check a backtest](docs/workbench/check_a_backtest.md) · [Give feedback](SUPPORT.md#workbench-preview) · [Credits and terms](docs/workbench/README.md#design-and-credits)
 
 ### [Darwin](DOWNLOADS.md#darwin)
 
@@ -59,11 +69,17 @@ Available features and workflows depend on the product version and configuration
 
 ## Getting Started
 
+### Start with Workbench
+
+[Follow two buys in the daily example](docs/workbench/check_a_backtest.md#daily-example) and explain why the strategy finished the day with just one long contract.
+
 ### Start with Darwin
 
 Use [Getting Started](GETTING_STARTED.md) to choose an app guide. Follow the installation and setup instructions supplied with your distribution, then use the guide for that app's workflow and requirements.
 
 ## Updates and Releases
+
+[Workbench availability](DOWNLOADS.md#workbench) · [Preview questions](SUPPORT.md#workbench-preview)
 
 See [Darwin](DOWNLOADS.md#darwin) for the desktop installer and [Backtest Pro](DOWNLOADS.md#backtest-pro) for the optional app package. Browse version history in [GitHub Releases](https://github.com/quantatier-apps/community/releases).
 

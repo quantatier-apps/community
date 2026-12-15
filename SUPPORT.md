@@ -2,11 +2,17 @@
 
 Choose the channel that best matches your question so others can find and follow the answer.
 
+## Workbench preview
+
+For a question about the [desktop walkthrough](docs/workbench/README.md) or [synthetic examples](docs/workbench/check_a_backtest.md), use [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
+
+For a broken link, an unclear step or a calculation that does not match, [choose **Workbench preview feedback**](https://github.com/quantatier-apps/community/issues/new/choose). Name the page, the example and the first date or fill where the result differs. No installation or product version is required. Use only the public sample data.
+
 ## Ask a usage question
 
 Create a post in [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a) for installation, configuration, product use, or an outcome you do not understand. If you are unsure whether something is a bug, start there.
 
-Search existing discussions and the relevant [product guide](GETTING_STARTED.md#choose-a-product-guide) first. A useful title names the product, feature, and problem.
+Search existing discussions and the relevant [product guide](GETTING_STARTED.md) first. A useful title names the product, feature, and problem.
 
 ## Report a problem or suggest an improvement
 

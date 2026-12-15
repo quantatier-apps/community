@@ -1,0 +1,23 @@
+Quanta Workbench Copyright and License Notice v1.0
+Quanta Workbench 自有软件版权与许可声明 v1.0
+
+Copyright © 2026 xiang chen. All rights reserved for original Quanta Workbench contributions only.
+Brand: Quantatier
+Product design, software architecture and core development: xiang chen
+
+Scope
+This notice covers the original proprietary software, interface designs,
+documentation and graphics contributed to Quanta Workbench by xiang chen.
+Quantatier is the product brand. The version number identifies this notice.
+
+Permissions
+This notice identifies ownership. It does not grant an end-user license
+or permission to redistribute the proprietary portions of Quanta Workbench.
+Any permission granted separately and any rights under applicable law
+remain in effect. This notice is not an end-user license agreement.
+
+Third-party material
+Existing licenses, author credits and permissions for upstream works
+remain in effect. This notice does not restrict those rights or claim
+ownership of third-party code, examples, artwork or trademarks.
+See THIRD_PARTY_NOTICES.md and the license notices supplied with each component.
