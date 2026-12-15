@@ -70,4 +70,6 @@ This checks the accounting given the exported fills. It cannot establish whether
 
 If a result differs, check the [file hashes](SHA256SUMS) and [tell us the first date that differs](../../SUPPORT.md#workbench-preview). Use only these synthetic examples.
 
+Want to run a backtest on your own desktop? [Request a Workbench invitation](README.md#early-access).
+
 [Back to Workbench](README.md) · [Credits and terms](README.md#design-and-credits)

@@ -2,7 +2,9 @@
 
 ## Workbench
 
-**Documentation preview only.** There is no public Workbench installer. The downloads below are for Darwin. The [Workbench walkthrough](docs/workbench/README.md) and [synthetic CSV files](docs/workbench/check_a_backtest.md) are available without installation.
+**[Request a Workbench invitation](docs/workbench/README.md#early-access)** to try the desktop app. There is no public Workbench installer. The downloads below are for Darwin.
+
+You can explore the [Workbench walkthrough](docs/workbench/README.md) and [synthetic CSV files](docs/workbench/check_a_backtest.md) without installing anything.
 
 ## [Darwin](https://github.com/quantatier-apps/community/releases/download/darwin-v0.21.5/quantadarwin_client_0.21.5_macos_arm64.dmg)
 

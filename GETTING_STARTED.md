@@ -6,9 +6,11 @@ Use this community to find product information, follow updates, and get help wit
 
 The [Workbench guide](docs/workbench/README.md) is a documentation preview. There is no public installer yet. You can check these synthetic examples without running the app.
 
-1. [Open the sample files](docs/workbench/check_a_backtest.md). Choose the daily example for a single trade or the hourly example for a drawdown.
+1. [Open the sample files](docs/workbench/check_a_backtest.md). Choose the daily example for a position reversal or the hourly example for a drawdown.
 2. [Trace two buys](docs/workbench/check_a_backtest.md#daily-example) or [calculate the recovery period](docs/workbench/check_a_backtest.md#hourly-example) in a spreadsheet.
 3. [Compare with the screenshots](docs/workbench/README.md#read-the-drawdown) or [send feedback](SUPPORT.md#workbench-preview).
+
+To try the desktop app, [request a Workbench invitation](docs/workbench/README.md#early-access).
 
 ## Start with Darwin
 

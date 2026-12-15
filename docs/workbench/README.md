@@ -4,7 +4,7 @@
 
 Edit a Python strategy, inspect historical prices and trace a backtest from the equity curve to individual trades in one local workspace.
 
-> **Documentation preview** · There is no public Workbench installer yet. Explore the screenshots and [check the sample results](check_a_backtest.md) in your browser or a spreadsheet. All prices and trades here are synthetic.
+> **[Request an invitation](#early-access)** to try the desktop app. There is no public installer yet. You can [check the sample results](check_a_backtest.md) in a browser or spreadsheet. All prices and trades here are synthetic.
 
 [Workspace](#start-with-a-question) · [Data](#check-the-inputs) · [Drawdown](#read-the-drawdown) · [Trades](#follow-a-position-reversal) · [Team review](#share-results-for-review) · [Feedback](#questions-and-feedback) · [Credits](#design-and-credits)
 
@@ -65,6 +65,16 @@ A research team can import price files, test a strategy locally and share the ex
 [![Illustrative workflow from an external price file to local research and review of exported results. The trading desk operates separately.](research_workflow.png)](research_workflow.png)
 
 *Illustration by xiang chen. The trading desk shown here uses its own systems. This preview offers no broker connection or live trading.* [View full size](research_workflow.png)
+
+## Early access
+
+[![Request an invitation to try Quanta Workbench Community by email.](early_access.jpg)](mailto:qtstrategy_web@foxmail.com?subject=Quanta%20Workbench%20Community%20-%20Early%20Access)
+
+**[Request an invitation by email](mailto:qtstrategy_web@foxmail.com?subject=Quanta%20Workbench%20Community%20-%20Early%20Access)** · `qtstrategy_web@foxmail.com`
+
+Tell me which operating system you use and one question you’d like to explore. For example, “I use Windows and want to see how much slippage changes my backtest results.”
+
+Please keep your strategy code, market data and account details private.
 
 ## Questions and feedback
 
