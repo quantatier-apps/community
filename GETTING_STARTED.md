@@ -4,11 +4,13 @@ Use this community to find product information, follow updates, and get help wit
 
 ## Start with Quanta Workbench
 
-1. [Download the one-minute CSV for import](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) and compare the header with the [CSV format](docs/workbench/examples/README.md#read-the-csv-format).
-2. In the desktop preview, [import the file](docs/workbench/examples/README.md#import-the-csv) using `rb99`, `SHFE`, `1 minute` and `Asia/Shanghai`.
-3. Choose **Backtest With These Bars** and [run a strategy](docs/workbench/examples/README.md#run-the-backtest). Review the report on your own computer.
+**[Workbench User Guide](docs/workbench/user_guide/README.md)**
 
-To try the desktop app, [request a Workbench invitation](docs/workbench/README.md#early-access).
+1. [Download the one-minute data](docs/workbench/user_guide/README.md#1-download-the-data) and [set up the desktop preview](docs/workbench/user_guide/README.md#2-install-and-open-workbench).
+2. [Import the CSV](docs/workbench/user_guide/README.md#3-import-the-minute-bars) and [run your first backtest](docs/workbench/user_guide/README.md#4-run-the-baseline).
+3. [Read the report](docs/workbench/user_guide/README.md#5-read-the-report), [compare three settings](docs/workbench/user_guide/README.md#6-compare-three-settings) and [open a second report](docs/workbench/user_guide/README.md#7-open-a-second-report).
+
+The desktop preview is [available by invitation](docs/workbench/README.md#early-access). The [CSV reference](docs/workbench/examples/README.md) is public.
 
 ## Start with Darwin
 

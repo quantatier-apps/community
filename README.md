@@ -22,6 +22,7 @@ This community is a place to learn about the products, ask questions, share idea
 
 | Guide | What you will find |
 | --- | --- |
+| [Workbench User Guide](docs/workbench/user_guide/README.md) | Install the desktop preview, import a CSV and compare strategy settings. |
 | [Getting Started](GETTING_STARTED.md) | Product guides and where to begin with Workbench, Darwin or Cloud. |
 | [Support](SUPPORT.md) | Where to ask a question, report a problem, and include useful details. |
 | [Contributing](CONTRIBUTING.md) | How to participate in discussions and improve the public documentation. |
@@ -32,9 +33,9 @@ This community is a place to learn about the products, ask questions, share idea
 
 **[Request an invitation](docs/workbench/README.md#early-access)** to try the desktop app. There is no public Workbench installer yet.
 
-**[Download one-minute prices for import](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv)** · [CSV format and backtest guide](docs/workbench/examples/README.md)
+**[User Guide](docs/workbench/user_guide/README.md)** · [Download minute data](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) · [CSV reference](docs/workbench/examples/README.md)
 
-Use 427,664 one-minute bars for `rb99.SHFE` to learn the file format. In the desktop preview, import the data and run a strategy locally. The first Community version supports offline research without a broker gateway.
+Import one-minute bars, run a moving average strategy and compare three settings. The first Community version focuses on offline research and includes no broker gateway.
 
 [![Quanta Workbench Community desktop preview by xiang chen](docs/workbench/welcome.png)](docs/workbench/README.md)
 
@@ -73,7 +74,7 @@ Available features and workflows depend on the product version and configuration
 
 ### Start with Workbench
 
-[Walk through a first backtest](docs/workbench/examples/README.md) from the CSV header to a report you generate on your computer.
+[Follow the Workbench User Guide](docs/workbench/user_guide/README.md) from the first download to your own comparison of trading costs and drawdowns.
 
 ### Start with Darwin
 

@@ -6,7 +6,7 @@ Edit a Python strategy, inspect historical prices and run a backtest in one loca
 
 > **[Request an invitation](#early-access)** to try the desktop app. There is no public installer yet. The first Community version focuses on offline research and includes no broker gateway.
 
-**[Download the one-minute CSV for import](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv)** · [CSV format and backtest guide](examples/README.md) · [Data source and original file](examples/README.md#download-the-data)
+**[User Guide](user_guide/README.md)** · [Download minute data](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) · [CSV format and source](examples/README.md)
 
 [Workspace](#start-with-a-question) · [Team review](#share-results-for-review) · [Feedback](#questions-and-feedback) · [Credits](#design-and-credits)
 
@@ -20,8 +20,8 @@ Edit a Python strategy, inspect historical prices and run a backtest in one loca
 | --- | --- |
 | What triggers a trade? | Open an existing strategy with **Explore Strategies** or write one with **Develop a Strategy**. |
 | How should I prepare my prices? | Check the [CSV columns](examples/README.md#read-the-csv-format), then open **Import Market Data** and choose **View CSV**. |
-| How do I run my first test? | [Import the one-minute history](examples/README.md#import-the-csv) and choose **Backtest With These Bars**. |
-| How sensitive is my strategy to costs? | [Run the backtest](examples/README.md#run-the-backtest), change just the slippage assumption and compare your reports. |
+| How do I run my first test? | [Import the one-minute history](user_guide/README.md#3-import-the-minute-bars) and choose **Backtest With These Bars**. |
+| How sensitive is my strategy to the moving average window? | [Compare three settings](user_guide/README.md#6-compare-three-settings) and check the effect on trading costs and drawdown. |
 
 The walkthrough uses **427,664 one-minute bars** from `rb99.SHFE`. The import file excludes one invalid row. The [guide](examples/README.md#download-the-data) explains the exclusion and links to the unchanged source file.
 

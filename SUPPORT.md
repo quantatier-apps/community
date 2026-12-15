@@ -4,7 +4,7 @@ Choose the channel that best matches your question so others can find and follow
 
 ## Workbench preview
 
-For questions about the [desktop walkthrough](docs/workbench/README.md) or [one-minute CSV guide](docs/workbench/examples/README.md), use [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
+For questions about the [Workbench User Guide](docs/workbench/user_guide/README.md) or [CSV reference](docs/workbench/examples/README.md), use [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
 
 For a broken link or an import problem, [choose **Workbench preview feedback**](https://github.com/quantatier-apps/community/issues/new/choose). Name the file, step and error message. If you used your own file, share only the column names and remove any private information.
 

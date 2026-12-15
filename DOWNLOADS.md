@@ -2,7 +2,7 @@
 
 ## Workbench
 
-**[Download rb99_SHFE_import.csv](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv)** · [File format and import instructions](docs/workbench/examples/README.md)
+**[Download rb99_SHFE_import.csv](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv)** · [User Guide](docs/workbench/user_guide/README.md) · [File format](docs/workbench/examples/README.md#read-the-csv-format)
 
 The import file contains 427,664 one-minute bars. For the unmodified source and details of the one excluded row, see [the data notes](docs/workbench/examples/README.md#download-the-data).
 

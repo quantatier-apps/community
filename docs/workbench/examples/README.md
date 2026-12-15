@@ -1,8 +1,8 @@
-# Import one-minute prices and run a backtest
+# One-minute market data · CSV reference
 
-[Quanta Workbench Community](../README.md) · [Download the CSV for import](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) · [Request desktop access](../README.md#early-access)
+[Workbench overview](../README.md) · **[Open the User Guide](../user_guide/README.md)** · [Request desktop access](../README.md#early-access)
 
-Use the same file to learn the CSV format and run a strategy on your own computer. You can inspect the data without Workbench. To run the backtest, you need the desktop preview. You can work offline without a broker connection.
+Use this page to download the data, check its source and prepare your own CSV. The [User Guide](../user_guide/README.md) walks through setup, import, backtesting, parameter comparison and charts.
 
 ## Download the data
 
@@ -40,38 +40,10 @@ Save a comma-separated UTF-8 file with one instrument, exchange and interval per
 
 ## Import the CSV
 
-1. On the Welcome screen, open **Import Market Data**. In **Data Manager**, choose **View CSV** to inspect the header and first 50 rows.
-2. Choose **Import CSV → Choose CSV…** and select `rb99_SHFE_import.csv`.
-3. Use these settings for this file. For your own CSV, use the time zone in which its timestamps were recorded.
-
-   | Field | Value |
-   | --- | --- |
-   | Symbol | `rb99` (lowercase) |
-   | Exchange | `SHFE` |
-   | Interval | `1 minute` |
-   | Source time zone | `Asia/Shanghai` |
-
-4. Check whether you already have this series in **Data Inventory**. Importing replaces matching bars. Choose **Import** and check that the import count is **427,664**.
-5. Select **Backtest With These Bars**. Workbench carries the instrument, interval and date range into the backtest.
-
-The first timestamp is `2018-01-02 09:00:00` and the last is `2023-03-30 22:59:00` in the source time zone. Local display times can differ. A gap warning counts intervals longer than a minute, including breaks between sessions. Check the trading calendar and source coverage before deciding that a bar is missing.
+Follow the [Data Manager walkthrough](../user_guide/README.md#3-import-the-minute-bars). Use `rb99`, `SHFE`, `1 minute` and `Asia/Shanghai` for the import file.
 
 ## Run the backtest
 
-In **Run setup**, select **DoubleMaStrategy**. Use the following example settings for a first run. The costs and contract settings are assumptions for the exercise.
-
-| Field | Value |
-| --- | --- |
-| Contract | `rb99.SHFE` |
-| Interval | `1 minute` |
-| From / To | `2018-01-02` / `2023-03-30` |
-| Commission rate | `0.0001` (0.01%) |
-| Slippage | `1` |
-| Contract size | `10` |
-| Price tick | `1` |
-| Initial capital | `1000000` |
-| Strategy parameters (JSON) | `{"fast_window":10,"slow_window":20}` |
-
-Select **Run Backtest**. When the run finishes, review the equity curve and drawdown in your local report. Choose **Trades** to inspect individual simulated executions. To explore how transaction costs affect this strategy, change only **Slippage**, run it again and compare the two reports.
+[Use the illustrated run settings](../user_guide/README.md#4-run-the-baseline), then [read the charts](../user_guide/README.md#5-read-the-report) and [compare parameter combinations](../user_guide/README.md#6-compare-three-settings).
 
 [Workbench overview](../README.md) · [Ask for help](../../../SUPPORT.md#workbench-preview)
