@@ -1,46 +1,61 @@
-# Quanta Workbench Community · User Guide
+<sub>[← Quanta Workbench Community](../README.md)</sub>
 
-[Product overview](../README.md) · [Download the CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) · [Request desktop access](../README.md#early-access)
+# User Guide
 
-## From a price file to a strategy comparison
+How does the length of a moving average affect trading costs and drawdown?
 
-**How does the length of a moving average affect trading costs and drawdown?** Start with a 10-bar moving average and a 20-bar moving average. Then try 8 and 12 bars for the fast average while keeping the slow average, dates and cost assumptions fixed.
+Test the built-in strategy with fast averages of 8, 10 and 12 bars. Keep the slow average at 20 bars. You can run all three tests offline with the desktop preview and the sample CSV.
 
-You will import one file, run a baseline backtest, compare three settings and open a full report for a second setting. Workbench includes the strategy. Once you have the data and the desktop preview, you can run the exercise offline.
+<details>
+<summary>Jump to a step</summary>
 
-[1 Download](#1-download-the-data) · [2 Install](#2-install-and-open-workbench) · [3 Import](#3-import-the-minute-bars) · [4 Run](#4-run-the-baseline) · [5 Read the report](#5-read-the-report) · [6 Compare](#6-compare-three-settings) · [7 Run again](#7-open-a-second-report)
+1. [Download the data](#1-download-the-data)
+2. [Install and open Workbench](#2-install-and-open-workbench)
+3. [Import the minute bars](#3-import-the-minute-bars)
+4. [Run the baseline](#4-run-the-baseline)
+5. [Read the report](#5-read-the-report)
+6. [Compare three settings](#6-compare-three-settings)
+7. [Open a second report](#7-open-a-second-report)
+
+</details>
 
 ## 1. Download the data
 
-Save **[rb99_SHFE_import.csv](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv)** to your Downloads folder. The file is about 43 MB. If the browser opens a page of text, save it with the `.csv` extension. If you inspect it in a spreadsheet, close it without saving to preserve its timestamp format.
+**[Download the one-minute CSV ↓](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv)**
 
-| Check | What you should see |
-| --- | --- |
-| Symbol and exchange | `rb99` and `SHFE` |
-| Interval | One minute |
-| Data rows, excluding the header | 427,664 |
-| First and last timestamps | 2 Jan 2018 at 09:00 and 30 Mar 2023 at 22:59, Shanghai time |
+Save `rb99_SHFE_import.csv` in your Downloads folder. The file contains 427,664 one-minute bars for rb99.SHFE and is about 43 MB.
 
-Choose the file ending in **`_import.csv`**. The [source file and CSV reference](../examples/README.md#download-the-data) explain why the import copy omits one invalid row and how to format your own prices.
+<details>
+<summary>Check the file before importing</summary>
+
+The first row is 2 Jan 2018 at 09:00 and the last is 30 Mar 2023 at 22:59, both in Shanghai time. The row count excludes the header.
+
+If your browser opens a page of text, save the file with the `.csv` extension. If you inspect the data in a spreadsheet, close it without saving to preserve the timestamp format.
+
+[CSV format and data source](../examples/README.md#read-the-csv-format)
+
+</details>
 
 ## 2. Install and open Workbench
 
-**The desktop preview is available by invitation.** There is no public Workbench installer yet. The [Darwin and Backtest Pro downloads](../../../DOWNLOADS.md#workbench) are for other products. If you already have Workbench, skip to [Data Manager](#3-import-the-minute-bars).
+The desktop preview is available by invitation. There is no public installer yet.
 
-1. [Request an invitation](../README.md#early-access). Include your operating system and one question you want to test.
-2. Use the **Quanta Workbench Community** installer and instructions supplied with your invitation. If you receive an Ubuntu `.deb` for your machine, open it with the system software installer, check the package name and choose **Install**.
-3. Launch **Quanta Workbench Community** from your applications menu. Open **Quanta → Welcome** if a previous workspace appears. This exercise requires no broker connection or data feed.
-4. Select **Import Market Data** to open **Data Manager**.
+1. [Request an invitation](../README.md#early-access) with your operating system and a question you want to test.
+2. Follow the installation instructions in your invitation. If you receive an Ubuntu `.deb` package, open it with the system software installer, check the package name and choose **Install**.
+3. Launch **Quanta Workbench Community** from your applications menu. If a previous workspace opens, choose **Quanta → Welcome**.
+4. Select **Import Market Data** to open **Data Manager**. You can leave the broker and data feed settings blank.
 
 ![Welcome screen with Import Market Data in the lower left of the four tasks](../welcome.png)
 
-*The screenshots in this guide show the desktop development build. Your window size and date format may differ.*
+<sub>These screenshots show the desktop development build. Window sizes and date formats may vary.</sub>
 
 ## 3. Import the minute bars
 
 In **Data Manager**, select **View CSV** and open `rb99_SHFE_import.csv`. The Terminal previews the first 50 rows. Your database has not changed yet.
 
-If you have used this instrument before, check **Data Inventory** first. Importing replaces existing bars with the same symbol, exchange, interval and timestamp.
+> **Before importing**
+>
+> Check **Data Inventory** if you have used this instrument before. Importing replaces bars with the same symbol, exchange, interval and timestamp.
 
 Select **Import CSV → Choose CSV…** and choose the same file again. Enter these values exactly.
 
@@ -55,7 +70,14 @@ Select **Import** once and wait for the confirmation.
 
 ![Import CSV dialog after a successful import of 427,664 bars, with Backtest With These Bars visible](import_complete.png)
 
-Look for **Imported 427,664 bars**. You may also see a warning about 4,996 gaps longer than one minute. A gap can include a session break or a weekend. Compare gaps with the source and the trading calendar before treating them as missing prices.
+Look for **Imported 427,664 bars**.
+
+<details>
+<summary>What if Workbench reports 4,996 gaps?</summary>
+
+The gap check flags intervals longer than one minute. A gap can include a session break or a weekend. Compare gaps with the source and the trading calendar before treating them as missing prices.
+
+</details>
 
 Select **Backtest With These Bars** in the confirmation dialog. This opens **Backtest Manager** with the contract, interval and date range filled in.
 
@@ -67,7 +89,7 @@ In **Run setup**, choose **DoubleMaStrategy** first. Selecting the strategy load
 
 | Field | First run | What to check |
 | --- | --- | --- |
-| Contract and interval | `rb99.SHFE` · `1 minute` | Match the imported series. |
+| Contract and interval | `rb99.SHFE` at `1 minute` | Match the imported series. |
 | From and To | Keep the imported dates | In Shanghai time these are `2018-01-02` and `2023-03-30`. Other database time zones can shift the displayed dates. |
 | Commission rate | `0.0001` | Enter a decimal. This means 0.01% of traded value. |
 | Slippage | `1` | One price unit per fill. |
@@ -75,7 +97,9 @@ In **Run setup**, choose **DoubleMaStrategy** first. Selecting the strategy load
 | Price tick | `1` | Minimum price increment assumed for this test. |
 | Initial capital | `1000000` | Starting account value. |
 
-Paste this into **Strategy parameters (JSON)**. The windows count bars, so a 10-bar window uses ten one-minute observations.
+### Strategy parameters
+
+Paste the following values into **Strategy parameters (JSON)**. A 10-bar window uses ten one-minute observations.
 
 ```json
 {"fast_window": 10, "slow_window": 20}
@@ -87,7 +111,13 @@ Select **Run Backtest**. Follow **Logs** in the Terminal until you see **Backtes
 
 Check the contract and dates at the top. Expand **Run assumptions and metric definitions** to confirm the windows and costs actually used. The settings above are teaching assumptions. The source file does not document a contract roll method.
 
-Start with **Net return**, **Ending equity**, **Max drawdown**, **Sharpe ratio** and **Simulated fills**. A fill counts one execution. A position reversal can generate two fills.
+Read the headline figures in three groups.
+
+- Check **Net return** and **Ending equity** to see how the account changed.
+- Read **Max drawdown** alongside the **Sharpe ratio** to assess risk.
+- Check **Simulated fills** for trading activity. Each fill counts one execution. A reversal can generate two fills.
+
+### Charts and trade details
 
 | Question | Where to look | How to read it |
 | --- | --- | --- |
@@ -97,11 +127,15 @@ Start with **Net return**, **Ending equity**, **Max drawdown**, **Sharpe ratio**
 | What did trading cost? | **P&L after costs** | Compare gross P&L with net P&L after commission and slippage. |
 | Which days or executions explain a move? | **Result details**, **Daily results** and **Trades** | Use the statistics to identify a period, then inspect daily P&L and the individual fills. |
 
-**Before running again**, record the 10/20 values in the [comparison table](#7-open-a-second-report). The next run replaces the current report. To keep the underlying rows locally, use **Download trades ↓** when fills exist, or expand **Daily results → Save CSV ↓**. Both exports contain data rows. Neither saves a complete report.
+> **Save your baseline before the next run**
+>
+> The next run replaces the report. Record the 10/20 values in the [comparison table](#comparison-table) first.
+
+To keep the underlying data on your computer, use **Download trades ↓** when fills exist or expand **Daily results → Save CSV ↓**. Both export data rows only.
 
 ## 6. Compare three settings
 
-Return to **Run setup**. Keep the 10/20 baseline in the form. Keep the contract, dates, costs and capital unchanged.
+Return to **Run setup** with the 10/20 baseline in the form. Leave the contract, dates, costs and capital unchanged.
 
 1. Choose **Optimize…**. In **Optimize parameters**, set **Rank by** to **Sharpe ratio**.
 2. Check **Range** for `fast_window` only. Set **Start** to `8`, **End** to `12` and **Step** to `2`. Leave `slow_window` unchecked at `20`.
@@ -109,7 +143,9 @@ Return to **Run setup**. Keep the 10/20 baseline in the form. Keep the contract,
 
 ![Optimize parameters dialog with one checked range from 8 to 12 in steps of 2](parameter_range.png)
 
-The ranking table replaces the single-run report. **Find the row with `fast_window = 10` first.** That is your baseline, wherever it ranks. Compare it with 8 and 12.
+### Read the ranking table
+
+Find the row with `fast_window = 10`. That is your baseline, wherever it ranks. Compare it with 8 and 12.
 
 | Column | How to compare the rows |
 | --- | --- |
@@ -127,7 +163,11 @@ The ranking table does not open a chart when you select a row. To inspect a spec
 {"fast_window": 12, "slow_window": 20}
 ```
 
-Select **Run Backtest** again. Check the new report’s assumptions for **12** and **20**. Compare **Simulated fills**, commission and slippage with your 10/20 baseline. Use the same dates and read **P&L after costs** in each report. You can copy this table into your notes.
+Select **Run Backtest** again. Check the new report’s assumptions for **12** and **20**. Compare **Simulated fills**, commission and slippage with your 10/20 baseline. Use the same dates and read **P&L after costs** in each report.
+
+### Comparison table
+
+Copy this table into your notes and enter the values from each report.
 
 | Measure | 10 / 20 baseline | 12 / 20 comparison |
 | --- | ---: | ---: |
@@ -150,4 +190,8 @@ Did the strategy trade less often? If net P&L improved, check whether the differ
 | No backtest button after import | Check the import confirmation and **Logs**. If you closed the dialog, choose **Quanta → Welcome → Run a Backtest** and enter the series and dates manually. |
 | A ranking table without charts | Copy the chosen parameter values into the form and select **Run Backtest**. |
 
-[CSV reference](../examples/README.md) · [Get help](../../../SUPPORT.md#workbench-preview) · [Product overview](../README.md)
+If the problem persists, [get help with Workbench](../../../SUPPORT.md#workbench-preview). Include the step number and any error message.
+
+---
+
+[← Back to the product overview](../README.md)

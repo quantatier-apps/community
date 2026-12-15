@@ -1,70 +1,77 @@
-# <img src="../../assets/quantatier-header-q-corner-v1.1r2.png" alt="" width="42"> Quanta Workbench Community
+<p align="center">
+  <img src="../../assets/quantatier-header-q-corner-v1.1r2.png" alt="Quantatier" width="58">
+</p>
 
-**Desktop research workspace** · Designed and developed by **xiang chen** · Quantatier
+<h1 align="center">Quanta Workbench Community</h1>
 
-Edit a Python strategy, inspect historical prices and run a backtest in one local workspace.
+<p align="center">Write a strategy, test it on historical prices and review the results on your desktop.</p>
 
-**[User Guide](user_guide/README.md)** · Follow the steps from installation and CSV import to your first backtest and parameter comparison.
+<p align="center"><strong><a href="user_guide/README.md">Open the User Guide →</a></strong></p>
 
-[Download minute data](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) · [CSV format and source](examples/README.md)
+[![Workbench Welcome screen with strategy files, four research tasks and a terminal](welcome.png)](welcome.png)
 
-> **[Request an invitation](#early-access)** to try the desktop app. There is no public installer yet. The first Community version focuses on offline research and includes no broker gateway.
-
-[Workspace](#start-with-a-question) · [Team review](#share-results-for-review) · [Feedback](#questions-and-feedback) · [Credits](#design-and-credits)
-
-[![Quanta Workbench desktop with a strategy explorer, four research tasks and a terminal.](welcome.png)](welcome.png)
-
-*Welcome screen from the desktop development build.*
+<sub>Desktop preview by xiang chen for Quantatier. [Request an invitation](#early-access) to try it.</sub>
 
 ## Start with a question
 
-| Research question | In the desktop workspace |
-| --- | --- |
-| What triggers a trade? | Open an existing strategy with **Explore Strategies** or write one with **Develop a Strategy**. |
-| How should I prepare my prices? | Check the [CSV columns](examples/README.md#read-the-csv-format), then open **Import Market Data** and choose **View CSV**. |
-| How do I run my first test? | [Import the one-minute history](user_guide/README.md#3-import-the-minute-bars) and choose **Backtest With These Bars**. |
-| How sensitive is my strategy to the moving average window? | [Compare three settings](user_guide/README.md#6-compare-three-settings) and check the effect on trading costs and drawdown. |
+How much does a change to one moving average affect trading costs and drawdown? Try the built-in strategy with three different settings. You can complete the exercise offline, without writing code or connecting a broker.
 
-The walkthrough uses **427,664 one-minute bars** from `rb99.SHFE`. The import file excludes one invalid row. The [guide](examples/README.md#download-the-data) explains the exclusion and links to the unchanged source file.
+| Your task | Where to begin |
+| --- | --- |
+| Try the example | [Download the one-minute CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/examples/rb99_SHFE_import.csv) for 427,664 bars of rb99.SHFE. |
+| Bring your own prices | [Check the CSV format](examples/README.md#read-the-csv-format) before you import. |
+| Test a strategy | [Run a first backtest](user_guide/README.md#4-run-the-baseline) with the example settings. |
+| Review the trade-offs | [Compare three settings](user_guide/README.md#6-compare-three-settings) on the same period. |
+
+To inspect or change the trading rules, choose **Explore Strategies** on the Welcome screen. Choose **Develop a Strategy** to write your own in Python.
 
 ## Share results for review
 
-A research team can import price files, test a strategy locally and share the exported fills and daily results as CSVs. A reviewer can then check a trade or request another run with different cost assumptions.
+Export simulated trades and daily results as CSV files. A colleague can trace a change in equity to individual fills or ask you to repeat the test with different costs.
 
-[![Illustrative workflow from an external price file to local research and review of exported results. The trading desk operates separately.](research_workflow.png)](research_workflow.png)
+[![How market data moves through local research and team review, with a separate trading desk](research_workflow.png)](research_workflow.png)
 
-*Illustration by xiang chen. The trading desk shown here uses its own systems. This preview offers no broker connection or live trading.* [View full size](research_workflow.png)
+<sub>Illustration by xiang chen. The trading desk uses separate systems. This preview has no broker gateway or live trading.</sub>
 
 ## Early access
 
-[![Request an invitation to try Quanta Workbench Community by email.](early_access.jpg)](mailto:qtstrategy_web@foxmail.com?subject=Quanta%20Workbench%20Community%20-%20Early%20Access)
+The desktop preview is available by invitation. There is no public installer yet.
 
-**[Request an invitation by email](mailto:qtstrategy_web@foxmail.com?subject=Quanta%20Workbench%20Community%20-%20Early%20Access)** · `qtstrategy_web@foxmail.com`
+[![Quanta Workbench Community early access invitation](early_access.jpg)](mailto:qtstrategy_web@foxmail.com?subject=Quanta%20Workbench%20Community%20-%20Early%20Access)
 
-Tell me which operating system you use and one question you’d like to explore. For example, “I use Windows and want to see how much slippage changes my backtest results.”
+Email [qtstrategy_web@foxmail.com](mailto:qtstrategy_web@foxmail.com?subject=Quanta%20Workbench%20Community%20-%20Early%20Access) with your operating system and one question you would like to test.
+
+> I use Windows and want to see how much slippage changes my backtest results.
 
 Please keep your strategy code, market data and account details private.
 
 ## Questions and feedback
 
-Did you get from the CSV header to your first report? If a step was unclear, tell us where you got stuck.
+- [Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) about a step in the guide.
+- [Report a problem](../../SUPPORT.md#workbench-preview) with the instructions or example data.
+- [Follow announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) for product updates.
 
-[Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) · [Report a documentation or sample issue](../../SUPPORT.md#workbench-preview) · [Follow announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements)
-
-Please keep personal information, account details, private strategies and restricted data out of public discussions.
+Keep personal information, account details, private strategies and restricted data out of public discussions.
 
 ## Design and credits
 
-**Quanta Workbench · Quantatier**
-
 xiang chen designed the application architecture, developed the desktop integration and created the research workflow, user interface and report layouts.
-
-> Suggested credit
->
-> xiang chen, *Quanta Workbench Community*, Quantatier, 2026.
 
 © 2026 xiang chen. All rights reserved for original Quanta Workbench contributions. The application is closed source. Third-party components retain their own copyrights and licenses.
 
-[Copyright and License Notice v1.0](COPYRIGHT.txt) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [File checksums](SHA256SUMS) · [Permission inquiries](../../README.md#business-inquiries)
+<details>
+<summary>Suggested credit and permissions</summary>
 
-[Quantatier products](../../README.md#products) · [Community guide](../../GETTING_STARTED.md)
+xiang chen, *Quanta Workbench Community*, Quantatier, 2026.
+
+[Permission inquiries](../../README.md#business-inquiries)
+
+</details>
+
+- [Copyright and License Notice v1.0](COPYRIGHT.txt)
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
+- [File checksums](SHA256SUMS)
+
+---
+
+[← All Quantatier products](../../README.md#products)
