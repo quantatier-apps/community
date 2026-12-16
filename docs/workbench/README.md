@@ -4,23 +4,21 @@
 
 <h1 align="center">Quanta Workbench Community</h1>
 
-<p align="center"><strong>From a trading idea to a tested strategy.</strong><br>
-Test a trading rule on historical prices and review the trades, costs and drawdown on your desktop.</p>
-
-<p align="center"><strong><a href="#early-access">Request early access →</a></strong><br>
-<sub>The desktop preview is by invitation. The guides and sample data are public.</sub></p>
-
-[![Quanta Workbench Welcome screen with strategy files, research tasks and a terminal](welcome.png)](welcome.png)
+<p align="center">Test a trading idea on your desktop. Compare the costs, drawdown and simulated trades behind each result.</p>
 
 ## Get started
 
-| [01 · Explore market data](data/README.md) | [02 · Run a backtest](user_guide/README.md) | [03 · Write a strategy](https://github.com/quantatier-apps/community/discussions/24) |
+| [Request early access](#early-access) | [Run a backtest](user_guide/README.md) | [Write a strategy](https://github.com/quantatier-apps/community/discussions/24) |
 | --- | --- | --- |
-| Download one-minute bars or check the CSV format for your own prices. | Compare three settings of a built-in strategy without writing code. | Write a moving average rule in Python and check its first simulated fill. |
+| Tell us what you’d like to test and which OS you use. | Compare three settings of a built-in strategy without writing code. | Write a Python rule and trace its first simulated fill. |
+
+The guides and [one-minute sample data](data/README.md) are public. The desktop app is available by invitation only.
+
+[![Quanta Workbench Welcome screen with strategy files, research tasks and a terminal](welcome.png)](welcome.png)
 
 ## Research workflow
 
-**Does a faster moving average increase trading costs?** Keep the same price history and change only the length of the fast average. Compare drawdown and costs across the three runs, then export the trades and daily results as CSV files so a colleague can review them.
+**Does a faster moving average increase trading costs?** Set the fast average to 8, 10 and 12 bars in three separate runs. Keep the slow average at 20 bars and use the same price history for each run. Compare costs and drawdown, then export the trades and daily results as CSV files for review.
 
 [![Historical prices enter the local research workflow. Researchers share results for review with a separate trading desk.](research_workflow.png)](research_workflow.png)
 
@@ -32,10 +30,10 @@ Test a trading rule on historical prices and review the trades, costs and drawdo
 
 | Part | What you’ll investigate |
 | --- | --- |
-| [01 · Overview](https://github.com/quantatier-apps/community/discussions/24) | Turn a trading idea into a rule you can test. |
-| [02 · Data access](https://github.com/quantatier-apps/community/discussions/25) | Calculate a moving average from two 30-minute closes using one-minute data. |
-| [03 · Events and timeframes](https://github.com/quantatier-apps/community/discussions/26) | Check the rule every 15 minutes while the backtest advances minute by minute. |
-| [04 · Trade execution](https://github.com/quantatier-apps/community/discussions/27) | Match the order to the next available bar and verify the fill time and price. |
+| [01 · Start Here](https://github.com/quantatier-apps/community/discussions/24) | Create the Python strategy used in all three examples. |
+| [02 · Data Access](https://github.com/quantatier-apps/community/discussions/25) | Calculate a moving average from two 30-minute closes using one-minute data. |
+| [03 · Events and Timeframes](https://github.com/quantatier-apps/community/discussions/26) | Check the rule every 15 minutes while the backtest advances minute by minute. |
+| [04 · Trade Execution](https://github.com/quantatier-apps/community/discussions/27) | Match the order to the next available bar and verify the fill time and price. |
 
 ## Early access
 
@@ -61,22 +59,20 @@ Keep personal information, account details, private strategies and restricted da
 
 ## Design and credits
 
-xiang chen designed the application architecture, developed the desktop integration and created the research workflow, user interface and report layouts.
+**xiang chen** designed the Workbench application architecture and research workflow, developed the desktop integration and created the interface and report layouts.
 
 © 2026 xiang chen. All rights reserved for original Quanta Workbench contributions. The application is closed source. Third-party components retain their own copyrights and licenses.
 
+[Copyright and License Notice v1.0](COPYRIGHT.txt) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [File checksums](SHA256SUMS)
+
 <details>
-<summary>Suggested credit and permissions</summary>
+<summary>How to credit Workbench and request permission</summary>
 
 xiang chen, *Quanta Workbench Community*, Quantatier, 2026.
 
-[Permission inquiries](../../README.md#business-inquiries)
+[Contact Quantatier about reuse](../../README.md#business-inquiries)
 
 </details>
-
-- [Copyright and License Notice v1.0](COPYRIGHT.txt)
-- [Third-party notices](THIRD_PARTY_NOTICES.md)
-- [File checksums](SHA256SUMS)
 
 ---
 

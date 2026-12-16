@@ -1,45 +1,28 @@
+<sub>[← Quanta Workbench Community](README.md#design-and-credits)</sub>
+
 # Third-party notices
 
-The following references were checked on 14 December 2026. They cover the projects discussed in the Workbench preview. A complete inventory for a particular installer must be checked against that build and supplied with it.
+Quanta Workbench Community uses open-source software for editing, research and local data storage. We thank the authors and maintainers of these projects. Their copyrights and license terms remain in effect.
 
-| Upstream work | Contribution | License source |
-| --- | --- | --- |
-| VeighNa (vn.py) | Quantitative trading framework and application components | [Core](https://github.com/vnpy/vnpy/blob/master/LICENSE) · [CTA Strategy](https://github.com/vnpy/vnpy_ctastrategy/blob/main/LICENSE) · [CTA Backtester](https://github.com/vnpy/vnpy_ctabacktester/blob/main/LICENSE) · [Data Manager](https://github.com/vnpy/vnpy_datamanager/blob/main/LICENSE) · [SQLite adapter](https://github.com/vnpy/vnpy_sqlite/blob/main/LICENSE) |
-| Code - OSS | Editor, panels and extension interfaces | [Microsoft license](https://github.com/microsoft/vscode/blob/main/LICENSE.txt) |
-| VSCodium | Desktop editor build | [VSCodium project license](https://github.com/VSCodium/vscodium/blob/master/LICENSE) |
-| Electron | Desktop application runtime | [Electron license](https://github.com/electron/electron/blob/main/LICENSE) |
-| CPython 3.10 | Python runtime | [Python license and notices](https://docs.python.org/3.10/license.html) |
+The [Workbench Copyright and License Notice v1.0](COPYRIGHT.txt) covers original Workbench contributions only.
 
-The five listed VeighNa projects carry the same MIT notice. It is reproduced once below. The VSCodium notice covers its build project. Individual bundled components may have separate terms.
+## Components and licenses
 
-<details>
-<summary>VeighNa framework and the four listed extensions · MIT license</summary>
+These links cover selected projects used in the desktop preview. For exact versions and all bundled dependencies, consult the notices supplied with the specific build.
 
-```text
-The MIT License (MIT)
+| Area | Projects and license sources |
+| --- | --- |
+| Desktop editor | [Code - OSS](https://github.com/microsoft/vscode/blob/main/LICENSE.txt) · [VSCodium](https://github.com/VSCodium/vscodium/blob/master/LICENSE) |
+| Application runtimes | [Electron](https://github.com/electron/electron/blob/main/LICENSE) · [CPython 3.10](https://docs.python.org/3.10/license.html) |
+| Local data storage | [Peewee](https://github.com/coleifer/peewee/blob/master/LICENSE) |
+| Numerical and time series analysis | [NumPy](https://github.com/numpy/numpy/blob/main/LICENSE.txt) · [pandas](https://github.com/pandas-dev/pandas/blob/main/LICENSE) |
+| Technical indicators | [TA-Lib](https://github.com/TA-Lib/ta-lib/blob/main/LICENSE) · [TA-Lib Python wrapper](https://github.com/TA-Lib/ta-lib-python/blob/master/LICENSE) |
+| Charts | [Plotly.py](https://github.com/plotly/plotly.py/blob/main/LICENSE.txt) |
+| Strategy research and backtesting | VeighNa (vn.py) · [Core](https://github.com/vnpy/vnpy/blob/master/LICENSE) · [CTA Strategy](https://github.com/vnpy/vnpy_ctastrategy/blob/main/LICENSE) · [CTA Backtester](https://github.com/vnpy/vnpy_ctabacktester/blob/main/LICENSE) · [Data Manager](https://github.com/vnpy/vnpy_datamanager/blob/main/LICENSE) · [SQLite adapter](https://github.com/vnpy/vnpy_sqlite/blob/main/LICENSE) |
 
-Copyright (c) 2015-present, Xiaoyou Chen
+The [historical market data page](data/README.md#data-source) documents the sample CSV’s origin and the row excluded from the download.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
-</details>
+## License texts
 
 <details>
 <summary>Code - OSS · MIT license</summary>
@@ -71,7 +54,9 @@ SOFTWARE.
 </details>
 
 <details>
-<summary>VSCodium build project · MIT license</summary>
+<summary>VSCodium · MIT license</summary>
+
+This license covers the VSCodium build project. Bundled components may have separate terms.
 
 ```text
 MIT License
@@ -129,3 +114,38 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
 </details>
+
+<details>
+<summary>VeighNa (vn.py) · MIT license</summary>
+
+Workbench uses and adapts portions of the framework, application components, strategy examples and data adapters. The five projects linked above share the following MIT notice.
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2015-present, Xiaoyou Chen
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+</details>
+
+---
+
+[← Back to Workbench](README.md)
