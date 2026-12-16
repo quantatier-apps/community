@@ -35,6 +35,12 @@ The guides and [one-minute sample data](data/README.md) are public. The desktop 
 | [03 · Events and Timeframes](https://github.com/quantatier-apps/community/discussions/26) | Check the rule every 15 minutes while the backtest advances minute by minute. |
 | [04 · Trade Execution](https://github.com/quantatier-apps/community/discussions/27) | Match the order to the next available bar and verify the fill time and price. |
 
+## Technical Reference
+
+[**01 · Bar Construction**](technical_reference/bar_construction.md) · Why does an hourly RB99 bar contain only 45 one-minute bars? Reproduce the calculation in a spreadsheet and see when your strategy receives the close.
+
+[Browse the Technical Reference →](technical_reference/README.md)
+
 ## Early access
 
 Email [qtstrategy_web@foxmail.com](mailto:qtstrategy_web@foxmail.com?subject=Quanta%20Workbench%20Community%20-%20Early%20Access) with your operating system and one question you’d like to test.
