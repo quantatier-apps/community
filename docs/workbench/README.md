@@ -4,51 +4,53 @@
 
 <h1 align="center">Quanta Workbench Community</h1>
 
-<p align="center">Write a strategy, test it on historical prices and review the results on your desktop.</p>
+<p align="center"><strong>From a trading idea to a tested strategy.</strong><br>
+Test a trading rule on historical prices and review the trades, costs and drawdown on your desktop.</p>
 
-<p align="center"><strong><a href="user_guide/README.md">Open the User Guide →</a></strong></p>
+<p align="center"><strong><a href="#early-access">Request early access →</a></strong><br>
+<sub>The desktop preview is by invitation. The guides and sample data are public.</sub></p>
 
-[![Workbench Welcome screen with strategy files, four research tasks and a terminal](welcome.png)](welcome.png)
+[![Quanta Workbench Welcome screen with strategy files, research tasks and a terminal](welcome.png)](welcome.png)
 
-<sub>Desktop preview by xiang chen for Quantatier. [Request an invitation](#early-access) to try it.</sub>
+## Get started
 
-## Start with a question
+| [01 · Explore market data](data/README.md) | [02 · Run a backtest](user_guide/README.md) | [03 · Write a strategy](https://github.com/quantatier-apps/community/discussions/24) |
+| --- | --- | --- |
+| Download one-minute bars or check the CSV format for your own prices. | Compare three settings of a built-in strategy without writing code. | Write a moving average rule in Python and check its first simulated fill. |
 
-How much does a change to one moving average affect trading costs and drawdown? Try the built-in strategy with three different settings. You can complete the exercise offline, without writing code or connecting a broker.
+## Research workflow
 
-| Your task | Where to begin |
-| --- | --- |
-| Try the example | [Download the one-minute CSV](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/data/rb99_SHFE_import.csv) for 427,664 bars of rb99.SHFE. |
-| Bring your own prices | [Check the CSV format](data/README.md#read-the-csv-format) before you import. |
-| Test a strategy | [Run a first backtest](user_guide/README.md#4-run-the-baseline) with the example settings. |
-| Review the trade-offs | [Compare three settings](user_guide/README.md#6-compare-three-settings) on the same period. |
+**Does a faster moving average increase trading costs?** Keep the same price history and change only the length of the fast average. Compare drawdown and costs across the three runs, then export the trades and daily results as CSV files so a colleague can review them.
 
-To inspect or change the trading rules, choose **Explore Strategies** on the Welcome screen. Choose **Develop a Strategy** to write your own in Python. Follow [Writing a Strategy in Quanta Workbench](https://github.com/quantatier-apps/community/discussions/24) to turn a moving average rule into a backtest and check its first fill.
-
-## Share results for review
-
-Export simulated trades and daily results as CSV files. A colleague can trace a change in equity to individual fills or ask you to repeat the test with different costs.
-
-[![How market data moves through local research and team review, with a separate trading desk](research_workflow.png)](research_workflow.png)
+[![Historical prices enter the local research workflow. Researchers share results for review with a separate trading desk.](research_workflow.png)](research_workflow.png)
 
 <sub>Illustration by xiang chen. The trading desk uses separate systems. This preview has no broker gateway or live trading.</sub>
 
+## Strategy essentials
+
+**Why did a signal at 11:30 lead to a simulated fill at 13:30?** Follow one Python strategy from the first price it reads to the trade in the report.
+
+| Part | What you’ll investigate |
+| --- | --- |
+| [01 · Overview](https://github.com/quantatier-apps/community/discussions/24) | Turn a trading idea into a rule you can test. |
+| [02 · Data access](https://github.com/quantatier-apps/community/discussions/25) | Calculate a moving average from two 30-minute closes using one-minute data. |
+| [03 · Events and timeframes](https://github.com/quantatier-apps/community/discussions/26) | Check the rule every 15 minutes while the backtest advances minute by minute. |
+| [04 · Trade execution](https://github.com/quantatier-apps/community/discussions/27) | Match the order to the next available bar and verify the fill time and price. |
+
 ## Early access
 
-The desktop preview is available by invitation. There is no public installer yet.
-
-[![Quanta Workbench Community early access invitation](early_access.jpg)](mailto:qtstrategy_web@foxmail.com?subject=Quanta%20Workbench%20Community%20-%20Early%20Access)
-
-Email [qtstrategy_web@foxmail.com](mailto:qtstrategy_web@foxmail.com?subject=Quanta%20Workbench%20Community%20-%20Early%20Access) with your operating system and one question you would like to test.
+Email [qtstrategy_web@foxmail.com](mailto:qtstrategy_web@foxmail.com?subject=Quanta%20Workbench%20Community%20-%20Early%20Access) with your operating system and one question you’d like to test.
 
 > I use Windows and want to see how much slippage changes my backtest results.
 
-Please keep your strategy code, market data and account details private.
+The desktop preview is available by invitation. There is no public installer yet. Please keep your strategy code, market data and account details private.
 
-## Questions and feedback
+[![Quanta Workbench Community early access invitation](early_access.jpg)](mailto:qtstrategy_web@foxmail.com?subject=Quanta%20Workbench%20Community%20-%20Early%20Access)
 
-- [Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) about a step in the guide.
-- [Report a problem](../../SUPPORT.md#workbench-preview) with the instructions or example data.
+## Community and feedback
+
+- [Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) about the guide or a strategy example.
+- [Report a problem](../../SUPPORT.md#workbench-preview) with the instructions or sample data.
 - [Follow announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) for product updates.
 
 Keep personal information, account details, private strategies and restricted data out of public discussions.
