@@ -43,7 +43,11 @@ Email [qtstrategy_web@foxmail.com](mailto:qtstrategy_web@foxmail.com?subject=Qua
 
 > I use Windows and want to see how much slippage changes my backtest results.
 
-The desktop preview is available by invitation. There is no public installer yet. Please keep your strategy code, market data and account details private.
+Keep your strategy code, market data and account details private.
+
+**Verify your invitation.** This page is the official access point for Quanta Workbench Community. There is no public installer. If you receive an unexpected download or find a copy on another site, [check with Quantatier](mailto:qtstrategy_web@foxmail.com?subject=Verify%20a%20Workbench%20invitation) before opening it. The [file checksums](SHA256SUMS) cover the public materials on this page only.
+
+**Sharing the preview.** You can share a link to the [public guide](user_guide/README.md). Invitations and private download links are personal. Please don’t redistribute preview builds or private materials. Third-party licenses still apply.
 
 [![Quanta Workbench Community early access invitation](early_access.jpg)](mailto:qtstrategy_web@foxmail.com?subject=Quanta%20Workbench%20Community%20-%20Early%20Access)
 
