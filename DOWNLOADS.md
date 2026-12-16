@@ -4,7 +4,7 @@
 
 **[Download rb99_SHFE_import.csv](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/data/rb99_SHFE_import.csv)** · [User Guide](docs/workbench/user_guide/README.md) · [File format](docs/workbench/data/README.md#read-the-csv-format)
 
-The import file contains 427,664 one-minute bars. For the unmodified source and details of the one excluded row, see [the data notes](docs/workbench/data/README.md#data-source).
+The CSV contains 427,664 one-minute bars. The [data notes](docs/workbench/data/README.md#data-source) explain why one row was excluded.
 
 **[Request a Workbench invitation](docs/workbench/README.md#early-access)** to try the desktop app. There is no public Workbench installer. The first Community version covers offline research without a broker gateway. The installers below are for Darwin.
 

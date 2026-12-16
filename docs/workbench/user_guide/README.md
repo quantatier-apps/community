@@ -186,7 +186,7 @@ Did the strategy trade less often? If net P&L improved, check whether the differ
 | What you see | What to do |
 | --- | --- |
 | Only 50 rows are visible | **View CSV** is a preview. Use **Import CSV** to load the file. |
-| An error at line 132,198 | Choose `rb99_SHFE_import.csv`. The original contains a close below its low on that line. |
+| Import fails at line 132,198 with an older download | [Download the current CSV](../data/README.md#download-the-data). It excludes the row with a close below the recorded low. |
 | No backtest button after import | Check the import confirmation and **Logs**. If you closed the dialog, choose **Quanta → Welcome → Run a Backtest** and enter the series and dates manually. |
 | A ranking table without charts | Copy the chosen parameter values into the form and select **Run Backtest**. |
 

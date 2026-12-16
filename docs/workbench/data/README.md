@@ -54,19 +54,11 @@ For a blank file, choose **Download CSV Template** in the import dialog.
 
 The series comes from the June 2023 vn.py Gplearn course materials. The supplied label is `rb99`. The file does not specify how contracts were combined or rolled.
 
-<details>
-<summary>Why the import file excludes one row</summary>
+The source row for **6 August 2019 at 09:01 Shanghai time** reports a close of 3652.9742 below the low of 3653.3159. Workbench rejects bars with prices outside their recorded range.
 
-At 09:01 on 6 August 2019, the recorded close of 3652.9742 falls below the low of 3653.3159. Workbench rejects the original file at line 132,198, counting the header.
+The download omits that single row. All 427,664 remaining bars are unchanged. No replacement price was inserted.
 
-The import file omits that row. All other rows are unchanged. We did not estimate a replacement price or fill the missing minute.
-
-The original contains 427,665 rows. Keep it for reference only.
-
-- [Original source file](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/data/rb99_SHFE.csv)
-- [SHA-256 checksums for both files](../SHA256SUMS)
-
-</details>
+[Verify the CSV with its SHA-256 checksum](../SHA256SUMS)
 
 ---
 

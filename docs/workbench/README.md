@@ -23,7 +23,7 @@ How much does a change to one moving average affect trading costs and drawdown? 
 | Test a strategy | [Run a first backtest](user_guide/README.md#4-run-the-baseline) with the example settings. |
 | Review the trade-offs | [Compare three settings](user_guide/README.md#6-compare-three-settings) on the same period. |
 
-To inspect or change the trading rules, choose **Explore Strategies** on the Welcome screen. Choose **Develop a Strategy** to write your own in Python.
+To inspect or change the trading rules, choose **Explore Strategies** on the Welcome screen. Choose **Develop a Strategy** to write your own in Python. Follow [Writing a Strategy in Quanta Workbench](https://github.com/quantatier-apps/community/discussions/24) to turn a moving average rule into a backtest and check its first fill.
 
 ## Share results for review
 
