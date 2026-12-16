@@ -26,14 +26,14 @@ The guides and [one-minute sample data](data/README.md) are public. The desktop 
 
 ## Strategy essentials
 
-**Why did a signal at 11:30 lead to a simulated fill at 13:30?** Follow one Python strategy from the first price it reads to the trade in the report.
+Write one Python strategy, backtest it on one day of RB99 minute data and verify the simulated trade in the report.
 
-| Part | What you’ll investigate |
+| Tutorial | What you’ll do |
 | --- | --- |
-| [01 · Start Here](https://github.com/quantatier-apps/community/discussions/24) | Create the Python strategy used in all three examples. |
-| [02 · Data Access](https://github.com/quantatier-apps/community/discussions/25) | Calculate a moving average from two 30-minute closes using one-minute data. |
-| [03 · Events and Timeframes](https://github.com/quantatier-apps/community/discussions/26) | Check the rule every 15 minutes while the backtest advances minute by minute. |
-| [04 · Trade Execution](https://github.com/quantatier-apps/community/discussions/27) | Match the order to the next available bar and verify the fill time and price. |
+| [01 · Start Here](https://github.com/quantatier-apps/community/discussions/24) | Save the Python strategy and load it in Workbench. |
+| [02 · Calculate a Moving Average from 30-Minute Bars](https://github.com/quantatier-apps/community/discussions/25) | Check the first moving average against two closing prices in the one-minute CSV. |
+| [03 · Backtest a 15-Minute Entry Rule](https://github.com/quantatier-apps/community/discussions/26) | Trace the six price comparisons across 23 completed bars and identify the 11:30 entry signal. |
+| [04 · Verify Simulated Fills and Net P&L](https://github.com/quantatier-apps/community/discussions/27) | Verify the 13:30 fill, deduct trading costs and compare two entry thresholds. |
 
 ## Technical Reference
 
