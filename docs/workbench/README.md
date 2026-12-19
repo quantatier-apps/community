@@ -39,6 +39,8 @@ Write one Python strategy, backtest it on one day of RB99 minute data and verify
 
 [**01 · Bar Construction**](technical_reference/bar_construction.md) · Why does an hourly RB99 bar contain only 45 one-minute bars? Reproduce the calculation in a spreadsheet and see when your strategy receives the close.
 
+[**02 · Time Zones and Trading Days**](technical_reference/time_zones_and_trading_days.md) · Choose backtest dates when a session crosses midnight and check how Workbench groups daily P&L.
+
 [Browse the Technical Reference →](technical_reference/README.md)
 
 ## Early access

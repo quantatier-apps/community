@@ -15,6 +15,16 @@ Use these notes to check the numbers and timing behind a Community backtest. Eac
 | What happens during a break or when a minute is missing? | [Trading breaks](bar_construction.md#trading-breaks) and [Missing minutes](bar_construction.md#missing-minutes) |
 | When can my strategy use the close? | [Callback timing](bar_construction.md#callback-timing) |
 
+## [02 · Time Zones and Trading Days](time_zones_and_trading_days.md)
+
+Community uses one time zone per database. Follow two New York sessions through a Shanghai database and check why the report includes Saturday.
+
+| What do you want to check? | Where to look |
+| --- | --- |
+| Which time zone should I select when importing a CSV? | [Source time and database time](time_zones_and_trading_days.md#source-time-and-database-time) |
+| Which dates include the entire session? | [A session across midnight](time_zones_and_trading_days.md#a-session-across-midnight) |
+| Which close determines daily P&L? | [Daily results](time_zones_and_trading_days.md#daily-results) |
+
 ---
 
 [Run your first backtest](../user_guide/README.md) · [Write a strategy](https://github.com/quantatier-apps/community/discussions/24) · [Historical Market Data](../data/README.md)

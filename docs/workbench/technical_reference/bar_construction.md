@@ -23,7 +23,7 @@ A bar carries its **start time**. Its window includes the start and excludes the
 
 Intraday windows start at fixed intervals from midnight in the replay time zone. An hourly window always starts on the hour, even if trading opens at 09:30. A break or a late first observation leaves the boundaries in place. If the first available minute is 09:05, the first 15-minute bar still carries the label 09:00 and opens at the 09:05 open.
 
-When built from one-minute data, daily bars start at midnight, weekly bars on Monday and monthly bars on the first day of the month. An overnight session can therefore cross a daily boundary. Check the replay time zone when comparing with a chart that groups bars by exchange trading date.
+When built from one-minute data, daily bars start at midnight, weekly bars on Monday and monthly bars on the first day of the month. An overnight session can therefore cross a daily boundary. See [Time Zones and Trading Days](time_zones_and_trading_days.md) to check which minutes fall on each date in your database.
 
 ## The first 15 minutes
 
