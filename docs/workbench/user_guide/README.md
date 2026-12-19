@@ -6,6 +6,12 @@ How does the length of a moving average affect trading costs and drawdown?
 
 Test the built-in strategy with fast averages of 8, 10 and 12 bars. Keep the slow average at 20 bars. You can run all three tests offline with the desktop preview and the sample CSV.
 
+**US stock data · Setup previews**
+
+[Massive — five daily bars](massive.md) · [Alpaca — one-minute bars from IEX](alpaca.md)
+
+Both guides use **Bring Your Own Key (BYOK)**. You get a key from the provider and Workbench downloads the bars directly to your computer. Community 0.1.12 does not include either connector. The [CSV walkthrough](#1-download-the-data) needs no key.
+
 <details>
 <summary>Jump to a step</summary>
 
