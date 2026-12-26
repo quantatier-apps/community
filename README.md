@@ -33,7 +33,7 @@ This community is a place to learn about the products, ask questions, share idea
 
 **[Request an invitation](docs/workbench/README.md#early-access)** to try the desktop app. There is no public Workbench installer yet.
 
-**[User Guide](docs/workbench/user_guide/README.md)** · [Download minute data](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/data/rb99_SHFE_import.csv) · [Historical Market Data](docs/workbench/data/README.md)
+**[User Guide](docs/workbench/user_guide/README.md)** · [Historical Market Data](docs/workbench/data/README.md)
 
 Import one-minute bars, run a moving average strategy and compare three settings. The first Community version focuses on offline research and includes no broker gateway.
 
@@ -74,7 +74,7 @@ Available features and workflows depend on the product version and configuration
 
 ### Start with Workbench
 
-[Follow the Workbench User Guide](docs/workbench/user_guide/README.md) from the first download to your own comparison of trading costs and drawdowns.
+[Follow the Workbench User Guide](docs/workbench/user_guide/README.md) to import your own data and compare trading costs and drawdowns.
 
 ### Start with Darwin
 

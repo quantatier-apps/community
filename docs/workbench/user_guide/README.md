@@ -4,18 +4,18 @@
 
 How does the length of a moving average affect trading costs and drawdown?
 
-Test the built-in strategy with fast averages of 8, 10 and 12 bars. Keep the slow average at 20 bars. You can run all three tests offline with the desktop preview and the sample CSV.
+Test the built-in strategy with fast averages of 8, 10 and 12 bars. Keep the slow average at 20 bars. You can run all three tests offline with the desktop preview and your own one-minute CSV.
 
 **US stock data · Setup previews**
 
 [Massive — five daily bars](massive.md) · [Alpaca — one-minute bars from IEX](alpaca.md)
 
-Both guides use **Bring Your Own Key (BYOK)**. You get a key from the provider and Workbench downloads the bars directly to your computer. Community 0.1.12 does not include either connector. The [CSV walkthrough](#1-download-the-data) needs no key.
+Both guides use **Bring Your Own Key (BYOK)**. You get a key from the provider and Workbench downloads the bars directly to your computer. Community 0.1.12 does not include either connector. The [CSV walkthrough](#1-download-the-data) requires no key in Workbench.
 
 <details>
 <summary>Jump to a step</summary>
 
-1. [Download the data](#1-download-the-data)
+1. [Get data from your provider](#1-download-the-data)
 2. [Install and open Workbench](#2-install-and-open-workbench)
 3. [Import the minute bars](#3-import-the-minute-bars)
 4. [Run the baseline](#4-run-the-baseline)
@@ -27,20 +27,9 @@ Both guides use **Bring Your Own Key (BYOK)**. You get a key from the provider a
 
 ## 1. Download the data
 
-**[Download the one-minute CSV ↓](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/data/rb99_SHFE_import.csv)**
+Export one-minute bars for one instrument from your market data provider. Check the [CSV format](../data/README.md#read-the-csv-format) and note the source time zone.
 
-Save `rb99_SHFE_import.csv` in your Downloads folder. The file contains 427,664 one-minute bars for rb99.SHFE and is about 43 MB.
-
-<details>
-<summary>Check the file before importing</summary>
-
-The first row is 2 Jan 2018 at 09:00 and the last is 30 Mar 2023 at 22:59, both in Shanghai time. The row count excludes the header.
-
-If your browser opens a page of text, save the file with the `.csv` extension. If you inspect the data in a spreadsheet, close it without saving to preserve the timestamp format.
-
-[CSV format and data source](../data/README.md#read-the-csv-format)
-
-</details>
+The screenshots and results below use a [historical example](../data/README.md#data-source). Your dates, bar count and results will depend on your file.
 
 ## 2. Install and open Workbench
 
@@ -57,13 +46,13 @@ The desktop preview is available by invitation. There is no public installer yet
 
 ## 3. Import the minute bars
 
-In **Data Manager**, select **View CSV** and open `rb99_SHFE_import.csv`. The Terminal previews the first 50 rows. Your database has not changed yet.
+In **Data Manager**, select **View CSV** and open the CSV you exported. The Terminal previews the first 50 rows. Your database has not changed yet.
 
 > **Before importing**
 >
 > Check **Data Inventory** if you have used this instrument before. Importing replaces bars with the same symbol, exchange, interval and timestamp.
 
-Select **Import CSV → Choose CSV…** and choose the same file again. Enter these values exactly.
+Select **Import CSV → Choose CSV…** and choose the same file again. Match the fields to your file. The table shows the example settings.
 
 | Field | Value |
 | --- | --- |
@@ -76,7 +65,7 @@ Select **Import** once and wait for the confirmation.
 
 ![Import CSV dialog after a successful import of 427,664 bars, with Backtest With These Bars visible](import_complete.png)
 
-Look for **Imported 427,664 bars**.
+Compare the imported count with the number of bars in your file.
 
 <details>
 <summary>What if Workbench reports 4,996 gaps?</summary>
@@ -192,7 +181,7 @@ Did the strategy trade less often? If net P&L improved, check whether the differ
 | What you see | What to do |
 | --- | --- |
 | Only 50 rows are visible | **View CSV** is a preview. Use **Import CSV** to load the file. |
-| Import fails at line 132,198 with an older download | [Download the current CSV](../data/README.md#download-the-data). It excludes the row with a close below the recorded low. |
+| Import fails because a close is below the low | Check the flagged row against your provider’s records and the [CSV requirements](../data/README.md#read-the-csv-format). |
 | No backtest button after import | Check the import confirmation and **Logs**. If you closed the dialog, choose **Quanta → Welcome → Run a Backtest** and enter the series and dates manually. |
 | A ranking table without charts | Copy the chosen parameter values into the form and select **Run Backtest**. |
 

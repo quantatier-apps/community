@@ -6,9 +6,9 @@
 
 These rules apply to standard strategy callbacks when you backtest with completed one-minute bars in the Community 0.1.11 desktop preview. You can check the prices below in a spreadsheet.
 
-**[Download the RB99 one-minute CSV ↓](https://github.com/quantatier-apps/community/raw/refs/heads/main/docs/workbench/data/rb99_SHFE_import.csv)** · [Import instructions](../user_guide/README.md#3-import-the-minute-bars)
+[CSV format](../data/README.md#read-the-csv-format) · [Import instructions](../user_guide/README.md#3-import-the-minute-bars)
 
-Use `rb99.SHFE` and the `Asia/Shanghai` source time zone. All times below are Shanghai time. Row numbers count the header as row 1 in the unfiltered file.
+The example uses `rb99.SHFE` and the `Asia/Shanghai` source time zone. Your provider’s prices and row numbers may differ. All times below are Shanghai time. Row numbers count the header as row 1 in the unfiltered file.
 
 ## Time boundaries
 

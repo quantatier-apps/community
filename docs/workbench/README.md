@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | Tell us what you’d like to test and which OS you use. | Compare three settings of a built-in strategy without writing code. | Write a Python rule and trace its first simulated fill. |
 
-The guides and [one-minute sample data](data/README.md) are public. The desktop app is available by invitation only.
+The guides explain how to [import one-minute bars from your provider](data/README.md). The desktop app is available by invitation only.
 
 [![Quanta Workbench Welcome screen with strategy files, research tasks and a terminal](welcome.png)](welcome.png)
 
@@ -60,7 +60,7 @@ Keep your strategy code, market data and account details private.
 ## Community and feedback
 
 - [Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) about the guide or a strategy example.
-- [Report a problem](../../SUPPORT.md#workbench-preview) with the instructions or sample data.
+- [Report a problem](../../SUPPORT.md#workbench-preview) with the instructions or CSV import.
 - [Follow announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) for product updates.
 
 Keep personal information, account details, private strategies and restricted data out of public discussions.

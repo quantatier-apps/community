@@ -20,7 +20,7 @@ These links cover selected projects used in the desktop preview. For exact versi
 | Charts | [Plotly.py](https://github.com/plotly/plotly.py/blob/main/LICENSE.txt) |
 | Strategy research and backtesting | VeighNa (vn.py) · [Core](https://github.com/vnpy/vnpy/blob/master/LICENSE) · [CTA Strategy](https://github.com/vnpy/vnpy_ctastrategy/blob/main/LICENSE) · [CTA Backtester](https://github.com/vnpy/vnpy_ctabacktester/blob/main/LICENSE) · [Data Manager](https://github.com/vnpy/vnpy_datamanager/blob/main/LICENSE) · [SQLite adapter](https://github.com/vnpy/vnpy_sqlite/blob/main/LICENSE) |
 
-The [historical market data page](data/README.md#data-source) documents the sample CSV’s origin and the row excluded from the download.
+The [historical market data page](data/README.md#data-source) documents the origin of the historical example and the row excluded from it.
 
 ## License texts
 

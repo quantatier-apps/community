@@ -6,7 +6,7 @@ Use this community to find product information, follow updates, and get help wit
 
 **[Workbench User Guide](docs/workbench/user_guide/README.md)**
 
-1. [Download the one-minute data](docs/workbench/user_guide/README.md#1-download-the-data) and [set up the desktop preview](docs/workbench/user_guide/README.md#2-install-and-open-workbench).
+1. [Get one-minute bars from your provider](docs/workbench/user_guide/README.md#1-download-the-data) and [set up the desktop preview](docs/workbench/user_guide/README.md#2-install-and-open-workbench).
 2. [Import the CSV](docs/workbench/user_guide/README.md#3-import-the-minute-bars) and [run your first backtest](docs/workbench/user_guide/README.md#4-run-the-baseline).
 3. [Read the report](docs/workbench/user_guide/README.md#5-read-the-report), [compare three settings](docs/workbench/user_guide/README.md#6-compare-three-settings) and [open a second report](docs/workbench/user_guide/README.md#7-open-a-second-report).
 
