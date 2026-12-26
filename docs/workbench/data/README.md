@@ -2,24 +2,27 @@
 
 # Historical Market Data
 
+For your first run, use [75 synthetic bars](demo01_SHFE_1m.csv) and the [complete strategy in U01A](../user_guide/one_fill.md#prepare-the-example). No historical prices or data subscription are needed.
+
+For a chart with a decline and recovery, save [375 invented minute bars](demo05_SHFE_1m.csv) and use [U06A · The five-day example](../user_guide/backtests/run_range.md#five-days). Use `demo05.SHFE` for 12–16 January 2026. Each day has 75 rows. Both practice files use fictional prices and the database clock.
+
+Already have your own file? [Check the required columns](#read-the-csv-format), then [import it and verify the bars](../user_guide/data_to_bars.md).
+
 ## Download the data
 
-1. In your market data provider’s portal, choose one instrument and a date range you can access. Select **1 minute** and export the bars as CSV.
-2. Note the symbol, exchange and time zone used for the timestamps. Check the [required columns](#read-the-csv-format) before importing.
-
-This repository does not distribute market data.
+For US stock examples, [choose free daily or one-minute data](../user_guide/provider_setup.md). Prepare a CSV outside Workbench. Record the symbol, exchange, interval and source time zone. Both practice files above contain fictional prices.
 
 ## Import the CSV
 
-In **Data Manager**, choose **Import CSV** and select your file. Enter the symbol, exchange and source time zone from your export. Set the interval to `1 minute`.
+In **Data Manager**, choose **Import CSV** and select your file. Enter the symbol, exchange and source time zone from your export. Match the interval to the file. Both practice files use `1 minute`.
 
-[See the import steps and confirmation screen →](../user_guide/README.md#3-import-the-minute-bars)
+[U01B · Preview and import your CSV →](../user_guide/data_to_bars.md#2-preview-then-import)
 
 ## Run the backtest
 
-Choose **Backtest With These Bars** in the confirmation dialog. Workbench fills in the instrument, interval and date range.
+Choose **Backtest With These Bars** in the confirmation dialog. Workbench fills in the instrument, interval and date range. Check the strategy and costs, then choose **Run Backtest**. Wait for **Backtest completed** in **Logs** and verify the report’s contract and dates.
 
-[Continue with the first backtest in the User Guide →](../user_guide/README.md#4-run-the-baseline)
+[U01A · Run one day](../user_guide/one_fill.md#run-the-baseline) · [U06A · Run five days](../user_guide/backtests/run_range.md#five-days) · [U01C · Read the historical case](../user_guide/first_backtest.md)
 
 ## Read the CSV format
 
@@ -52,3 +55,5 @@ The example used the remaining 427,664 bars. No replacement price was inserted.
 ---
 
 [Get help with a CSV import](../../../SUPPORT.md#workbench-preview)
+
+[U02B · Find stored bars](../user_guide/answers/find_my_bars.md) · [T02 · Writing a Strategy](../engineering/README.md#writing-a-strategy) · [T04B · Time zones](../technical_reference/time_zones_and_trading_days.md)

@@ -4,13 +4,18 @@ Use this community to find product information, follow updates, and get help wit
 
 ## Start with Quanta Workbench
 
-**[Workbench User Guide](docs/workbench/user_guide/README.md)**
+**[Workbench Documentation →](docs/workbench/user_guide/README.md)**
 
-1. [Get one-minute bars from your provider](docs/workbench/user_guide/README.md#1-download-the-data) and [set up the desktop preview](docs/workbench/user_guide/README.md#2-install-and-open-workbench).
-2. [Import the CSV](docs/workbench/user_guide/README.md#3-import-the-minute-bars) and [run your first backtest](docs/workbench/user_guide/README.md#4-run-the-baseline).
-3. [Read the report](docs/workbench/user_guide/README.md#5-read-the-report), [compare three settings](docs/workbench/user_guide/README.md#6-compare-three-settings) and [open a second report](docs/workbench/user_guide/README.md#7-open-a-second-report).
+**[U01A · Run your first backtest](docs/workbench/user_guide/one_fill.md)** includes a Python strategy and 75 fictional prices. The exercise needs no data account.
 
-The desktop preview is [available by invitation](docs/workbench/README.md#early-access). The [Historical Market Data](docs/workbench/data/README.md) page is public.
+1. [Request an invitation](docs/workbench/README.md#early-access) or [install the Ubuntu preview](docs/workbench/user_guide/setup/install_community.md) if you have one.
+2. [Save the example files](docs/workbench/user_guide/one_fill.md#prepare-the-example) and [load the strategy](docs/workbench/user_guide/one_fill.md#load-the-strategy).
+3. [Import the minute bars](docs/workbench/user_guide/one_fill.md#check-the-data-before-running), [run one day](docs/workbench/user_guide/one_fill.md#run-the-baseline) and [check the trade](docs/workbench/user_guide/one_fill.md#explain-the-fill).
+4. [Save the two tables and change slippage](docs/workbench/user_guide/one_fill.md#keep-the-evidence-and-change-one-number).
+
+Next, [run five days](docs/workbench/user_guide/backtests/run_range.md#five-days), [check your own CSV](docs/workbench/user_guide/data_to_bars.md) or [choose a free data source](docs/workbench/user_guide/provider_setup.md).
+
+[U02 · Workbench Answers](docs/workbench/user_guide/README.md#workbench-answers) · [Workbench overview](docs/workbench/README.md)
 
 ## Start with Darwin
 

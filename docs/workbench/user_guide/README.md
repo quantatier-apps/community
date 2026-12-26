@@ -1,16 +1,134 @@
-<sub>[← Quanta Workbench Community](../README.md)</sub>
+<sub>[Quantatier](../../../README.md) / [Workbench Community](../README.md) / Documentation</sub>
 
-# User Guide
+<a id="user-guide"></a>
+<a id="u--user-guides"></a>
 
-How does the length of a moving average affect trading costs and drawdown?
+# Workbench Documentation
 
-Test the built-in strategy with fast averages of 8, 10 and 12 bars. Keep the slow average at 20 bars. You can run all three tests offline with the desktop preview and your own one-minute CSV.
+Community 0.1.12 · Ubuntu desktop preview · [Request access](../README.md#early-access)
 
-**US stock data · Setup previews**
+[Browse all 9 chapters](#all-chapters) · [Find a task](#choose-your-next-task) · [Get help](#workbench-answers)
 
-[Massive — five daily bars](massive.md) · [Alpaca — one-minute bars from IEX](alpaca.md)
+## Start here
 
-Both guides use **Bring Your Own Key (BYOK)**. You get a key from the provider and Workbench downloads the bars directly to your computer. Community 0.1.12 does not include either connector. The [CSV walkthrough](#1-download-the-data) requires no key in Workbench.
+Follow a single simulated trade from a CSV file to the daily result. The example includes the strategy and 75 fictional prices. You won’t need a market data account or any Python experience.
+
+1. [Install Community and open your workspace](setup/install_community.md). Already installed? Start at step 2.
+2. [Run your first backtest](one_fill.md). Find one buy of two contracts at 107.
+3. [Check the two exported tables](reports/save_report.md). Keep the two runs in separate folders.
+4. [Match the fill to the closing position](reports/reconcile_fill.md). Explain why two contracts remain open.
+
+## All chapters
+
+- **Getting started** — [First backtest](#getting-started) · [Installation](#installation-and-setup) · [Common questions](#workbench-answers)
+- **Running a study** — [Market data](#market-data) · [Strategy development](#strategy-development) · [Backtests](#running-backtests)
+- **Checking the results** — [Reports](#reading-reports) · [Charts](#charts-and-visualization) · [Research workflow](#research-workflow)
+
+<a id="getting-started"></a>
+
+### U01 · Getting Started
+
+- [U01A · Your first backtest with 75 one-minute bars](one_fill.md)
+- [U01B · Check your data before the first backtest](data_to_bars.md)
+- [U01C · Trace a simulated fill across a trading break](first_backtest.md)
+
+The first example includes both practice files. The historical case in U01C needs your own matching prices to reproduce the trade.
+
+<a id="workbench-answers"></a>
+
+### U02 · Workbench Answers
+
+- [U02A · Why is my strategy list empty?](answers/empty_strategy_list.md)
+- [U02B · I opened my CSV. Where are the rest of my bars?](answers/find_my_bars.md)
+- [U02C · Why did my backtest change?](answers/compare_runs.md)
+
+[Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) · [Report a problem](../../../SUPPORT.md#workbench-preview)
+
+<a id="market-data"></a>
+
+### U03 · Market Data
+
+- [U03A · Download daily stock bars from Massive](massive.md)
+- [U03B · Download one-minute stock bars from Alpaca](alpaca.md)
+
+[Choose a free data source or use your own CSV](provider_setup.md). Prepare the CSV outside Community 0.1.12. The short provider samples let you verify an import.
+
+<a id="installation-and-setup"></a>
+
+### U04 · Installation & Setup
+
+- [U04A · Install Community and open your first workspace](setup/install_community.md)
+- [U04B · Find your strategy, market data and results after reopening](setup/workspace_files.md)
+- [U04C · Check your work before and after an upgrade](setup/upgrade_check.md)
+
+<a id="strategy-development"></a>
+
+### U05 · Strategy Development
+
+- [U05A · Make a working copy of a strategy](strategy/strategy_copy.md)
+- [U05B · Test an entry rule at the exact threshold](strategy/entry_check.md)
+- [U05C · Find out why a strategy produced no fills](strategy/debug_strategy.md)
+
+<a id="running-backtests"></a>
+
+### U06 · Running Backtests
+
+- [U06A · Set the contract, bar interval and test dates](backtests/run_range.md)
+- [U06B · Enter trading costs in the right units](backtests/cost_inputs.md)
+- [U06C · Verify the settings that actually ran](backtests/run_checks.md)
+
+For the five-day exercise, [start with the 375 practice bars](backtests/run_range.md#five-days).
+
+<a id="reading-reports"></a>
+
+### U07 · Reading Reports
+
+- [U07A · Match a simulated fill to the closing position](reports/reconcile_fill.md)
+- [U07B · Check net return and maximum drawdown](reports/read_metrics.md)
+- [U07C · Save trades, daily results and run assumptions](reports/save_report.md)
+
+Use U07A for the one-day exercise and U07B for five days. Save your exports before starting another run.
+
+<a id="charts-and-visualization"></a>
+
+### U08 · Charts & Visualization
+
+- [U08A · Trace a drop in equity to a day with no fills](charts/equity_curve.md)
+- [U08B · Check whether a drawdown has recovered](charts/drawdown_path.md)
+- [U08C · Plot a simulated fill against minute prices](charts/price_context.md)
+
+U08A and U08B use the report charts. U08C uses a separate spreadsheet.
+
+<a id="research-workflow"></a>
+
+### U09 · Research Workflow
+
+- [U09A · Keep a research record you can use again](research/run_record.md)
+- [U09B · Run a control before and after a change](research/repeat_run.md)
+- [U09C · Ask someone else to reproduce one result](research/research_review.md)
+
+## Choose your next task
+
+- **Use my own prices** — [Check a CSV](data_to_bars.md) or [choose a data source](provider_setup.md). [Verify the run settings](backtests/run_checks.md) before comparing results.
+- **Change an entry rule** — [Make a copy](strategy/strategy_copy.md) and [test its threshold](strategy/entry_check.md).
+- **Explore a drawdown** — [Run five days](backtests/run_range.md#five-days), [read the figures](reports/read_metrics.md) and [trace the loss](charts/equity_curve.md).
+- **Repeat a study** — [Record the inputs](research/run_record.md), [repeat the control](research/repeat_run.md) and [ask a second reader](research/research_review.md).
+- **Get unstuck** — [Empty strategy list](answers/empty_strategy_list.md) · [Missing bars](answers/find_my_bars.md) · [Different results](answers/compare_runs.md) · [No fills](strategy/debug_strategy.md)
+
+[Back to the first exercise](#start-here) · [All chapters](#all-chapters)
+
+## Further reading
+
+For a closer look at trade costs, strategy code or timing, browse the [published T · Technical Articles](../engineering/README.md).
+
+## Compare moving average settings
+
+This separate exercise uses the earlier development screenshots. It requires your own matching **DoubleMaStrategy** file with `fast_window` and `slow_window` parameters. Community 0.1.12 does not supply this class. If it is absent, use the [U01A · One-fill exercise](one_fill.md) instead. Only compare runs of the same strategy version.
+
+<details>
+<summary>Open the optional comparison with your own strategy and price file</summary>
+
+With that class loaded, test fast averages of 8, 10 and 12 bars. Keep the slow average at 20 bars.
 
 <details>
 <summary>Jump to a step</summary>
@@ -33,12 +151,14 @@ The screenshots and results below use a [historical example](../data/README.md#d
 
 ## 2. Install and open Workbench
 
+For the short exercise, [U01A · The 75-bar guide](one_fill.md) has both files and all the steps. Continue below only if you have the separate moving average strategy for this comparison.
+
 The desktop preview is available by invitation. There is no public installer yet.
 
 1. [Request an invitation](../README.md#early-access) with your operating system and a question you want to test.
 2. Follow the installation instructions in your invitation. If you receive an Ubuntu `.deb` package, open it with the system software installer, check the package name and choose **Install**.
-3. Launch **Quanta Workbench Community** from your applications menu. If a previous workspace opens, choose **Quanta → Welcome**.
-4. Select **Import Market Data** to open **Data Manager**. You can leave the broker and data feed settings blank.
+3. Launch **Quanta Workbench Community** from your applications menu. If a folder trust prompt appears, [check the workspace first](setup/install_community.md#open-the-installed-application). If a previous workspace opens, choose **Quanta → Welcome**.
+4. Choose **Skip** if **Account** appears. If necessary, save your reviewed strategy file in the **strategies** folder and reopen the app. Select **Import Market Data** to open **Data Manager**.
 
 ![Welcome screen with Import Market Data in the lower left of the four tasks](../welcome.png)
 
@@ -46,7 +166,7 @@ The desktop preview is available by invitation. There is no public installer yet
 
 ## 3. Import the minute bars
 
-In **Data Manager**, select **View CSV** and open the CSV you exported. The Terminal previews the first 50 rows. Your database has not changed yet.
+In **Data Manager**, select **View CSV** and open the CSV you exported. The Terminal previews the first 50 rows. Your database has not changed yet. Return to the **Data Manager** tab.
 
 > **Before importing**
 >
@@ -74,11 +194,13 @@ The gap check flags intervals longer than one minute. A gap can include a sessio
 
 </details>
 
-Select **Backtest With These Bars** in the confirmation dialog. This opens **Backtest Manager** with the contract, interval and date range filled in.
+Select **Backtest With These Bars** in the confirmation dialog. This opens **Backtest Manager** and fills the contract, interval and date range. Until you complete a new test, the previous report can still appear below the form.
 
 ## 4. Run the baseline
 
-In **Run setup**, choose **DoubleMaStrategy** first. Selecting the strategy loads its starting parameters. A fast average reacts to recent prices sooner than a slow one. This strategy uses crossings between the two averages to change position.
+For the historical one-day example, [U01C · Use its own run settings](first_backtest.md#3-run-just-one-day). The moving-average comparison below uses a separate strategy and the full range.
+
+Continue only if **DoubleMaStrategy** is already available. Otherwise, follow [U01A · Run the public example](one_fill.md). In **Run setup**, select **DoubleMaStrategy**. Selecting the strategy loads its starting parameters. A fast average reacts to recent prices sooner than a slow one. This strategy uses crossings between the two averages to change position.
 
 ![Run setup for DoubleMaStrategy with the initial 10 and 20 bar windows](run_setup.png)
 
@@ -87,9 +209,9 @@ In **Run setup**, choose **DoubleMaStrategy** first. Selecting the strategy load
 | Contract and interval | `rb99.SHFE` at `1 minute` | Match the imported series. |
 | From and To | Keep the imported dates | In Shanghai time these are `2018-01-02` and `2023-03-30`. Other database time zones can shift the displayed dates. |
 | Commission rate | `0.0001` | Enter a decimal. This means 0.01% of traded value. |
-| Slippage | `1` | One price unit per fill. |
-| Contract size | `10` | Multiplier used to calculate profit, loss and trading costs. |
-| Price tick | `1` | Minimum price increment assumed for this test. |
+| Slippage | `1` | One price unit per contract traded. |
+| Contract multiplier | `10` | Multiplier used to calculate profit, loss and trading costs. |
+| Tick size | `1` | Minimum price increment assumed for this test. |
 | Initial capital | `1000000` | Starting account value. |
 
 ### Strategy parameters
@@ -103,6 +225,8 @@ Paste the following values into **Strategy parameters (JSON)**. A 10-bar window 
 Select **Run Backtest**. Follow **Logs** in the Terminal until you see **Backtest completed**. Scroll down in **Backtest Manager** to find **Backtest report** below the form if your window is narrow.
 
 ## 5. Read the report
+
+Use [U07 · Reading Reports](#reading-reports) for the practice files. For the historical day, start with [U01C · One trade and its costs](first_backtest.md#5-reconcile-the-daily-result-and-keep-a-copy). With a longer history, use the charts below to identify periods worth investigating.
 
 Check the contract and dates at the top. Expand **Run assumptions and metric definitions** to confirm the windows and costs actually used. The settings above are teaching assumptions. The source file does not document a contract roll method.
 
@@ -124,9 +248,11 @@ Read the headline figures in three groups.
 
 > **Save your baseline before the next run**
 >
-> The next run replaces the report. Record the 10/20 values in the [comparison table](#comparison-table) first.
+> The next completed run replaces the report. Save the results first. For the moving average exercise, record the 10/20 values in the [comparison table](#comparison-table).
 
-To keep the underlying data on your computer, use **Download trades ↓** when fills exist or expand **Daily results → Save CSV ↓**. Both export data rows only.
+To keep the underlying data on your computer, use **Download trades ↓** when fills exist and expand **Daily results → Save CSV ↓**. Both export data rows only.
+
+[T01B · Reconcile costs by hand](https://github.com/quantatier-apps/community/discussions/22) · [T01C · Check closing equity](https://github.com/quantatier-apps/community/discussions/23) · [U02C · Explain a changed result](answers/compare_runs.md)
 
 ## 6. Compare three settings
 
@@ -178,6 +304,8 @@ Did the strategy trade less often? If net P&L improved, check whether the differ
 
 ## If you get stuck
 
+[U02 · Look up an answer](#workbench-answers) for strategy loading, data or differences between two runs.
+
 | What you see | What to do |
 | --- | --- |
 | Only 50 rows are visible | **View CSV** is a preview. Use **Import CSV** to load the file. |
@@ -187,6 +315,8 @@ Did the strategy trade less often? If net P&L improved, check whether the differ
 
 If the problem persists, [get help with Workbench](../../../SUPPORT.md#workbench-preview). Include the step number and any error message.
 
+</details>
+
 ---
 
-[← Back to the product overview](../README.md)
+[U02 · Workbench Answers](#workbench-answers) · [U01A · First backtest](one_fill.md) · [Back to the product overview](../README.md)

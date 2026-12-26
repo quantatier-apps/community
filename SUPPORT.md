@@ -4,7 +4,9 @@ Choose the channel that best matches your question so others can find and follow
 
 ## Workbench preview
 
-For questions about the [Workbench User Guide](docs/workbench/user_guide/README.md) or [Historical Market Data](docs/workbench/data/README.md) page, use [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
+Check [U02A · Strategy list](docs/workbench/user_guide/answers/empty_strategy_list.md), [U02B · Stored bars](docs/workbench/user_guide/answers/find_my_bars.md) or [U02C · Different results](docs/workbench/user_guide/answers/compare_runs.md) first. Include your version and the earliest step where your result differed.
+
+For questions about the [U · User Guides](docs/workbench/user_guide/README.md) or [Historical Market Data](docs/workbench/data/README.md) page, use [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
 
 For a broken link or an import problem, [choose **Workbench preview feedback**](https://github.com/quantatier-apps/community/issues/new/choose). Name the file, step and error message. If you used your own file, share only the column names and remove any private information.
 

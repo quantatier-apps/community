@@ -1,71 +1,42 @@
-<sub>[Quanta Workbench Community](../README.md) / [User Guide](README.md) / [Historical Market Data](../data/README.md)</sub>
+<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [U03 · Market Data](README.md#market-data)</sub>
 
-# Download one-minute stock bars from Alpaca
+<a id="download-one-minute-stock-bars-from-alpaca"></a>
 
-This example uses an Alpaca paper account to download one-minute Apple (`AAPL`) bars from IEX for 9 January 2026. No deposit or order is required.
+# U03B · Download one-minute stock bars from Alpaca
 
-> **Setup preview** · Community 0.1.12 does not include the Alpaca connector. These steps describe the development version and have not been tested with a real account. For 0.1.12, [import a CSV](README.md#1-download-the-data) without a key.
+**Community 0.1.12 · Free US stock minute bars**
 
-## 1. Get your Alpaca paper keys
+Use a free [Alpaca paper account](https://docs.alpaca.markets/us/docs/paper-trading) for the opening ten minutes of AAPL on 9 January 2026. The example uses trades from IEX. Its volume can differ from a chart covering all US exchanges.
 
-1. [Sign up with Alpaca](https://app.alpaca.markets/signup) or sign in. A [Paper Only account](https://docs.alpaca.markets/us/docs/paper-trading) is enough for this example.
-2. In the [Alpaca dashboard](https://app.alpaca.markets/brokerage/dashboard/overview), switch to **Paper Trading**. Under **API Keys**, use your existing paper key pair if you have it. Otherwise, [generate a key pair](https://docs.alpaca.markets/us/docs/getting-started-with-alpaca-market-data).
-3. Save both the **API Key** (Key ID) and **Secret Key** in a password manager. Alpaca [shows the secret only once](https://alpaca.markets/learn/api-key-security-best-practices-for-alpaca-builders). Use the pair from the same paper account. Keep live credentials out of this example.
+You’ll request data outside Workbench and import a CSV. If you just want to run a strategy, [U01A includes the files you need](one_fill.md#prepare-the-example).
 
-**Bring Your Own Key (BYOK)** · Workbench uses your keys to request bars directly from Alpaca and saves them in your local database. Quantatier never needs a copy of your keys. Keep both values out of screenshots and support messages.
+## 1. Set up a paper account
 
-## 2. Fill in Workbench Settings
+Open the [Alpaca dashboard](https://app.alpaca.markets/), select **Paper** and generate a key ID and secret together. Save both as private variables in an external API client. Set the [authentication headers](https://docs.alpaca.markets/us/docs/about-market-data-api) `APCA-API-KEY-ID` and `APCA-API-SECRET-KEY` to those values. Keep both out of Workbench and your CSV.
 
-Open **Quanta → Settings… → Datafeed**. Enter the provider name first. Changing it clears the password box.
+## 2. Request one-minute bars
 
-| Field | What to enter |
+Send a `GET` request to `https://data.alpaca.markets/v2/stocks/bars` with these [historical bars parameters](https://docs.alpaca.markets/us/reference/stockbars).
+
+| Parameter | Value |
 | --- | --- |
-| `datafeed.name` | `alpaca` in lowercase |
-| `datafeed.username` | The paper **API Key ID**. Leave your email address out of this field. |
-| `datafeed.password` | The matching paper **Secret Key**. Keep your website password private. |
+| `symbols` / `timeframe` | `AAPL` / `1Min` |
+| `start` | `2026-01-09T14:30:00Z` |
+| `end` | `2026-01-09T14:39:59Z` |
+| `feed` / `adjustment` / `sort` | `iex` / `raw` / `asc` |
 
-Choose **Save**, then quit and reopen Workbench to load Alpaca. You can leave trading gateways disconnected. The first download checks your access.
+## 3. Save the CSV and check a minute
 
-<details>
-<summary>Change or remove the saved keys</summary>
+1. In a local JSON table editor, expand `bars.AAPL` into rows. Map `t,o,h,l,c,v` to `datetime,open,high,low,close,volume`.
+2. Keep the timestamps in UTC. Write `2026-01-09T14:30:00Z` as `2026-01-09 14:30:00`. Export a UTF-8 CSV.
+3. [Import your CSV](data_to_bars.md) with `AAPL`, `NASDAQ`, **1 minute** and `UTC`. In **Historical Bars** look for up to ten rows from 14:30 to 14:39 UTC. With **Data time zone** set to New York, the first minute reads 09:30. With Shanghai it reads 22:30 on this date. Compare the close and volume with the same [IEX feed](https://docs.alpaca.markets/us/docs/market-data-faq).
 
-Workbench saves the Key ID in ordinary local settings and the Secret Key in local secret storage for Alpaca. Leaving the password field blank keeps the saved secret. When you replace a pair, update both fields together.
+This short sample checks the import. The first strategy needs two completed half hours. Use the [75 one-minute bars in U01A](one_fill.md) to reproduce the fill.
 
-To remove both local values, keep `alpaca` selected, clear `datafeed.username`, tick **Remove saved password** and choose **Save**. This leaves the keys active at Alpaca. If they were exposed, regenerate them in the paper dashboard and update any other tools using that pair.
+---
 
-</details>
+**Next → [Import and verify your CSV](data_to_bars.md)**
 
-## 3. Download one-minute bars
+[All chapters](README.md#all-chapters) · [U03 · Market Data](README.md#market-data) · [Start here](README.md)
 
-Open **Quanta → Welcome → Import Market Data**. In **Data Manager**, check that **Data supplier** shows `alpaca`.
-
-> Check **Data Inventory** first. A download replaces existing `AAPL.NASDAQ` one-minute bars with matching timestamps, even if they came from another feed.
-
-Choose **Download Bars** and enter these values.
-
-| Symbol | Exchange | Interval | Start date | End date |
-| --- | --- | --- | --- | --- |
-| `AAPL` | `NASDAQ` | `1 minute` | `2026-01-09` | `2026-01-09` |
-
-Check **Data time zone** before submitting. For `America/New_York` or `UTC`, use the dates above. For `Asia/Shanghai`, set **End date** to `2026-01-10`. The regular session runs from 22:30 on Friday to 05:00 on Saturday in Shanghai. [How Workbench reads dates](../technical_reference/time_zones_and_trading_days.md)
-
-Select **Download Bars**. Workbench includes both dates. Leaving **End date** blank requests data through now.
-
-## 4. Check the saved bars
-
-When the downloaded bar count appears, choose **Close**. Expand **Data Inventory → 1 minute → NASDAQ** and select **AAPL.NASDAQ**. Under **Historical Bars**, enter the same dates and choose **View Bars**.
-
-In the Terminal, check the timestamps, prices and volume around the 09:30 New York open (22:30 in Shanghai). `NASDAQ` identifies where Apple is listed. The connector requests unadjusted trades from **IEX**, a single exchange. Volume and bar counts can differ from a [consolidated US market feed](https://docs.alpaca.markets/us/docs/market-data-faq).
-
-<details>
-<summary>No bars downloaded?</summary>
-
-Check **Logs** for the Data Manager message. If the supplier is unavailable, confirm that your build includes Alpaca before trying a different key.
-
-- **401** · Check both fields against the same paper key pair. If you replaced the keys, update both values.
-- **403** · Check your [market data access](https://docs.alpaca.markets/us/docs/about-market-data-api) and retry a completed trading day.
-- **No rows** · Check the date range and data time zone. A weekend or a period with no eligible trades can return no bars.
-
-</details>
-
-<sub>[Alpaca key guide](https://alpaca.markets/learn/api-key-security-best-practices-for-alpaca-builders) · [Massive setup](massive.md) · [Time zones and trading days](../technical_reference/time_zones_and_trading_days.md)</sub>
+Related guides · [Choose a data source](provider_setup.md) · [Historical Market Data](../data/README.md)

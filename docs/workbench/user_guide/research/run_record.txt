@@ -1,0 +1,33 @@
+Quanta Workbench Community | Research record
+Keep this file with your exports. Make a fresh copy for each study.
+
+Question
+Prediction and the result that would contradict it
+One change to test
+Software version and operating system
+Strategy filename, class and version
+Rules fixed in the file
+Strategy parameters (JSON)
+Source CSV or permitted data reference, retrieval date and adjustments
+Source time zone / database time zone
+Contract / interval / requested dates
+Expected first and last timestamp / number of rows
+Initial capital / multiplier / tick size
+Commission rate / slippage in price units
+
+For each run (baseline, change, repeat)
+  Folder and date
+  Changed field and value
+  Completed or stopped, and why
+  Observed first and last date
+  First fill (time with offset, direction, opening or closing, price and size)
+  Fill count / closing position
+  Totals for commission and slippage
+  Net P&L / final balance
+  Trade and daily export filenames
+
+First difference between controls
+First difference attributable to the changed input
+What the evidence supports
+Limits and unresolved questions
+Independent check (reviewer, date, help needed and outcome)

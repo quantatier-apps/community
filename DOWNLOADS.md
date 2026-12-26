@@ -2,9 +2,13 @@
 
 ## Workbench
 
-[User Guide](docs/workbench/user_guide/README.md) · [File format](docs/workbench/data/README.md#read-the-csv-format)
+**[First exercise · 75 synthetic minute bars](docs/workbench/data/demo01_SHFE_1m.csv)** · [U01A · Follow the one-fill guide](docs/workbench/user_guide/one_fill.md)
 
-Export one-minute bars from your market data provider. Workbench imports the CSV locally.
+On GitHub, open the file and choose **Download raw file**.
+
+[U · User Guides](docs/workbench/user_guide/README.md) · [File format](docs/workbench/data/README.md#read-the-csv-format)
+
+For historical data, [use your own CSV or get free stock bars](docs/workbench/user_guide/provider_setup.md).
 
 **[Request a Workbench invitation](docs/workbench/README.md#early-access)** to try the desktop app. There is no public Workbench installer. The first Community version covers offline research without a broker gateway. The installers below are for Darwin.
 

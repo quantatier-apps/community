@@ -9,7 +9,7 @@ title: "[Workbench preview] "
 Which page, step or file were you using?
 
 - [ ] Desktop walkthrough
-- [ ] One-minute CSV download or format
+- [ ] Synthetic CSV download or CSV format
 - [ ] Import into Data Manager
 - [ ] Backtest setup
 - [ ] Other documentation or link

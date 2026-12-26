@@ -1,66 +1,43 @@
-<sub>[Quanta Workbench Community](../README.md) / [User Guide](README.md) / [Historical Market Data](../data/README.md)</sub>
+<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [U03 · Market Data](README.md#market-data)</sub>
 
-# Download daily stock bars from Massive
+<a id="download-daily-stock-bars-from-massive"></a>
 
-This example covers five daily bars for Apple (`AAPL`) from 5 to 9 January 2026. You’ll check the dates and closing prices in Data Manager.
+# U03A · Download daily stock bars from Massive
 
-> **Setup preview** · Community 0.1.12 does not include the Massive connector. These steps describe the development version and have not been tested with a real account. For 0.1.12, [import a CSV](README.md#1-download-the-data) without a key.
+**Community 0.1.12 · Free US stock daily bars**
 
-## 1. Get your Massive API key
+Get five completed AAPL sessions with [Massive Stocks Basic](https://massive.com/pricing?product=stocks). The free plan lists two years of history and five requests per minute. Pick a completed week inside that window.
 
-1. [Create a Massive account](https://massive.com/dashboard/signup) or sign in. Check that your [Stocks plan](https://massive.com/pricing) covers the dates you want.
-2. Open [Dashboard → API Keys](https://massive.com/dashboard/keys) and copy your **API key**. Keep it private.
+You’ll request data outside Workbench and import a CSV. If you just want to run a strategy, [U01A includes the files you need](one_fill.md#prepare-the-example).
 
-**Bring Your Own Key (BYOK)** · Workbench uses your key to request bars directly from Massive and saves them in your local database. Quantatier never needs a copy of your key. Keep it out of screenshots and support messages.
+## 1. Set up a free account
 
-## 2. Fill in Workbench Settings
+Sign up for Stocks Basic and find [your API key](https://massive.com/dashboard/keys). In an external API client, save it as a private variable. Use [Bearer authentication](https://massive.com/docs/rest/quickstart) and keep the key out of Workbench and your CSV.
 
-Open **Quanta → Settings… → Datafeed**. Enter the provider name first. Changing it clears the password box.
+## 2. Request five daily bars
 
-| Field | What to enter |
+Send a `GET` request to [Custom Bars](https://massive.com/docs/rest/stocks/aggregates/custom-bars) with these settings. Replace `YOUR_KEY` with the private variable.
+
+| Setting | Value |
 | --- | --- |
-| `datafeed.name` | `massive` in lowercase |
-| `datafeed.username` | Leave blank. Clear any previous provider’s username. |
-| `datafeed.password` | Paste the **Massive API key**. Keep your website password private. |
+| URL | `https://api.massive.com/v2/aggs/ticker/AAPL/range/1/day/2026-01-05/2026-01-09` |
+| Header | `Authorization: Bearer YOUR_KEY` |
+| Query parameters | `adjusted=false` and `sort=asc` |
 
-Choose **Save**, then quit and reopen Workbench to load Massive. You can leave trading gateways disconnected. The first download checks your access.
+Check that `ticker` is `AAPL`, `adjusted` is `false` and `results` contains five bars. If the response reports a limit, check the dates and your request allowance before saving a file.
 
-<details>
-<summary>Change or remove the saved key</summary>
+## 3. Save the CSV and check a close
 
-Workbench stores the API key in its local secret storage for Massive. Leaving the password field blank keeps the saved key. To replace it, paste the new key and save. To remove the local copy, leave `massive` selected, tick **Remove saved password** and choose **Save**. If a key was exposed, replace it in your Massive account as well.
+1. In a local JSON table editor, expand `results` to one row per day. Keep `t,o,h,l,c,v` in that order.
+2. Convert `t` from Unix milliseconds to the trading date in `America/New_York`. Write the date as `YYYY-MM-DD 00:00:00`. Rename the columns to `datetime,open,high,low,close,volume` and export a UTF-8 CSV.
+3. [Import your CSV](data_to_bars.md) with `AAPL`, `NASDAQ` and **1 day**. Choose `America/New_York` if prompted. In **Historical Bars**, check 5–9 January 2026 and compare the final close with `c` on the last row.
 
-</details>
+This short sample checks the import. The first strategy needs two completed half hours. Use the [75 one-minute bars in U01A](one_fill.md) to reproduce the fill.
 
-## 3. Download five daily bars
+---
 
-Open **Quanta → Welcome → Import Market Data**. In **Data Manager**, check that **Data supplier** shows `massive`.
+**Next → [Import and verify your CSV](data_to_bars.md)**
 
-> Check **Data Inventory** first. A download replaces any existing daily bars for `AAPL.NASDAQ` on the same dates, even if you obtained them from another provider.
+[All chapters](README.md#all-chapters) · [U03 · Market Data](README.md#market-data) · [Start here](README.md)
 
-Choose **Download Bars** and enter these values.
-
-| Symbol | Exchange | Interval | Start date | End date |
-| --- | --- | --- | --- | --- |
-| `AAPL` | `NASDAQ` | `1 day` | `2026-01-05` | `2026-01-09` |
-
-Select **Download Bars**. Workbench includes both dates. An empty **End date** requests data through now, which can exceed the [Stocks Basic end-of-day limit](https://massive.com/knowledge-base/article/on-the-free-basic-plan-when-can-i-pull-the-previous-trading-days-data).
-
-## 4. Check the saved bars
-
-For this range, expect **Downloaded 5 bars.** Choose **Close**. Expand **Data Inventory → 1 day → NASDAQ** and select **AAPL.NASDAQ**. Under **Historical Bars**, enter the same two dates and choose **View Bars**.
-
-Look for one row per trading day from 5 to 9 January in the Terminal. Compare the **Close** values using unadjusted prices. Workbench requests raw bars, so a split-adjusted chart may differ.
-
-<details>
-<summary>No bars downloaded?</summary>
-
-Check **Logs** for the Data Manager message. If the supplier is unavailable, confirm that your build includes Massive before trying a different key.
-
-- **401** · Paste the API key again in `datafeed.password`.
-- **403** · Check your plan and use a completed date in its history window. Stocks Basic releases the day’s bars at 8:15 p.m. New York time.
-- **429** · Wait before trying again. [Stocks Basic allows five requests per minute](https://massive.com/knowledge-base/article/what-is-the-request-limit-for-massives-restful-apis).
-
-</details>
-
-<sub>[Massive API guide](https://massive.com/docs/rest/quickstart) · [Alpaca setup](alpaca.md) · [Time zones and trading days](../technical_reference/time_zones_and_trading_days.md)</sub>
+Related guides · [Choose a data source](provider_setup.md) · [Historical Market Data](../data/README.md)
