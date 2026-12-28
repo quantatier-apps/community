@@ -24,7 +24,7 @@ The first exercise includes a strategy and 75 synthetic one-minute bars. You can
 
 ## Workbench Documentation
 
-[All 26 guides](docs/workbench/user_guide/README.md) · [Technical articles](docs/workbench/engineering/README.md) · [Get help](SUPPORT.md#workbench-preview)
+[All 27 guides](docs/workbench/user_guide/README.md) · [Technical articles](docs/workbench/engineering/README.md) · [Get help](SUPPORT.md#workbench-preview)
 
 <details open>
 <summary><strong>Installation &amp; Setup</strong></summary>
@@ -51,8 +51,11 @@ The first exercise includes a strategy and 75 synthetic one-minute bars. You can
 <details>
 <summary><strong>Market Data</strong></summary>
 
+[Use your own CSV](docs/workbench/user_guide/data_to_bars.md) · [Choose a data source](docs/workbench/user_guide/provider_setup.md) · [Find imported bars](docs/workbench/user_guide/data_to_bars.md#3-check-the-stored-rows)
+
 - [U03A · Download daily stock bars from Massive](docs/workbench/user_guide/massive.md)
 - [U03B · Download one-minute stock bars from Alpaca](docs/workbench/user_guide/alpaca.md)
+- [U03C · Do I need to set up Datafeed or enter API keys?](docs/workbench/user_guide/datafeed_settings.md)
 
 <sub>[Open chapter U03](docs/workbench/user_guide/README.md#market-data)</sub>
 

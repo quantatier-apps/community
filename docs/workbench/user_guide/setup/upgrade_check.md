@@ -6,15 +6,15 @@ Use this checklist when you receive a new installer. First check whether you can
 
 ## Before replacing the application
 
-1. Record the installed version. Run [U01A · The 75-minute example](../one_fill.md) with slippage **1**. Export the trades and daily results to a folder labelled with the old version. Write down the settings and database time zone.
-2. Save your editor buffers and quit Workbench. In your file manager, show hidden files. On the default Ubuntu setup, make private backup copies of the entire `~/.qtworkbench` and `~/strategies` folders. Include source CSVs and exports stored elsewhere.
-3. Open the backup location. Check that the strategy and database files are present and that you can read your saved result tables. Keep the backup outside the installation and active data folders. It can contain private settings.
+1. Record the installed version. Run [U01A · The 75-minute example](../one_fill.md) with slippage **1**. Export the trades and daily results to a folder labelled with the old version. Write down the run settings and the **Data time zone** shown in **Data Manager**.
+2. Save your work and quit Workbench. In Ubuntu **Files**, open **Home** and press **Ctrl+H** to show hidden files. On a default installation, copy the entire `.qtworkbench` and `strategies` folders to a private backup location. Include source CSVs and exports stored elsewhere.
+3. Open the backup location. Confirm that both folders were copied and that you can read your saved result tables. Keep the backup outside the installation and active data folders. It can contain private settings.
 
 ## When you receive a newer build
 
 Use the replacement package and upgrade instructions supplied with the invitation. Keep the original backup intact. This preview has no public update schedule.
 
-Reopen under the same Ubuntu user account. Check the application version, confirm the strategy class loads and query the original 75 rows. Run the exercise with the recorded settings and save the new exports separately.
+Reopen under the same Ubuntu user account. Check the application version, confirm the strategy class loads and [find the original 75 bars in Data Manager](workspace_files.md#try-reopening-without-importing-again). Run the exercise with the recorded settings and save the new exports separately.
 
 | Check | Reference result |
 | --- | --- |

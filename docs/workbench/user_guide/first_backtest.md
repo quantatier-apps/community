@@ -22,9 +22,9 @@ To follow the trade on paper, [go directly to step 4](#4-trace-the-fill). Replay
 
 Follow [U01B · Check your data before the first backtest](data_to_bars.md) to import and inspect the bars. Select your own series at **1 minute**. The example uses `rb99.SHFE`. If it’s already in **Data Inventory**, check the series before importing another copy. Importing replaces matching bars.
 
-For the figures below, **Data time zone** must be `Asia/Shanghai`. Check **2 January 2018** in **Historical Bars**. You should see 345 rows from 09:00 through 22:59. The full example file covers several years.
+The figures below use `Asia/Shanghai`. If **Data Manager → Data time zone** shows that value and your file matches the example, select **2 January 2018** in **Historical Bars** and choose **View Bars**. Expect 345 rows from 09:00 through 22:59.
 
-If your database uses a different clock, read [T04B · Time Zones and Trading Days](../technical_reference/time_zones_and_trading_days.md) before comparing runs. Choosing SHFE or selecting a CSV source time zone does not change the database clock. Keep your existing settings. With different date boundaries, your daily totals can differ.
+If **Data time zone** differs, keep your settings. Use the dates shown in **Historical Bars** and compare the same minutes. A session can cross midnight on your screen, changing the daily totals. Always set **Source time zone** to match the file. [T04B · Time Zones and Trading Days](../technical_reference/time_zones_and_trading_days.md) gives a worked example.
 
 ## 3. Run just one day
 
@@ -36,7 +36,7 @@ In **Run setup**, select the strategy first. Its name in the list is the class n
 | --- | --- |
 | Strategy | `MovingAverageThresholdStrategy` |
 | Contract and Interval | `rb99.SHFE` and `1 minute` |
-| From and To | `2018-01-02` in both fields |
+| From and To | `2018-01-02` in both fields for Shanghai time. For other time zones, use the dates you checked in step 2. |
 | Commission rate (decimal) | `0.0001` (0.01% of traded value) |
 | Slippage (price units) | `1` |
 | Contract multiplier | `10` |
@@ -96,7 +96,7 @@ The fill time, price and volume stay the same. Slippage is charged separately. T
 | What you see | What to check first |
 | --- | --- |
 | No strategy classes were loaded | Check the saved `.py` file, its folder and **Logs**. Quit and reopen Workbench after saving it. |
-| Too many dates or no rows | Check both dates, the case of `rb99`, the one-minute interval and the database time zone. |
+| Too many dates or no rows | Check both dates against **Historical Bars**, the case of `rb99`, the one-minute interval and **Data time zone**. |
 | No fill or a different fill | Check the three-point rule, the two rows around the break and the replay log. |
 | Matching fill, different net result | Compare the closing position and price, multiplier, decimal commission rate and slippage. |
 

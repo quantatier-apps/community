@@ -8,7 +8,7 @@ Run a strategy on your desktop, find **one simulated buy of two contracts at 107
 
 ## Prepare the example
 
-Open **Quanta Workbench Community 0.1.12** on Ubuntu. [Install the preview](setup/install_community.md) if needed. If the folder trust prompt appears, choose **Trust Folder & Continue** only for a folder whose contents you trust. Choose **Skip** at **Account**. This exercise works offline once you have the files below.
+Open **Quanta Workbench Community 0.1.12** on Ubuntu. [Install the preview](setup/install_community.md) if needed. If the folder trust prompt appears, choose **Trust Folder & Continue** only for a folder whose contents you trust. If **Account** appears, choose **Skip**. This exercise works offline once you have the files below.
 
 | Save this file | What to do with it |
 | --- | --- |
@@ -75,9 +75,17 @@ Quit Workbench and reopen it. Choose **Quanta → Welcome → Run a Backtest**. 
 | Symbol | `demo01` in lowercase |
 | Exchange | `SHFE` |
 | Interval | `1 minute` |
-| Source time zone | Type the name shown under **Data time zone**, such as `UTC` or `Asia/Shanghai`. This exercise uses your database clock. |
+| Source time zone | For this practice file, enter the **Data time zone** you noted in step 1, such as `UTC` or `Asia/Shanghai`. |
 
-Choose **Import** once. Expect **75 bars**. Choose **Close** and select **Data Inventory → 1 minute → SHFE → demo01.SHFE**. If necessary, choose **Refresh**. In **Historical Bars**, set both dates to **9 January 2026** (shown as `01/09/2026` for `mm/dd/yyyy`) and choose **View Bars**. Scroll within the table. The 09:59 close should be 108 and the 10:00 open should be 107. The last minute is 10:14.
+Choose **Import** once. Expect **75 bars**, then choose **Close**.
+
+### Check the imported minutes
+
+1. Select **Data Inventory → 1 minute → SHFE → demo01.SHFE**. If necessary, choose **Refresh**.
+2. In **Historical Bars**, set both dates to **9 January 2026** (shown as `01/09/2026` for `mm/dd/yyyy`) and choose **View Bars**.
+3. Scroll to **09:59**. The close should be **108** and the next minute should open at **107**. The last minute is 10:14.
+
+The backtest uses these saved bars. You can [find them again after reopening Workbench](setup/workspace_files.md) without importing the file again.
 
 <details>
 <summary>See the import confirmation with 75 bars</summary>

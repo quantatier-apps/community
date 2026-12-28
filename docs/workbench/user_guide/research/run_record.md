@@ -13,7 +13,7 @@ Create a private folder for the study. Add a text file with the following headin
 | Question | What changes when the rate rises from 0.0001 to 0.0002? |
 | Prediction | Same execution. Commission increases by 0.214 and net P&L falls by 0.214. |
 | Fixed input | Community 0.1.12, [U01A practice strategy](../one_fill.md#load-the-strategy), three-point threshold, `{}` |
-| Prices | [demo01_SHFE_1m.csv](../../data/demo01_SHFE_1m.csv), 75 rows, 9 January 2026. Write down your actual source and database time zones. |
+| Prices | [demo01_SHFE_1m.csv](../../data/demo01_SHFE_1m.csv), 75 rows, 9 January 2026. Record **Source time zone** from the import form and **Data time zone** from Data Manager. |
 | Baseline | `demo01.SHFE`, 1 minute, same date at both ends, initial capital 1,000,000, multiplier 10, tick size 1, slippage 1 |
 | Exception to investigate | Any change to execution time, direction, price or quantity |
 

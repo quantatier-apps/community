@@ -29,6 +29,8 @@ Pick a task in the **[U · User Guides](user_guide/README.md)**. Each guide tell
 | Your next question | Where to start |
 | --- | --- |
 | Can I use my own prices? | [U01B · Check a CSV](user_guide/data_to_bars.md) or [U03 · Choose a free data source](user_guide/provider_setup.md) |
+| Where do I enter my Alpaca or Massive keys? | [U03C · Use your keys outside Workbench](user_guide/datafeed_settings.md) |
+| Can I reuse the bars I imported? | [U04B · Find your data after reopening](user_guide/setup/workspace_files.md) |
 | Why is my strategy list empty? | [U02A · Find and load a strategy](user_guide/answers/empty_strategy_list.md) |
 | What happens if I change the entry rule? | [U05A · Make a copy](user_guide/strategy/strategy_copy.md) and [U05B · Test the threshold](user_guide/strategy/entry_check.md) |
 | How do I measure a drawdown? | [U06A · Run five days](user_guide/backtests/run_range.md#five-days), [U07B · Check the figures](user_guide/reports/read_metrics.md) and [U08B · Find the recovery](user_guide/charts/drawdown_path.md) |

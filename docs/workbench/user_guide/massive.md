@@ -10,6 +10,8 @@ Get five completed AAPL sessions with [Massive Stocks Basic](https://massive.com
 
 You’ll request data outside Workbench and import a CSV. If you just want to run a strategy, [U01A includes the files you need](one_fill.md#prepare-the-example).
 
+[U03C · Where do I enter my Massive key?](datafeed_settings.md)
+
 ## 1. Set up a free account
 
 Sign up for Stocks Basic and find [your API key](https://massive.com/dashboard/keys). In an external API client, save it as a private variable. Use [Bearer authentication](https://massive.com/docs/rest/quickstart) and keep the key out of Workbench and your CSV.

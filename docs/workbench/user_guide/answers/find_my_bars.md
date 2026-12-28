@@ -4,7 +4,9 @@
 
 # U02B · I opened my CSV. Where are the rest of my bars?
 
-**If the screen shows 50 rows, check the tab first.** In the 0.1.12 preview, **View CSV** shows up to 50 rows of the file. It leaves the local database unchanged.
+**Seeing only 50 rows?** In Community 0.1.12, **View CSV** previews up to 50 rows without importing the file.
+
+To see what Workbench saved, open **Data Manager → Data Inventory** and select your instrument. In **Historical Bars**, set both dates and choose **View Bars**. You can do this again after reopening Workbench.
 
 | What you see | What to do |
 | --- | --- |
@@ -18,12 +20,12 @@
 
 | File | Expected check |
 | --- | --- |
-| [U01A · 75 invented minutes](../one_fill.md) | `demo01.SHFE`, 9 January 2026, 09:00–10:14 when the source matches the database clock. |
+| [U01A · 75 invented minutes](../one_fill.md) | `demo01.SHFE`, 9 January 2026, 09:00–10:14 when **Source time zone** matches **Data time zone**. |
 | [U06A · Five invented days](../backtests/run_range.md#five-days) | `demo05.SHFE`, 12–16 January 2026. Expect 375 minutes across five days, 75 per day. |
 | [U01B · Your own export](../data_to_bars.md#3-check-the-stored-rows) | Match the interval, first and last timestamps, then compare the close and volume of one row. |
 | [U01C · Historical case](../first_backtest.md) | `rb99.SHFE`, 345 minutes on 2 January 2018 in Shanghai time. The original demonstration used 427,664 rows. Your count depends on your export. |
 
-For real prices use the actual time zone of the source. If your database uses a different clock, compare the same instant. For example, 09:00 in Shanghai is 01:00 UTC on that date. Reimporting is unnecessary if the stored observations already match.
+For real prices, set **Source time zone** to the time zone of the file. If **Data time zone** differs, compare the same instant. For example, 09:00 in Shanghai is 01:00 UTC on that date. A difference in the displayed hour alone is no reason to import again.
 
 ---
 

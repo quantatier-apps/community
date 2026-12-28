@@ -48,8 +48,11 @@ The first example includes both practice files. The historical case in U01C need
 
 ### U03 · Market Data
 
+[Already have a CSV?](data_to_bars.md#2-preview-then-import) Preview it, import it once and [check a saved bar](data_to_bars.md#3-check-the-stored-rows). You can reuse the bars in later backtests.
+
 - [U03A · Download daily stock bars from Massive](massive.md)
 - [U03B · Download one-minute stock bars from Alpaca](alpaca.md)
+- [U03C · Do I need to set up Datafeed or enter API keys?](datafeed_settings.md)
 
 [Choose a free data source or use your own CSV](provider_setup.md). Prepare the CSV outside Community 0.1.12. The short provider samples let you verify an import.
 
@@ -166,7 +169,7 @@ The desktop preview is available by invitation. There is no public installer yet
 
 ## 3. Import the minute bars
 
-In **Data Manager**, select **View CSV** and open the CSV you exported. The Terminal previews the first 50 rows. Your database has not changed yet. Return to the **Data Manager** tab.
+In **Data Manager**, select **View CSV** and open the CSV you exported. The Terminal previews up to 50 rows. To import the file, return to the **Data Manager** tab.
 
 > **Before importing**
 >
@@ -207,7 +210,7 @@ Continue only if **DoubleMaStrategy** is already available. Otherwise, follow [U
 | Field | First run | What to check |
 | --- | --- | --- |
 | Contract and interval | `rb99.SHFE` at `1 minute` | Match the imported series. |
-| From and To | Keep the imported dates | In Shanghai time these are `2018-01-02` and `2023-03-30`. Other database time zones can shift the displayed dates. |
+| From and To | Keep the imported dates | In Shanghai time these are `2018-01-02` and `2023-03-30`. If **Data time zone** differs, use the dates shown in **Historical Bars**. |
 | Commission rate | `0.0001` | Enter a decimal. This means 0.01% of traded value. |
 | Slippage | `1` | One price unit per contract traded. |
 | Contract multiplier | `10` | Multiplier used to calculate profit, loss and trading costs. |

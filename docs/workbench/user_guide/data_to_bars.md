@@ -16,7 +16,12 @@ Use a local file for one instrument and one interval. You can complete the impor
 
 If you need a file, [try 75 fictional bars](one_fill.md) or [get free stock data](provider_setup.md). The two free data examples check the import. Use the 75-bar practice file for the first strategy run.
 
-Open **Quanta → Welcome → Import Market Data**. In **Data Manager**, note the **Data time zone**. This is the clock Workbench uses to display intraday bars and select backtest dates.
+Open **Quanta → Welcome → Import Market Data**. Check the two time zones before comparing a minute in your file with the one on screen.
+
+| Where to look | What it means |
+| --- | --- |
+| **Data Manager → Data time zone** | Workbench displays minute bars and selects backtest dates in this time zone. Leave it as shown. |
+| **Import CSV → Source time zone** | Enter the time zone used for timestamps in your file. For example, use `UTC` if the file records the New York open on 9 January 2026 as 14:30 UTC. |
 
 ### Prepare your own CSV
 
@@ -34,7 +39,7 @@ Two rows are enough to check the file format. A strategy that needs a longer pri
 
 ## 2. Preview, then import
 
-1. Choose **View CSV** and open the file. This previews up to 50 data rows. Check the header, first timestamp and decimal places. The preview leaves your database unchanged. Return to the **Data Manager** tab.
+1. Choose **View CSV** and open the file. This previews up to 50 data rows without importing them. Check the header, first timestamp and decimal places. Return to the **Data Manager** tab.
 2. Look in **Data Inventory** for the same instrument and interval. **An import replaces stored bars with matching timestamps for that series.** Preserve both original files if you plan to compare two sources. If your desired series already matches, [check the stored rows](#3-check-the-stored-rows) without importing again.
 3. Choose **Import CSV → Choose CSV…** and select the file again. Pick the row below that matches your file.
 
@@ -46,11 +51,11 @@ Two rows are enough to check the file format. A strategy that needs a longer pri
 | [U01A · One day](one_fill.md) | `demo01`, `SHFE` | 1 minute | Match **Data time zone** |
 | [U06A · Five days](backtests/run_range.md#five-days) | `demo05`, `SHFE` | 1 minute | Match **Data time zone** |
 
-The last two files use fictional prices and the database clock by design. Keep your existing database time zone.
+The last two files use fictional prices. For these exercises, set **Source time zone** to match **Data time zone** in Data Manager.
 
 Click **Import** once. Compare the imported count with your CSV, excluding the header. The count includes replacements. It can differ from the increase in your inventory.
 
-**Where did the data go?** Import copies the bars into the local database shared by Data Manager and Backtester. On a default Ubuntu setup the file is `~/.qtworkbench/database.db` in your home folder. You can inspect the stored rows inside Workbench. No upload is required.
+Workbench saves the imported bars on your computer. You can [reuse them after reopening Workbench](setup/workspace_files.md).
 
 ## 3. Check the stored rows
 
@@ -63,7 +68,7 @@ Click **Import** once. Compare the imported count with your CSV, excluding the h
 <details>
 <summary>Optional check for readers following the 2018 historical case</summary>
 
-The [U01C historical case](first_backtest.md) used `rb99.SHFE`. See the [source notes](../data/README.md#data-source) for the original series. This guide does not distribute the price file. With matching minute bars and a Shanghai database clock, 2 January 2018 had 345 rows. The first page showed `1–128 / 345`. The first and last minute labels were 09:00 and 22:59. The 11:29 row was followed by 13:30. Check breaks against the trading schedule before treating them as gaps.
+The [U01C historical case](first_backtest.md) used `rb99.SHFE`. See the [source notes](../data/README.md#data-source) for the original series. This guide does not distribute the price file. With matching minute bars and `Asia/Shanghai` shown under **Data time zone**, 2 January 2018 had 345 rows. The first page showed `1–128 / 345`. The first and last minute labels were 09:00 and 22:59. The 11:29 row was followed by 13:30. Check breaks against the trading schedule before treating them as gaps.
 
 </details>
 
@@ -84,7 +89,7 @@ If the import confirmation is still open, **Backtest With These Bars** transfers
 
 ## Can I download directly from a provider?
 
-Community 0.1.12 has no built-in connection to Massive or Alpaca. [Get daily or minute bars](provider_setup.md) outside Workbench and import the CSV. Keep API keys out of your files and screenshots.
+Community 0.1.12 has no built-in connection to Massive or Alpaca. [Get daily or minute bars](provider_setup.md) outside Workbench and import the CSV. [U03C](datafeed_settings.md) shows where to use your API keys.
 
 ---
 

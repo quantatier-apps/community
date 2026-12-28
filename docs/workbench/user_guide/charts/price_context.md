@@ -7,7 +7,7 @@ The [U01A · 75-minute exercise](../one_fill.md) produces a buy at 107 after a s
 ## Match the two files
 
 1. Use the `slippage_1` trade export for the one-day run. If that report is still open, choose **Download trades ↓**. Find the `demo01.SHFE` row for 9 January 2026. Check the time, price and volume. Expect **10:00, 107, two contracts**.
-2. Open a copy of the [sample CSV](../../data/demo01_SHFE_1m.csv). Leave the original untouched. In U01A the file clock matches the database clock. Check the time zone in the trade export before matching a different file.
+2. Open a copy of the [sample CSV](../../data/demo01_SHFE_1m.csv). Leave the original untouched. In U01A you matched **Source time zone** to **Data time zone**, so you can compare the times directly. For other files, check the time zone in the trade export first.
 3. In a new sheet, copy columns **C** (minute start) and **G** (close) for rows 59–64, counting the header as row 1. The six minutes run from 09:57 through 10:02. Label the columns **Minute** and **Close**. Add **Fill** and **Reference**.
 
 ## Mark the decision and the fill

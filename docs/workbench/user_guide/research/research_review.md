@@ -6,7 +6,7 @@ Can a second reader recover the same result without watching you operate Workben
 
 ## Give the reader the inputs
 
-Send the reader the following instructions with a copy of the [blank run record](run_record.txt). Include the version and the source and database time zones you used. Keep your results separate until the reader has recorded theirs.
+Send the reader the following instructions with a copy of the [blank run record](run_record.txt). Include your Workbench version, **Source time zone** from the import form and **Data time zone** from Data Manager. Keep your results separate until the reader has recorded theirs.
 
 1. Use Community 0.1.12 and the [complete strategy from U01A](../one_fill.md#load-the-strategy). Keep the original three-point rule and `{}` for parameters.
 2. Import [the 375 invented bars](../../data/demo05_SHFE_1m.csv) as `demo05.SHFE` at one minute. Match the file clock to **Data time zone**. Use the [U06A settings](../backtests/run_range.md#five-days).

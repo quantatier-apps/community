@@ -14,6 +14,8 @@
 
 **Using Massive or Alpaca?** Each example uses your own free account, an external API client to request prices and a local table editor to convert the JSON response to CSV. In Community 0.1.12, use **Import CSV** for these providers. Leave **Settings → Datafeed** unchanged.
 
+[U03C · Where do I enter my API keys?](datafeed_settings.md)
+
 | In the provider response | In the CSV |
 | --- | --- |
 | `t` | `datetime` after the time conversion in the provider guide |
@@ -24,9 +26,10 @@ Use these short samples to check prices and dates. To reproduce the first simula
 ## CSV checklist
 
 1. Use one instrument and one interval per file. Save it as UTF-8 with the columns `datetime,open,high,low,close,volume`.
-2. Open **Data Manager → View CSV**. Check the first timestamp and price. The preview leaves your database unchanged.
-3. Choose **Import CSV**, select the file again and match the interval and source time zone. Existing bars with the same instrument, interval and timestamp will be replaced.
-4. Open **Historical Bars** and compare one timestamp, close and volume with your original.
+2. Open **Data Manager → View CSV**. Check the first timestamp and price. This previews up to 50 rows without importing them.
+3. Check **Data Inventory** first. An import replaces bars with the same symbol, exchange, interval and timestamp.
+4. Choose **Import CSV → Choose CSV…**. Select the file again, enter its symbol, exchange, interval and **Source time zone**, then choose **Import**.
+5. Close the confirmation and select the instrument in **Data Inventory**. In **Historical Bars**, set the dates and choose **View Bars**. Compare one close and volume with the original, allowing for the **Data time zone** shown on screen.
 
 [See the CSV template and import steps](data_to_bars.md) · [Try the 75-bar practice file](one_fill.md)
 

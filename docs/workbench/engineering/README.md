@@ -42,7 +42,7 @@ Read the overview and the three practical articles in sequence. Keep the **same 
 | [T02C · Backtest a 15-Minute Entry Rule](https://github.com/quantatier-apps/community/discussions/26) | Explain why 23 decision points lead to six comparisons and one order. |
 | [T02D · Verify Simulated Fills and Net P&L](https://github.com/quantatier-apps/community/discussions/27) | Reconcile the 13:30 fill. Save the baseline before changing the threshold. |
 
-Check the [data source](../data/README.md#data-source) and [T04B · Database clock](../technical_reference/time_zones_and_trading_days.md) before reproducing the figures. For a separate cost experiment, see [U01C · Hold the rule fixed and change slippage](../user_guide/first_backtest.md#6-change-one-assumption).
+Check the [data source](../data/README.md#data-source) and [T04B · Time Zones and Trading Days](../technical_reference/time_zones_and_trading_days.md) before reproducing the figures. For a separate cost experiment, see [U01C · Hold the rule fixed and change slippage](../user_guide/first_backtest.md#6-change-one-assumption).
 
 <a id="strategy-research"></a>
 

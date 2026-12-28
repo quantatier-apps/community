@@ -8,16 +8,16 @@ On reopening, you can still select your saved strategy and query imported bars. 
 
 | What you need | Where to look on the Ubuntu preview | How to recognize it |
 | --- | --- | --- |
-| Strategy | **Explorer → strategies**, normally `~/strategies` | The file is `moving_average_threshold_strategy.py`. In **Run setup** the class is `MovingAverageThresholdStrategy`. |
-| Imported minutes | **Data Manager → Data Inventory** | Look for `demo01.SHFE` under **1 minute → SHFE**. The default local database is `~/.qtworkbench/database.db`. |
+| Strategy | **Explorer → strategies** | The file is `moving_average_threshold_strategy.py`. In **Run setup** the class is `MovingAverageThresholdStrategy`. |
+| Imported minutes | **Data Manager → Data Inventory** | Expand **1 minute → SHFE** and select `demo01.SHFE`. |
 | Results | The folder you selected in each save dialog | The trades CSV has execution times. The daily CSV has closing positions and balances. |
 
-The tilde stands for your home folder. Keep your original CSV as well. Workbench reads the imported series from local storage. Editing that CSV later does not change the stored rows.
+Keep your original CSV. Once imported, the bars stay available in **Data Manager**. Editing the CSV later leaves those bars unchanged.
 
 ## Try reopening without importing again
 
 1. Follow [U07C · Save both tables](../reports/save_report.md) and keep your run settings. Save any open edits. Quit Workbench and reopen it under the same user account.
-2. In **Historical Bars**, query 9 January 2026. With matching source and database clocks you should find 75 minutes, including the 09:59 close of 108.
+2. Choose **Quanta → Welcome → Import Market Data** to open **Data Manager**. Select `demo01.SHFE` in **Data Inventory**. In **Historical Bars**, set both dates to **9 January 2026** and choose **View Bars**. If you matched **Source time zone** to **Data time zone** during import, expect 75 bars and a close of 108 at 09:59.
 3. In **Run setup**, find the strategy class. Open the two saved files separately and check for one buy and a closing position of two.
 4. To see the interactive report again, re-enter the [baseline settings](../one_fill.md#run-the-baseline), including the dates, multiplier and costs. Run the backtest. Compare the new daily `balance` of 999,939.786 with your saved baseline.
 

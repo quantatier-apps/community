@@ -9,7 +9,8 @@ Strategy filename, class and version
 Rules fixed in the file
 Strategy parameters (JSON)
 Source CSV or permitted data reference, retrieval date and adjustments
-Source time zone / database time zone
+Source time zone (Import CSV)
+Data time zone (Data Manager)
 Contract / interval / requested dates
 Expected first and last timestamp / number of rows
 Initial capital / multiplier / tick size

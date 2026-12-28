@@ -4,23 +4,32 @@
 
 For your first run, use [75 synthetic bars](demo01_SHFE_1m.csv) and the [complete strategy in U01A](../user_guide/one_fill.md#prepare-the-example). No historical prices or data subscription are needed.
 
-For a chart with a decline and recovery, save [375 invented minute bars](demo05_SHFE_1m.csv) and use [U06A · The five-day example](../user_guide/backtests/run_range.md#five-days). Use `demo05.SHFE` for 12–16 January 2026. Each day has 75 rows. Both practice files use fictional prices and the database clock.
+For a chart with a decline and recovery, save [375 invented minute bars](demo05_SHFE_1m.csv) and use [U06A · The five-day example](../user_guide/backtests/run_range.md#five-days). Use `demo05.SHFE` for 12–16 January 2026. Each day has 75 rows.
 
 Already have your own file? [Check the required columns](#read-the-csv-format), then [import it and verify the bars](../user_guide/data_to_bars.md).
 
 ## Download the data
 
-For US stock examples, [choose free daily or one-minute data](../user_guide/provider_setup.md). Prepare a CSV outside Workbench. Record the symbol, exchange, interval and source time zone. Both practice files above contain fictional prices.
+For US stock examples, [choose free daily or one-minute data](../user_guide/provider_setup.md). Prepare a CSV outside Workbench. Record the symbol, exchange, interval and source time zone. See [U03C · Where to use your API keys](../user_guide/datafeed_settings.md).
 
 ## Import the CSV
 
-In **Data Manager**, choose **Import CSV** and select your file. Enter the symbol, exchange and source time zone from your export. Match the interval to the file. Both practice files use `1 minute`.
+Open **Data Manager → View CSV** to preview the file. Check **Data Inventory** before importing. For the same symbol, exchange and interval, an import replaces bars with matching timestamps.
 
-[U01B · Preview and import your CSV →](../user_guide/data_to_bars.md#2-preview-then-import)
+Choose **Import CSV → Choose CSV…** and select the file again.
+
+- **Practice files** · Use `1 minute`. Set **Source time zone** to the **Data time zone** shown in Data Manager so the times match the exercise.
+- **Your own prices** · Use the symbol, exchange, interval and **Source time zone** of your file.
+
+Choose **Import**. To check the result, select your instrument in **Data Inventory**, set the dates in **Historical Bars** and choose **View Bars**. Compare one close and volume with the same bar in your CSV.
+
+[U01B · Import settings](../user_guide/data_to_bars.md#2-preview-then-import) · [U04B · Find your data after reopening](../user_guide/setup/workspace_files.md)
 
 ## Run the backtest
 
-Choose **Backtest With These Bars** in the confirmation dialog. Workbench fills in the instrument, interval and date range. Check the strategy and costs, then choose **Run Backtest**. Wait for **Backtest completed** in **Logs** and verify the report’s contract and dates.
+Choose **Quanta → Welcome → Run a Backtest**. Enter the instrument, interval and dates you just checked. If the import confirmation is still open, **Backtest With These Bars** fills in those fields for you.
+
+Check the strategy and costs, then choose **Run Backtest**. Wait for **Backtest completed** in **Logs** and verify the report’s contract and dates.
 
 [U01A · Run one day](../user_guide/one_fill.md#run-the-baseline) · [U06A · Run five days](../user_guide/backtests/run_range.md#five-days) · [U01C · Read the historical case](../user_guide/first_backtest.md)
 

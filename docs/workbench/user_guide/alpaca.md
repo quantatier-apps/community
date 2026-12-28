@@ -10,6 +10,8 @@ Use a free [Alpaca paper account](https://docs.alpaca.markets/us/docs/paper-trad
 
 You’ll request data outside Workbench and import a CSV. If you just want to run a strategy, [U01A includes the files you need](one_fill.md#prepare-the-example).
 
+[U03C · Where do I enter my Alpaca keys?](datafeed_settings.md)
+
 ## 1. Set up a paper account
 
 Open the [Alpaca dashboard](https://app.alpaca.markets/), select **Paper** and generate a key ID and secret together. Save both as private variables in an external API client. Set the [authentication headers](https://docs.alpaca.markets/us/docs/about-market-data-api) `APCA-API-KEY-ID` and `APCA-API-SECRET-KEY` to those values. Keep both out of Workbench and your CSV.
