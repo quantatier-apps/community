@@ -2,20 +2,65 @@
 
 # U04A · Install Community and open your first workspace
 
-The first useful check after installation is simple. Can you open the data and backtest forms without connecting a broker or downloading prices? This walkthrough covers the **Community 0.1.12 desktop preview** on Ubuntu.
+**Community 0.1.12** · Ubuntu 22.04 LTS · amd64
+
+[Before you start](#check-your-invitation-and-computer) · [Install in Terminal](#install-the-deb-in-terminal) · [Open Workbench](#open-the-installed-application)
 
 ## Check your invitation and computer
 
-The preview is available [by invitation](../../README.md#early-access). The documentation repository contains practice files. Your invitation supplies the installation instructions. If you only have the CSV, you can still work through [U01A · Explain the fill](../one_fill.md#explain-the-fill) on paper.
+Get the `.deb` file through your [Workbench invitation](../../README.md#early-access). GitHub hosts the [practice files](../one_fill.md#prepare-the-example). If you only have the CSV, you can [check the example on paper](../one_fill.md#explain-the-fill) while you wait for the installer.
 
-The package targets **Ubuntu 22.04 LTS on amd64**. The preview was checked in an isolated Ubuntu 22.04.5 environment. Check the OS version and processor architecture in your system information. If your invitation covers a different build or platform, follow its instructions.
+This guide covers **Ubuntu 22.04 LTS on amd64** (64-bit Intel or AMD). The preview was checked in an isolated Ubuntu 22.04.5 environment. You need permission to install software and may need an internet connection for dependencies. If your invitation specifies a different build or platform, follow its instructions.
+
+## Install the .deb in Terminal
+
+> **Double-clicking opens Archive Manager or nothing happens?** Leave the `.deb` file as it is. You can install it directly from Terminal.
+
+### 1. Open the folder containing the installer
+
+In **Files**, open **Downloads**, **Desktop** or the folder where you saved `quanta_workbench_community_0.1.12_amd64.deb`. Right-click **empty space in that folder** and choose **Open in Terminal**.
+
+### 2. Install Workbench
+
+Copy the command below. In Terminal, press **Ctrl+Shift+V** to paste, then **Enter** to run it. Keep the `./` before the filename so Ubuntu looks in this folder.
+
+```bash
+sudo apt install ./quanta_workbench_community_0.1.12_amd64.deb
+```
+
+If prompted, type your Ubuntu password and press **Enter**. No characters appear as you type. Review the package list. If Ubuntu asks whether to continue, press **Y** and **Enter**. Wait for the command prompt to return.
+
+### 3. Check the installed version
+
+Run this command in the same window.
+
+```bash
+dpkg-query -W -f='${Status} ${Version}\n' quanta-workbench-community
+```
+
+**Expected result** · `install ok installed 0.1.12`
+
+<details>
+<summary>Can't find the file or the Open in Terminal menu?</summary>
+
+If the menu is missing, press **Ctrl+Alt+T** to open Terminal. For a file in Downloads, run `cd "$(xdg-user-dir DOWNLOAD)"`. For a file on the desktop, run `cd "$(xdg-user-dir DESKTOP)"`.
+
+If you see **Unsupported file** or **No such file or directory**, run `ls -1 *.deb` to list installers in this folder. Check the filename and version against your invitation. If the browser added a suffix such as `(1)`, type `sudo apt install` followed by a space, drag the correct file from **Files** into Terminal and press **Enter**.
+
+</details>
 
 ## Open the installed application
 
-1. For the invited 0.1.12 build, open `quanta_workbench_community_0.1.12_amd64.deb` with Ubuntu’s software installer. Check the name and version. Choose **Install** and follow the system prompts.
-2. Launch **Quanta Workbench Community** from the applications menu. You may see two prompts at once.
-3. If **Do you trust the authors of the files in this folder?** appears, check the folder in **Explorer**. Workbench can run code from it. For your own empty **strategies** folder or files you have reviewed and trust, choose **Trust Folder & Continue**. If the folder or its contents are unfamiliar, choose **Cancel** and check them first.
-4. In **Account**, choose **Skip** to use local tools. You can complete the CSV exercise without registering or supplying a market data key.
+Press the **Super** key (often marked with the Windows logo), search for **Quanta Workbench Community** and open it. You can also launch it from Terminal as your normal user, without `sudo`.
+
+```bash
+quanta-workbench-community
+```
+
+You may see two prompts at once.
+
+1. If **Do you trust the authors of the files in this folder?** appears, check the folder in **Explorer**. Workbench can run code from it. For your own empty **strategies** folder or files you have reviewed and trust, choose **Trust Folder & Continue**. If the folder or its contents are unfamiliar, choose **Cancel** and check them first.
+2. If **Account** appears, choose **Skip** to use local tools. You can complete the CSV exercise without registering or supplying a market data key.
 
 <details>
 <summary>See the folder prompt in front of Account</summary>

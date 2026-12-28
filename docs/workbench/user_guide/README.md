@@ -13,7 +13,7 @@ Community 0.1.12 · Ubuntu desktop preview · [Request access](../README.md#earl
 
 Follow a single simulated trade from a CSV file to the daily result. The example includes the strategy and 75 fictional prices. You won’t need a market data account or any Python experience.
 
-1. [Install Community and open your workspace](setup/install_community.md). Already installed? Start at step 2.
+1. [Install Community and open your workspace](setup/install_community.md). Have the `.deb` file? [Go straight to the Terminal steps](setup/install_community.md#install-the-deb-in-terminal).
 2. [Run your first backtest](one_fill.md). Find one buy of two contracts at 107.
 3. [Check the two exported tables](reports/save_report.md). Keep the two runs in separate folders.
 4. [Match the fill to the closing position](reports/reconcile_fill.md). Explain why two contracts remain open.
@@ -156,7 +156,7 @@ For the short exercise, [U01A · The 75-bar guide](one_fill.md) has both files a
 The desktop preview is available by invitation. There is no public installer yet.
 
 1. [Request an invitation](../README.md#early-access) with your operating system and a question you want to test.
-2. Follow the installation instructions in your invitation. If you receive an Ubuntu `.deb` package, open it with the system software installer, check the package name and choose **Install**.
+2. Once you have the Ubuntu `.deb` file, [install it in Terminal](setup/install_community.md#install-the-deb-in-terminal). This works even if double-clicking opens Archive Manager.
 3. Launch **Quanta Workbench Community** from your applications menu. If a folder trust prompt appears, [check the workspace first](setup/install_community.md#open-the-installed-application). If a previous workspace opens, choose **Quanta → Welcome**.
 4. Choose **Skip** if **Account** appears. If necessary, save your reviewed strategy file in the **strategies** folder and reopen the app. Select **Import Market Data** to open **Data Manager**.
 

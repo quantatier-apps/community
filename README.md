@@ -2,16 +2,16 @@
 
 Backtest a Python strategy on your desktop. Trace each simulated trade and see how costs affect your results.
 
-**[Request an invitation](docs/workbench/README.md#early-access)** · Ubuntu 22.04 LTS preview (amd64)
+**Ubuntu 22.04 LTS** · amd64 · [Request a preview invitation](docs/workbench/README.md#early-access)
 
 <a id="getting-started"></a>
 <a id="start-with-workbench"></a>
 
 ## Start here
 
-1. [Install Workbench](docs/workbench/user_guide/setup/install_community.md)
-2. **[Run your first backtest](docs/workbench/user_guide/one_fill.md)**
-3. [Save your results](docs/workbench/user_guide/reports/save_report.md)
+| 01 · [Install Workbench](docs/workbench/user_guide/setup/install_community.md) | 02 · [Run your first backtest](docs/workbench/user_guide/one_fill.md) | 03 · [Save your results](docs/workbench/user_guide/reports/save_report.md) |
+| --- | --- | --- |
+| Have the `.deb`? [Install in Terminal](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal). | Trace one simulated trade. | Export trades and daily results. |
 
 The first exercise includes a strategy and 75 synthetic one-minute bars. You can run it without writing code or signing up for market data.
 

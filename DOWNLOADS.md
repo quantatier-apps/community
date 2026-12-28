@@ -2,15 +2,17 @@
 
 ## Workbench
 
-**[First exercise · 75 synthetic minute bars](docs/workbench/data/demo01_SHFE_1m.csv)** · [U01A · Follow the one-fill guide](docs/workbench/user_guide/one_fill.md)
+**Community preview** · Ubuntu 22.04 LTS · amd64
 
-On GitHub, open the file and choose **Download raw file**.
+| What you need | Where to start |
+| --- | --- |
+| Workbench installer | [Request an invitation](docs/workbench/README.md#early-access). There is no public installer yet. |
+| Ubuntu installation steps | [Install your `.deb` file in Terminal](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal) |
+| Practice data | [Open the CSV with 75 synthetic minute bars](docs/workbench/data/demo01_SHFE_1m.csv) and choose **Download raw file**. |
 
-[U · User Guides](docs/workbench/user_guide/README.md) · [File format](docs/workbench/data/README.md#read-the-csv-format)
+The installers below are for **Darwin**. You can [run the first Workbench exercise](docs/workbench/user_guide/one_fill.md) offline without a broker connection.
 
-For historical data, [use your own CSV or get free stock bars](docs/workbench/user_guide/provider_setup.md).
-
-**[Request a Workbench invitation](docs/workbench/README.md#early-access)** to try the desktop app. There is no public Workbench installer. The first Community version covers offline research without a broker gateway. The installers below are for Darwin.
+[U · User Guides](docs/workbench/user_guide/README.md) · [File format](docs/workbench/data/README.md#read-the-csv-format) · [Use your own CSV or get free stock bars](docs/workbench/user_guide/provider_setup.md)
 
 ## [Darwin](https://github.com/quantatier-apps/community/releases/download/darwin-v0.21.5/quantadarwin_client_0.21.5_macos_arm64.dmg)
 
