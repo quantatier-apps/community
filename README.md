@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/quantatier-header-q-corner-v1.1r2.png" alt="Quantatier" width="58">
+</p>
+
 # Quanta Workbench Community
 
 Backtest a Python strategy on your desktop. Trace each simulated trade and see how costs affect your results.
