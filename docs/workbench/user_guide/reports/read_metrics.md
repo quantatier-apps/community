@@ -6,7 +6,7 @@ A backtest can finish with a gain after losing more than that gain along the way
 
 ## Check net return against initial capital
 
-Expand **Run assumptions and metric definitions**. For `demo05.SHFE` from 12 to 16 January 2026, confirm **Initial capital** of 1,000,000. Find the final `balance` in the CSV and compare it with **Ending equity**, allowing for display rounding.
+Expand **Run assumptions and metric definitions**. For `demo05.LOCAL` from 12 to 16 January 2026, confirm **Initial capital** of 1,000,000. Find the final `balance` in the CSV and compare it with **Ending equity**, allowing for display rounding.
 
 | Check | Calculation | Result |
 | --- | --- | ---: |

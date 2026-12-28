@@ -6,7 +6,7 @@ You expected a buy at 10:00 and **Trades** shows nothing. Before changing the ru
 
 ## Check the current run
 
-Open **Logs** before starting another run. Find the latest backtest for `demo01.SHFE`. Read the messages in order and stop at the first mismatch. If the latest run failed, an earlier report may still be visible. Confirm **Backtest completed** for the current attempt before interpreting a zero fill count.
+Open **Logs** before starting another run. Find the latest backtest for `demo01.LOCAL`. Read the messages in order and stop at the first mismatch. If the latest run failed, an earlier report may still be visible. Confirm **Backtest completed** for the current attempt before interpreting a zero fill count.
 
 | What you see | What to check next |
 | --- | --- |

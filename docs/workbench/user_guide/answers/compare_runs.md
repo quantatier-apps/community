@@ -8,7 +8,7 @@
 
 ## Start with one baseline
 
-Use the [U01A baseline](../one_fill.md#run-the-baseline) on `demo01.SHFE` for 9 January 2026. Keep the original three-point rule and start with slippage of 1. Save the [trade and daily exports](../reports/save_report.md) in `slippage_1`. Record your inputs. For each comparison, wait for a fresh **Backtest completed** message in **Logs**, then check **Run assumptions and metric definitions** in the report.
+Use the [U01A baseline](../one_fill.md#run-the-baseline) on `demo01.LOCAL` for 9 January 2026. Keep the original three-point rule and start with slippage of 1. Save the [trade and daily exports](../reports/save_report.md) in `slippage_1`. Record your inputs. For each comparison, wait for a fresh **Backtest completed** message in **Logs**, then check **Run assumptions and metric definitions** in the report.
 
 ## Change one thing at a time
 

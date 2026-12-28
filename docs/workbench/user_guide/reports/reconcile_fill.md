@@ -8,7 +8,7 @@ Start with the [U01A · 75-bar baseline](../one_fill.md#run-the-baseline) for 9 
 
 ## Read the execution row
 
-Open the trades CSV in a spreadsheet. Find `demo01.SHFE` in the `contract` column. Keep the time zone offset when reading `datetime`.
+Open the trades CSV in a spreadsheet. Find `demo01.LOCAL` in the `contract` column. Keep the time zone offset when reading `datetime`.
 
 | Columns | Expected values | What they tell you |
 | --- | --- | --- |

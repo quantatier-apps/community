@@ -15,6 +15,8 @@ Backtest a Python strategy on your desktop. Trace each simulated trade and see h
 
 The first exercise includes a strategy and 75 synthetic one-minute bars. You can run it without writing code or signing up for market data.
 
+For a longer test, try [five days of prices](docs/workbench/user_guide/backtests/run_range.md#five-days) or [400,000 one-minute bars](docs/workbench/user_guide/backtests/run_range.md#long-run). All three practice files use **LOCAL** and simulated prices.
+
 <p align="center">
   <a href="docs/workbench/user_guide/backtests/run_range.md#five-days"><img src="docs/workbench/user_guide/screens/five_day_report.png" width="640" alt="Workbench report showing the equity curve, drawdown and recovery over five simulated trading days"></a><br>
   <em>Sample report from the <a href="docs/workbench/user_guide/backtests/run_range.md#five-days">five-day exercise</a>.</em>

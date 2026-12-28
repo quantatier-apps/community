@@ -4,7 +4,7 @@
 
 Does “at least four points” include a difference of exactly four? Use a price series where you can predict both outcomes before you run the strategy.
 
-Start with [U05A · Make a working copy](strategy_copy.md) and the [75-minute practice file](../../data/demo01_SHFE_1m.csv). Use `ThresholdTrial` for both runs. Keep the original strategy at three points.
+Start with [U05A · Make a working copy](strategy_copy.md) and the [75-minute practice file](../../data/demo01_LOCAL_1m.csv). Use `ThresholdTrial` for both runs. Keep the original strategy at three points.
 
 ## Find the boundary in the CSV
 

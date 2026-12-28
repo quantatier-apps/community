@@ -6,7 +6,7 @@ Two reports differ after you change a fee. Could the original result also have c
 
 ## Make three runs
 
-Use [U09A · Prepare the run record](run_record.md) and [U06B · Enter the practice costs](../backtests/cost_inputs.md). Choose the original `MovingAverageThresholdStrategy` on `demo01.SHFE`. Keep 9 January 2026 and slippage 1 throughout. Save each result before proceeding.
+Use [U09A · Prepare the run record](run_record.md) and [U06B · Enter the practice costs](../backtests/cost_inputs.md). Choose the original `MovingAverageThresholdStrategy` on `demo01.LOCAL`. Keep 9 January 2026 and slippage 1 throughout. Save each result before proceeding.
 
 | Folder | Commission rate | What to do |
 | --- | ---: | --- |

@@ -4,6 +4,7 @@
 
 ## 29 December 2026
 
+- [Practice CSVs](data/README.md#choose-a-practice-file) now use **LOCAL**. The one-day and five-day prices and results are unchanged. A new [1,000-session exercise](user_guide/backtests/run_range.md#long-run) includes 400,000 independently generated minute bars.
 - [U01B · Check your data](user_guide/data_to_bars.md) and [U02B · Find your bars](user_guide/answers/find_my_bars.md) show how to tell a CSV preview from an import and check a saved bar in Data Manager.
 - [U03C · Datafeed and API keys](user_guide/datafeed_settings.md) explains where to use Alpaca and Massive credentials and how to import the resulting CSV in Community 0.1.12.
 - [U04B · Reopen a study](user_guide/setup/workspace_files.md) shows how to reuse data without importing it again. The [research record](user_guide/research/run_record.txt) now uses the time zone labels shown in Workbench.

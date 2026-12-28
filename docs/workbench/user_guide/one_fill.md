@@ -12,10 +12,10 @@ Open **Quanta Workbench Community 0.1.12** on Ubuntu. [Install the preview](setu
 
 | Save this file | What to do with it |
 | --- | --- |
-| [demo01_SHFE_1m.csv](../data/demo01_SHFE_1m.csv) | Keep it in Downloads. You will import these 75 invented prices into Data Manager. |
+| [demo01_LOCAL_1m.csv](../data/demo01_LOCAL_1m.csv) | Keep it in Downloads. You will import these 75 invented prices into Data Manager. |
 | [moving_average_threshold_strategy.py](examples/moving_average_threshold_strategy.py) | Review the example, then put one copy in the **strategies** folder. You can also copy it from this page. |
 
-On GitHub, open each file and choose **Download raw file**. If your browser displays text, save the file under the exact name shown above. Check that the filenames end in `.csv` and `.py`. The symbol is fictional and SHFE is a label for this exercise. You need no broker or market data key.
+On GitHub, open each file and choose **Download raw file**. If your browser displays text, save the file under the exact name shown above. Check that the filenames end in `.csv` and `.py`. Choose **LOCAL** for this fictional instrument. You need no broker or market data key.
 
 ## Load the strategy
 
@@ -66,14 +66,14 @@ Quit Workbench and reopen it. Choose **Quanta → Welcome → Run a Backtest**. 
 ## Check the data before running
 
 1. Choose **Quanta → Welcome → Import Market Data**. In **Data Manager**, note **Data time zone**. Keep that setting.
-2. Choose **View CSV** and open `demo01_SHFE_1m.csv`. The preview shows the first 50 rows. Return to the **Data Manager** tab. You still need to import the file.
-3. Check **Data Inventory**. If it’s empty or `demo01.SHFE` is absent, continue to step 4. If the practice bars are already there, skip to **Historical Bars** below. Stop if you use that symbol for other work. An import replaces matching bars.
+2. Choose **View CSV** and open `demo01_LOCAL_1m.csv`. The preview shows the first 50 rows. Return to the **Data Manager** tab. You still need to import the file.
+3. Check **Data Inventory**. If `demo01.LOCAL` is absent, continue to step 4. If those practice bars are already there, [check the imported minutes](#check-the-imported-minutes). Stop if you use the same contract and interval for other work. An import replaces matching bars.
 4. Choose **Import CSV → Choose CSV…**, select the same file again and enter these values.
 
 | Field | Value |
 | --- | --- |
 | Symbol | `demo01` in lowercase |
-| Exchange | `SHFE` |
+| Exchange | `LOCAL` |
 | Interval | `1 minute` |
 | Source time zone | For this practice file, enter the **Data time zone** you noted in step 1, such as `UTC` or `Asia/Shanghai`. |
 
@@ -81,7 +81,7 @@ Choose **Import** once. Expect **75 bars**, then choose **Close**.
 
 ### Check the imported minutes
 
-1. Select **Data Inventory → 1 minute → SHFE → demo01.SHFE**. If necessary, choose **Refresh**.
+1. Select **Data Inventory → 1 minute → LOCAL → demo01.LOCAL**. If necessary, choose **Refresh**.
 2. In **Historical Bars**, set both dates to **9 January 2026** (shown as `01/09/2026` for `mm/dd/yyyy`) and choose **View Bars**.
 3. Scroll to **09:59**. The close should be **108** and the next minute should open at **107**. The last minute is 10:14.
 
@@ -103,7 +103,7 @@ Choose **Quanta → Welcome → Run a Backtest**. Select the strategy first, the
 | Field | Value |
 | --- | --- |
 | Strategy | `MovingAverageThresholdStrategy` |
-| Contract and interval | `demo01.SHFE`, `1 minute` |
+| Contract and interval | `demo01.LOCAL`, `1 minute` |
 | From and To | 9 January 2026 in both fields |
 | Commission rate | `0.0001` (0.01% of traded value) |
 | Slippage | `1` price unit |
@@ -112,7 +112,7 @@ Choose **Quanta → Welcome → Run a Backtest**. Select the strategy first, the
 | Strategy parameters (JSON) | `{}` |
 
 1. Choose **Run Backtest**. Wait for a new **Backtest completed** message in **Logs**. If you see an error, [check the run](strategy/debug_strategy.md) before using any figures.
-2. Scroll below **Run setup** to **Backtest report**. Check the heading for **demo01.SHFE** and **9 Jan 2026**. Expand **Run assumptions and metric definitions** to check slippage 1. Editing the form alone can leave the old report on screen.
+2. Scroll below **Run setup** to **Backtest report**. Check the heading for **demo01.LOCAL** and **9 Jan 2026**. Expand **Run assumptions and metric definitions** to check slippage 1. Editing the form alone can leave the old report on screen.
 3. Choose **Trades** beside the run controls. Look for one row at **10:00** with **LONG**, **OPEN**, **Qty 2** and **Price 107**.
 4. Return to the **Backtest Manager** tab. Scroll down and expand **Daily results**. Look for **Fills 1** and **Closing position 2**. Scroll right for **Net P&L −60.21**.
 

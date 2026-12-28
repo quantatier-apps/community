@@ -9,7 +9,7 @@ Can a second reader recover the same result without watching you operate Workben
 Send the reader the following instructions with a copy of the [blank run record](run_record.txt). Include your Workbench version, **Source time zone** from the import form and **Data time zone** from Data Manager. Keep your results separate until the reader has recorded theirs.
 
 1. Use Community 0.1.12 and the [complete strategy from U01A](../one_fill.md#load-the-strategy). Keep the original three-point rule and `{}` for parameters.
-2. Import [the 375 invented bars](../../data/demo05_SHFE_1m.csv) as `demo05.SHFE` at one minute. Match the file clock to **Data time zone**. Use the [U06A settings](../backtests/run_range.md#five-days).
+2. Import [the 375 invented bars](../../data/demo05_LOCAL_1m.csv) as `demo05.LOCAL` at one minute. Match the file clock to **Data time zone**. Use the [U06A settings](../backtests/run_range.md#five-days).
 3. Run 12–15 January 2026. [Export trades and daily results](../reports/save_report.md) to `four_days`. Change only **To** to 16 January, run again and save both tables in `five_days`.
 4. Record the first execution, the first four daily balances and the recovery status in each run. Note any step that needed help.
 

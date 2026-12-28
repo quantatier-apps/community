@@ -21,7 +21,7 @@ A new filename alone can leave two files declaring the same class. If you see on
 
 ## Confirm the copy behaves the same way
 
-Choose **Quanta → Welcome → Run a Backtest**. Select **ThresholdTrial** and keep that class selected. Copy only the other [U01A baseline fields](../one_fill.md#run-the-baseline), including `demo01.SHFE`, both dates set to 9 January 2026, slippage of 1 and `{}` for parameters. Run the test and open **Trades**.
+Choose **Quanta → Welcome → Run a Backtest**. Select **ThresholdTrial** and keep that class selected. Copy only the other [U01A baseline fields](../one_fill.md#run-the-baseline), including `demo01.LOCAL`, both dates set to 9 January 2026, slippage of 1 and `{}` for parameters. Run the test and open **Trades**.
 
 Expect one opening buy of two contracts at 107 at 10:00. Save the experiment’s results separately. If the fill differs from the original, compare the two files and the run settings before editing the rule.
 

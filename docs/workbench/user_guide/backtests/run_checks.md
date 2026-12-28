@@ -18,7 +18,7 @@ A class that actually offers both moving average windows could accept `{"fast_wi
 
 ## Check the completed report
 
-1. Save any result you still need. For the [U01A baseline](../one_fill.md#run-the-baseline), select **MovingAverageThresholdStrategy**, `demo01.SHFE`, 1 minute and 9 January 2026 for both dates. Use a commission rate of `0.0001` and slippage of `1`. For your own data use the instrument, interval and dates you verified in [U01B](../data_to_bars.md).
+1. Save any result you still need. For the [U01A baseline](../one_fill.md#run-the-baseline), select **MovingAverageThresholdStrategy**, `demo01.LOCAL`, 1 minute and 9 January 2026 for both dates. Use a commission rate of `0.0001` and slippage of `1`. For your own data use the instrument, interval and dates you verified in [U01B](../data_to_bars.md).
 2. Choose **Run Backtest**. Look for a new **Backtest completed** message in **Logs**. If the run fails, stop here. Editing the form or choosing **Backtest With These Bars** can leave the last report visible.
 3. Expand **Run assumptions and metric definitions**. Compare the contract, dates and cost assumptions with the ones you recorded. Keep the exact strategy file with the run, since the three-point rule cannot be reconstructed from `{}`.
 4. For the practice baseline, check **Trades** for one buy at 107. Confirm one daily row, a closing position of two and net P&L of −60.214 in the daily CSV. A matching fill can still carry a different cost. For your own study, compare the first fill and daily results with your recorded inputs.

@@ -48,10 +48,11 @@ Two rows are enough to check the file format. A strategy that needs a longer pri
 | Your own CSV | As recorded by your source | Match the file | The clock used in the file |
 | [U03A · Massive](massive.md) | `AAPL`, `NASDAQ` | 1 day | `America/New_York` for session dates, if prompted |
 | [U03B · Alpaca](alpaca.md) | `AAPL`, `NASDAQ` | 1 minute | `UTC` for this export |
-| [U01A · One day](one_fill.md) | `demo01`, `SHFE` | 1 minute | Match **Data time zone** |
-| [U06A · Five days](backtests/run_range.md#five-days) | `demo05`, `SHFE` | 1 minute | Match **Data time zone** |
+| [U01A · One day](one_fill.md) | `demo01`, `LOCAL` | 1 minute | Match **Data time zone** |
+| [U06A · Five days](backtests/run_range.md#five-days) | `demo05`, `LOCAL` | 1 minute | Match **Data time zone** |
+| [U06A · 1,000 sessions](backtests/run_range.md#long-run) | `demo99`, `LOCAL` | 1 minute | Match **Data time zone** |
 
-The last two files use fictional prices. For these exercises, set **Source time zone** to match **Data time zone** in Data Manager.
+The three [practice files](../data/README.md#choose-a-practice-file) use fictional prices. Enter the symbol alone in **Symbol** and select **LOCAL** in **Exchange**. In Backtest Manager, use the full contract name, such as `demo01.LOCAL`.
 
 Click **Import** once. Compare the imported count with your CSV, excluding the header. The count includes replacements. It can differ from the increase in your inventory.
 

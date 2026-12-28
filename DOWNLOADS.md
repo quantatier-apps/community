@@ -8,7 +8,11 @@
 | --- | --- |
 | Workbench installer | [Request an invitation](docs/workbench/README.md#early-access). There is no public installer yet. |
 | Ubuntu installation steps | [Install your `.deb` file in Terminal](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal) |
-| Practice data | [Open the CSV with 75 synthetic minute bars](docs/workbench/data/demo01_SHFE_1m.csv) and choose **Download raw file**. |
+| First trade · 75 bars | [demo01_LOCAL_1m.csv](docs/workbench/data/demo01_LOCAL_1m.csv) · [Run one day](docs/workbench/user_guide/one_fill.md) |
+| Drawdown and recovery · 375 bars | [demo05_LOCAL_1m.csv](docs/workbench/data/demo05_LOCAL_1m.csv) · [Run five days](docs/workbench/user_guide/backtests/run_range.md#five-days) |
+| Longer test · 400,000 bars | [demo99_LOCAL_1m.csv](docs/workbench/data/demo99_LOCAL_1m.csv) (26.2 MB) · [Run 1,000 sessions](docs/workbench/user_guide/backtests/run_range.md#long-run) |
+
+Open a CSV and choose **Download raw file**. GitHub may skip the preview for the largest file. All three contain synthetic one-minute bars. Use **LOCAL** as the exchange in Data Manager.
 
 The installers below are for **Darwin**. You can [run the first Workbench exercise](docs/workbench/user_guide/one_fill.md) offline without a broker connection.
 

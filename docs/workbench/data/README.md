@@ -2,9 +2,19 @@
 
 # Historical Market Data
 
-For your first run, use [75 synthetic bars](demo01_SHFE_1m.csv) and the [complete strategy in U01A](../user_guide/one_fill.md#prepare-the-example). No historical prices or data subscription are needed.
+## Choose a practice file
 
-For a chart with a decline and recovery, save [375 invented minute bars](demo05_SHFE_1m.csv) and use [U06A · The five-day example](../user_guide/backtests/run_range.md#five-days). Use `demo05.SHFE` for 12–16 January 2026. Each day has 75 rows.
+All three files contain synthetic one-minute bars. Use the [practice strategy in U01A](../user_guide/one_fill.md#prepare-the-example) without a broker or data subscription. Open a CSV on GitHub and choose **Download raw file**.
+
+| What to try | CSV | Contract | Dates | Bars |
+| --- | --- | --- | --- | ---: |
+| [Trace a single fill](../user_guide/one_fill.md) | [demo01_LOCAL_1m.csv](demo01_LOCAL_1m.csv) | `demo01.LOCAL` | 9 Jan 2026 | 75 |
+| [Find a drawdown and recovery](../user_guide/backtests/run_range.md#five-days) | [demo05_LOCAL_1m.csv](demo05_LOCAL_1m.csv) | `demo05.LOCAL` | 12–16 Jan 2026 | 375 |
+| [Check a long run](../user_guide/backtests/run_range.md#long-run) | [demo99_LOCAL_1m.csv](demo99_LOCAL_1m.csv) (26.2 MB) | `demo99.LOCAL` | 3 Jan 2022 – 31 Oct 2025 | 400,000 |
+
+The two shorter exercises use 75 minutes per day. The long exercise uses 400 minutes on every weekday for 1,000 sessions. Its prices and volumes were generated from scratch. The dates follow a fictional schedule with no exchange holidays. Use these files to check your workflow. They provide no evidence about performance in a real market.
+
+**Used an earlier guide?** The new files use `LOCAL`. If your existing practice series has a different exchange, download the new CSV and import it under `LOCAL` to follow these instructions. You can keep your old series. Check the full contract name in **Run setup**.
 
 Already have your own file? [Check the required columns](#read-the-csv-format), then [import it and verify the bars](../user_guide/data_to_bars.md).
 
@@ -18,7 +28,7 @@ Open **Data Manager → View CSV** to preview the file. Check **Data Inventory**
 
 Choose **Import CSV → Choose CSV…** and select the file again.
 
-- **Practice files** · Use `1 minute`. Set **Source time zone** to the **Data time zone** shown in Data Manager so the times match the exercise.
+- **Practice files** · Enter just the symbol (`demo01`, `demo05` or `demo99`). Choose **LOCAL** and **1 minute**. Set **Source time zone** to the **Data time zone** shown in Data Manager so the times match the exercise.
 - **Your own prices** · Use the symbol, exchange, interval and **Source time zone** of your file.
 
 Choose **Import**. To check the result, select your instrument in **Data Inventory**, set the dates in **Historical Bars** and choose **View Bars**. Compare one close and volume with the same bar in your CSV.
@@ -31,7 +41,7 @@ Choose **Quanta → Welcome → Run a Backtest**. Enter the instrument, interval
 
 Check the strategy and costs, then choose **Run Backtest**. Wait for **Backtest completed** in **Logs** and verify the report’s contract and dates.
 
-[U01A · Run one day](../user_guide/one_fill.md#run-the-baseline) · [U06A · Run five days](../user_guide/backtests/run_range.md#five-days) · [U01C · Read the historical case](../user_guide/first_backtest.md)
+[U01A · Run one day](../user_guide/one_fill.md#run-the-baseline) · [U06A · Run five days](../user_guide/backtests/run_range.md#five-days) · [U06A · Run 1,000 sessions](../user_guide/backtests/run_range.md#long-run) · [U01C · Read the historical case](../user_guide/first_backtest.md)
 
 ## Read the CSV format
 

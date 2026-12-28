@@ -80,7 +80,7 @@ The first example includes both practice files. The historical case in U01C need
 - [U06B · Enter trading costs in the right units](backtests/cost_inputs.md)
 - [U06C · Verify the settings that actually ran](backtests/run_checks.md)
 
-For the five-day exercise, [start with the 375 practice bars](backtests/run_range.md#five-days).
+Try [375 bars over five days](backtests/run_range.md#five-days) to see a drawdown or [400,000 bars over 1,000 sessions](backtests/run_range.md#long-run) to check a longer replay. [All practice files](../data/README.md#choose-a-practice-file) use **LOCAL**.
 
 <a id="reading-reports"></a>
 

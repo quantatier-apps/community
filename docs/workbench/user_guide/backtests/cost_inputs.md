@@ -6,7 +6,7 @@ Suppose your fee assumption is 0.01% of the value traded. What should you type i
 
 ## Match each field to its unit
 
-If you just ran five days, save those exports and switch back to `demo01.SHFE`. Run the [U01A · 75-minute baseline](../one_fill.md#run-the-baseline). Keep the original strategy and 9 January 2026 for both dates. The following values are practice assumptions.
+If you just ran five days, save those exports and switch back to `demo01.LOCAL`. Run the [U01A · 75-minute baseline](../one_fill.md#run-the-baseline). Keep the original strategy and 9 January 2026 for both dates. The following values are practice assumptions.
 
 | Field | Entry | How to read it |
 | --- | ---: | --- |

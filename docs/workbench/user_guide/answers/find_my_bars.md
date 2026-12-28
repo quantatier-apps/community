@@ -20,8 +20,9 @@ To see what Workbench saved, open **Data Manager → Data Inventory** and select
 
 | File | Expected check |
 | --- | --- |
-| [U01A · 75 invented minutes](../one_fill.md) | `demo01.SHFE`, 9 January 2026, 09:00–10:14 when **Source time zone** matches **Data time zone**. |
-| [U06A · Five invented days](../backtests/run_range.md#five-days) | `demo05.SHFE`, 12–16 January 2026. Expect 375 minutes across five days, 75 per day. |
+| [U01A · 75 invented minutes](../one_fill.md) | `demo01.LOCAL`, 9 January 2026, 09:00–10:14 when **Source time zone** matches **Data time zone**. |
+| [U06A · Five invented days](../backtests/run_range.md#five-days) | `demo05.LOCAL`, 12–16 January 2026. Expect 375 minutes across five days, 75 per day. |
+| [U06A · 1,000 simulated sessions](../backtests/run_range.md#long-run) | `demo99.LOCAL`, 3 January 2022 to 31 October 2025. Expect 400,000 minutes in **Data Inventory** and 400 on any one weekday. |
 | [U01B · Your own export](../data_to_bars.md#3-check-the-stored-rows) | Match the interval, first and last timestamps, then compare the close and volume of one row. |
 | [U01C · Historical case](../first_backtest.md) | `rb99.SHFE`, 345 minutes on 2 January 2018 in Shanghai time. The original demonstration used 427,664 rows. Your count depends on your export. |
 
