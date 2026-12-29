@@ -2,7 +2,7 @@
 
 # Downloads
 
-[Workbench preview and practice files](#workbench) · [Darwin installer](#darwin)
+[Workbench preview and practice files](#workbench) · [Darwin (installer temporarily unavailable)](#darwin)
 
 ## Workbench
 
@@ -18,19 +18,15 @@
 
 Open a CSV and choose **Download raw file**. GitHub may skip the preview for the largest file. All three contain synthetic one-minute bars. Use **LOCAL** as the exchange in Data Manager.
 
-The installers below are for **Darwin**. You can [run the first Workbench exercise](docs/workbench/user_guide/one_fill.md) offline without a broker connection.
+You can [run the first Workbench exercise](docs/workbench/user_guide/one_fill.md) offline without a broker connection.
 
 [U · User Guides](docs/workbench/user_guide/README.md) · [File format](docs/workbench/data/README.md#read-the-csv-format) · [Use your own CSV or get free stock bars](docs/workbench/user_guide/provider_setup.md)
 
-## [Darwin](https://github.com/quantatier-apps/community/releases/download/darwin-v0.21.5/quantadarwin_client_0.21.5_macos_arm64.dmg)
+## Darwin
 
-For **Apple Silicon Macs running macOS 15 or later**.
+<a id="install-darwin"></a>
 
-Desktop application · 0.21.5 · DMG · [SHA-256](https://github.com/quantatier-apps/community/releases/download/darwin-v0.21.5/quantadarwin_client_0.21.5_macos_arm64.dmg.sha256) · [Release notes](https://github.com/quantatier-apps/community/releases/tag/darwin-v0.21.5)
-
-### Install Darwin
-
-Download the DMG and its SHA-256 file into the same folder. In Terminal, run `shasum -a 256 -c quantadarwin_client_0.21.5_macos_arm64.dmg.sha256` from that folder. Open the DMG, drag Darwin into Applications, and open it once. This build is unsigned and unnotarized. macOS may show a security warning or block launch.
+**Public downloads of the Darwin installer are temporarily paused.** The apps below are for existing Darwin installations.
 
 ### Apps in Darwin
 
