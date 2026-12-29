@@ -6,6 +6,8 @@
 
 Backtest a Python strategy on your desktop. Trace each simulated trade and see how costs affect your results.
 
+**[Get Started](#start-here)** · [Announcements](https://github.com/quantatier-apps/community/discussions/31) · [User Guides](https://github.com/quantatier-apps/community/discussions/1) · [Technical Articles](https://github.com/quantatier-apps/community/discussions/11) · [Discussions](https://github.com/quantatier-apps/community/discussions) · [Releases](https://github.com/quantatier-apps/community/releases)
+
 **Ubuntu 22.04 LTS** · amd64 · [Request a preview invitation](docs/workbench/README.md#early-access)
 
 <a id="getting-started"></a>
@@ -27,10 +29,18 @@ For a longer test, try [five days of prices](docs/workbench/user_guide/backtests
 </p>
 
 <a id="community-guides"></a>
+<a id="workbench-documentation"></a>
 
-## Workbench Documentation
+## Documentation & Articles
 
-[U · User Guides](docs/workbench/user_guide/README.md) · [T · Technical Articles](docs/workbench/engineering/README.md) · [Get help](SUPPORT.md#workbench-preview)
+| [U · User Guides](https://github.com/quantatier-apps/community/discussions/1) | [T · Technical Articles](https://github.com/quantatier-apps/community/discussions/11) |
+| --- | --- |
+| Import prices, run a strategy and check your report against a worked example. | See how bar timing, pending orders and trading costs affect a backtest. |
+| [Browse guides by task](https://github.com/quantatier-apps/community/discussions/1) | [Browse articles by topic](https://github.com/quantatier-apps/community/discussions/11) |
+
+### Quick reference
+
+[Guide index](docs/workbench/user_guide/README.md) · [Technical article index](docs/workbench/engineering/README.md) · [Get help](SUPPORT.md#workbench-preview)
 
 <details open>
 <summary><strong>Installation &amp; Setup</strong></summary>
@@ -140,7 +150,7 @@ For a longer test, try [five days of prices](docs/workbench/user_guide/backtests
 
 ## Community
 
-[Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) · [Report an issue](https://github.com/quantatier-apps/community/issues/new/choose) · [Announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) · [Engineering discussions](https://github.com/quantatier-apps/community/discussions/categories/engineering)
+[Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) · [Report an issue](https://github.com/quantatier-apps/community/issues/new/choose) · [All announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) · [Engineering discussions](https://github.com/quantatier-apps/community/discussions/categories/engineering)
 
 Use the [support guide](SUPPORT.md) to describe a problem or the [contributing guide](CONTRIBUTING.md) to suggest a change to the documentation. **Keep passwords, API keys, account details and private strategies out of public posts.**
 
