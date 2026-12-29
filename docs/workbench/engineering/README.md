@@ -12,7 +12,7 @@ These published articles explore the assumptions behind a result. The first thre
 | --- | --- |
 | [Backtesting](#backtest-notes) · 3 articles | Check the units and reconcile two days of P&L on paper. |
 | [Strategy Development](#writing-a-strategy) · 4 articles | Follow one Python file from a price series to a simulated fill. |
-| [Strategy Research](#strategy-research) · 3 articles | Isolate a change in indicator history, decision timing or order state. |
+| [Strategy Mechanics](#strategy-mechanics) · 3 articles | Isolate a change in indicator history, decision timing or order state. |
 | [Market Data](#technical-reference) · 2 articles | Look up bar boundaries, observation order and the clock used for daily results. |
 
 <a id="backtest-notes"></a>
@@ -46,15 +46,15 @@ Check the [data source](../data/README.md#data-source) and [Time Zones and Tradi
 
 <a id="strategy-research"></a>
 
-## Strategy Research
+## Strategy Mechanics
 
 Each experiment stands on its own. For the full strategy, see [Strategy Development](#writing-a-strategy).
 
 | Experiment | What changes? |
 | --- | --- |
-| [T \[Strategy Research\] Moving Average Direction and Historical Data Requirements](https://github.com/quantatier-apps/community/discussions/28) | One extra close makes a comparison possible. |
-| [T \[Strategy Research\] Input Bar Intervals and Strategy Callback Timing](https://github.com/quantatier-apps/community/discussions/29) | Supplying hours directly changes where the strategy receives them. |
-| [T \[Strategy Research\] Managing Pending Orders and Preventing Duplicate Entries](https://github.com/quantatier-apps/community/discussions/30) | A pending order changes potential exposure while the position stays flat. |
+| [T \[Strategy Mechanics\] Moving Average Direction and Historical Data Requirements](https://github.com/quantatier-apps/community/discussions/28) | One extra close makes a comparison possible. |
+| [T \[Strategy Mechanics\] Input Bar Intervals and Strategy Callback Timing](https://github.com/quantatier-apps/community/discussions/29) | Supplying hours directly changes where the strategy receives them. |
+| [T \[Strategy Mechanics\] Managing Pending Orders and Preventing Duplicate Entries](https://github.com/quantatier-apps/community/discussions/30) | A pending order changes potential exposure while the position stays flat. |
 
 <a id="technical-reference"></a>
 
