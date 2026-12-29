@@ -1,6 +1,6 @@
-<sub>[Workbench Documentation](../README.md) / [U07 · Reading Reports](../README.md#reading-reports)</sub>
+<sub>[Workbench Documentation](../README.md) / [Reports](../README.md#reading-reports)</sub>
 
-# U07C · Save trades, daily results and run assumptions
+# U [Reports] Export Trades and Daily Results and Record Backtest Settings
 
 Save your results while the completed run is still on screen. The next completed run replaces the report. In Community 0.1.12, the two CSV files let you inspect the numbers in a spreadsheet. Backtest Manager has no command to reopen those files as an interactive report.
 
@@ -29,14 +29,14 @@ Count the trade rows below the header and compare the count with **Simulated fil
 
 | Folder | Input | Trade rows | Daily rows | Final balance |
 | --- | --- | ---: | ---: | ---: |
-| `slippage_1` | [U01A baseline](../one_fill.md#run-the-baseline) | 1 | 1 | 999,939.786 |
-| `slippage_2` | U01A with slippage of 2 | 1 | 1 | 999,919.786 |
-| `four_days` | [U06A through Thursday](../backtests/run_range.md#set-a-narrower-range) | 1 | 4 | 999,999.786 |
-| `five_days` | [U06A through Friday](../backtests/run_range.md#five-days) | 1 | 5 | 1,000,159.786 |
+| `slippage_1` | [first backtest baseline](../one_fill.md#run-the-baseline) | 1 | 1 | 999,939.786 |
+| `slippage_2` | [First backtest](../one_fill.md#keep-the-evidence-and-change-one-number) with slippage of 2 | 1 | 1 | 999,919.786 |
+| `four_days` | [Five-day sample through Thursday](../backtests/run_range.md#set-a-narrower-range) | 1 | 4 | 999,999.786 |
+| `five_days` | [Five-day sample through Friday](../backtests/run_range.md#five-days) | 1 | 5 | 1,000,159.786 |
 
 The first two runs have identical trade rows. Check the slippage column in the daily file to tell them apart.
 
-[U09A · Keep a research record](../research/run_record.md) includes a blank form for the assumptions behind the two tables.
+[Keep a research record](../research/run_record.md) includes a blank form for the assumptions behind the two tables.
 
 ---
 
@@ -44,4 +44,4 @@ The first two runs have identical trade rows. Check the slippage column in the d
 
 Using the five-day example? [Check net return and maximum drawdown](read_metrics.md).
 
-[All chapters](../README.md#all-chapters) · [U07 · Reading Reports](../README.md#reading-reports) · [Start here](../README.md)
+[All chapters](../README.md#all-chapters) · [Reports](../README.md#reading-reports) · [Start here](../README.md)

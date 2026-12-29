@@ -1,8 +1,8 @@
-<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [U01 · Getting Started](README.md#getting-started)</sub>
+<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [Getting Started](README.md#getting-started)</sub>
 
 <a id="check-your-data-before-the-first-backtest"></a>
 
-# U01B · Check your data before the first backtest
+# U [Getting Started] Import and Verify Historical Market Data
 
 **Community 0.1.12 · Ubuntu desktop preview**
 
@@ -46,11 +46,11 @@ Two rows are enough to check the file format. A strategy that needs a longer pri
 | File | Symbol and exchange | Interval | Source time zone |
 | --- | --- | --- | --- |
 | Your own CSV | As recorded by your source | Match the file | The clock used in the file |
-| [U03A · Massive](massive.md) | `AAPL`, `NASDAQ` | 1 day | `America/New_York` for session dates, if prompted |
-| [U03B · Alpaca](alpaca.md) | `AAPL`, `NASDAQ` | 1 minute | `UTC` for this export |
-| [U01A · One day](one_fill.md) | `demo01`, `LOCAL` | 1 minute | Match **Data time zone** |
-| [U06A · Five days](backtests/run_range.md#five-days) | `demo05`, `LOCAL` | 1 minute | Match **Data time zone** |
-| [U06A · 1,000 sessions](backtests/run_range.md#long-run) | `demo99`, `LOCAL` | 1 minute | Match **Data time zone** |
+| [Massive](massive.md) | `AAPL`, `NASDAQ` | 1 day | `America/New_York` for session dates, if prompted |
+| [Alpaca](alpaca.md) | `AAPL`, `NASDAQ` | 1 minute | `UTC` for this export |
+| [One day](one_fill.md) | `demo01`, `LOCAL` | 1 minute | Match **Data time zone** |
+| [Five days](backtests/run_range.md#five-days) | `demo05`, `LOCAL` | 1 minute | Match **Data time zone** |
+| [1,000 sessions](backtests/run_range.md#long-run) | `demo99`, `LOCAL` | 1 minute | Match **Data time zone** |
 
 The three [practice files](../data/README.md#choose-a-practice-file) use fictional prices. Enter the symbol alone in **Symbol** and select **LOCAL** in **Exchange**. In Backtest Manager, use the full contract name, such as `demo01.LOCAL`.
 
@@ -64,12 +64,12 @@ Workbench saves the imported bars on your computer. You can [reuse them after re
 2. In **Historical Bars**, confirm the stored range covers your file. Choose one date, set **Start date** and **End date** to that day and select **View Bars**. The terminal shows up to 128 bars per page. Click in the terminal. Scroll to see more rows on this page. Press **Page Down** or **Page Up** to change pages.
 3. Compare a timestamp, close and volume with the original row. Check daily bars by trading date. For minute bars compare the same instant in **Data time zone**. On 9 January 2026, 14:30 UTC is 09:30 in New York and 22:30 in Shanghai.
 
-[U02B · Missing rows](answers/find_my_bars.md) covers common mistakes. [T04B · Time zones and trading days](../technical_reference/time_zones_and_trading_days.md) explains dates that cross midnight.
+[Missing rows](answers/find_my_bars.md) covers common mistakes. [Time zones and trading days](../technical_reference/time_zones_and_trading_days.md) explains dates that cross midnight.
 
 <details>
 <summary>Optional check for readers following the 2018 historical case</summary>
 
-The [U01C historical case](first_backtest.md) used `rb99.SHFE`. See the [source notes](../data/README.md#data-source) for the original series. This guide does not distribute the price file. With matching minute bars and `Asia/Shanghai` shown under **Data time zone**, 2 January 2018 had 345 rows. The first page showed `1–128 / 345`. The first and last minute labels were 09:00 and 22:59. The 11:29 row was followed by 13:30. Check breaks against the trading schedule before treating them as gaps.
+The [historical trading break example](first_backtest.md) used `rb99.SHFE`. See the [source notes](../data/README.md#data-source) for the original series. This guide does not distribute the price file. With matching minute bars and `Asia/Shanghai` shown under **Data time zone**, 2 January 2018 had 345 rows. The first page showed `1–128 / 345`. The first and last minute labels were 09:00 and 22:59. The 11:29 row was followed by 13:30. Check breaks against the trading schedule before treating them as gaps.
 
 </details>
 
@@ -84,18 +84,20 @@ The [U01C historical case](first_backtest.md) used `rb99.SHFE`. See the [source 
 
 ## 4. Open the backtest
 
-If the file has the interval and history your strategy needs, select **Quanta → Welcome → Run a Backtest**. Use the exact instrument and interval you checked. If you’re following [U01C · Trace a simulated fill across a trading break](first_backtest.md), check the dates again before you run it.
+If the file has the interval and history your strategy needs, select **Quanta → Welcome → Run a Backtest**. Use the exact instrument and interval you checked. If you’re following [Trace a simulated fill across a trading break](first_backtest.md), check the dates again before you run it.
 
 If the import confirmation is still open, **Backtest With These Bars** transfers the imported series and its full date range. Narrow the dates for a one-day test. Click **Run Backtest** and wait for **Backtest completed** in **Logs** before reading the report. This shortcut is available for minute, hourly and daily imports.
 
 ## Can I download directly from a provider?
 
-Community 0.1.12 has no built-in connection to Massive or Alpaca. [Get daily or minute bars](provider_setup.md) outside Workbench and import the CSV. [U03C](datafeed_settings.md) shows where to use your API keys.
+Community 0.1.12 has no built-in connection to Massive or Alpaca. [Get daily or minute bars](provider_setup.md) outside Workbench and import the CSV. [The Datafeed and CSV guide](datafeed_settings.md) shows where to use your API keys.
 
 ---
 
 **Next → [Check the settings for your next run](backtests/run_checks.md)**
 
-[All chapters](README.md#all-chapters) · [U01 · Getting Started](README.md#getting-started) · [Start here](README.md)
+[All chapters](README.md#all-chapters) · [Getting Started](README.md#getting-started) · [Start here](README.md)
 
-Related guides · [U01C · Optional historical case](first_backtest.md) · [U02B · Where are my bars?](answers/find_my_bars.md) · [Get help with an import](../../../SUPPORT.md#workbench-preview)
+Related guides · [Optional historical case](first_backtest.md) · [Locate imported bars](answers/find_my_bars.md) · [Get help with an import](../../../SUPPORT.md#workbench-preview)
+
+Related reading · [Bar Aggregation and Time Boundaries](../technical_reference/bar_construction.md)

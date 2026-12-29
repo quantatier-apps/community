@@ -4,7 +4,7 @@
 
 ## Choose a practice file
 
-All three files contain synthetic one-minute bars. Use the [practice strategy in U01A](../user_guide/one_fill.md#prepare-the-example) without a broker or data subscription. Open a CSV on GitHub and choose **Download raw file**.
+All three files contain synthetic one-minute bars. Use the [practice strategy for your first backtest](../user_guide/one_fill.md#prepare-the-example) without a broker or data subscription. Open a CSV on GitHub and choose **Download raw file**.
 
 | What to try | CSV | Contract | Dates | Bars |
 | --- | --- | --- | --- | ---: |
@@ -20,7 +20,7 @@ Already have your own file? [Check the required columns](#read-the-csv-format), 
 
 ## Download the data
 
-For US stock examples, [choose free daily or one-minute data](../user_guide/provider_setup.md). Prepare a CSV outside Workbench. Record the symbol, exchange, interval and source time zone. See [U03C · Where to use your API keys](../user_guide/datafeed_settings.md).
+For US stock examples, [choose free daily or one-minute data](../user_guide/provider_setup.md). Prepare a CSV outside Workbench. Record the symbol, exchange, interval and source time zone. See [Where to use your API keys](../user_guide/datafeed_settings.md).
 
 ## Import the CSV
 
@@ -33,7 +33,7 @@ Choose **Import CSV → Choose CSV…** and select the file again.
 
 Choose **Import**. To check the result, select your instrument in **Data Inventory**, set the dates in **Historical Bars** and choose **View Bars**. Compare one close and volume with the same bar in your CSV.
 
-[U01B · Import settings](../user_guide/data_to_bars.md#2-preview-then-import) · [U04B · Find your data after reopening](../user_guide/setup/workspace_files.md)
+[Import settings](../user_guide/data_to_bars.md#2-preview-then-import) · [Find your data after reopening](../user_guide/setup/workspace_files.md)
 
 ## Run the backtest
 
@@ -41,7 +41,7 @@ Choose **Quanta → Welcome → Run a Backtest**. Enter the instrument, interval
 
 Check the strategy and costs, then choose **Run Backtest**. Wait for **Backtest completed** in **Logs** and verify the report’s contract and dates.
 
-[U01A · Run one day](../user_guide/one_fill.md#run-the-baseline) · [U06A · Run five days](../user_guide/backtests/run_range.md#five-days) · [U06A · Run 1,000 sessions](../user_guide/backtests/run_range.md#long-run) · [U01C · Read the historical case](../user_guide/first_backtest.md)
+[Run one day](../user_guide/one_fill.md#run-the-baseline) · [Run five days](../user_guide/backtests/run_range.md#five-days) · [Run 1,000 sessions](../user_guide/backtests/run_range.md#long-run) · [Read the historical case](../user_guide/first_backtest.md)
 
 ## Read the CSV format
 
@@ -75,4 +75,4 @@ The example used the remaining 427,664 bars. No replacement price was inserted.
 
 [Get help with a CSV import](../../../SUPPORT.md#workbench-preview)
 
-[U02B · Find stored bars](../user_guide/answers/find_my_bars.md) · [T02 · Writing a Strategy](../engineering/README.md#writing-a-strategy) · [T04B · Time zones](../technical_reference/time_zones_and_trading_days.md)
+[Find stored bars](../user_guide/answers/find_my_bars.md) · [Strategy Development](../engineering/README.md#writing-a-strategy) · [Time zones](../technical_reference/time_zones_and_trading_days.md)

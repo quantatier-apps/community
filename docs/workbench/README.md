@@ -28,15 +28,15 @@ Pick a task in the **[U · User Guides](user_guide/README.md)**. Each guide tell
 
 | Your next question | Where to start |
 | --- | --- |
-| Can I use my own prices? | [U01B · Check a CSV](user_guide/data_to_bars.md) or [U03 · Choose a free data source](user_guide/provider_setup.md) |
-| Where do I enter my Alpaca or Massive keys? | [U03C · Use your keys outside Workbench](user_guide/datafeed_settings.md) |
-| Can I reuse the bars I imported? | [U04B · Find your data after reopening](user_guide/setup/workspace_files.md) |
-| Why is my strategy list empty? | [U02A · Find and load a strategy](user_guide/answers/empty_strategy_list.md) |
-| What happens if I change the entry rule? | [U05A · Make a copy](user_guide/strategy/strategy_copy.md) and [U05B · Test the threshold](user_guide/strategy/entry_check.md) |
-| How do I measure a drawdown? | [U06A · Run five days](user_guide/backtests/run_range.md#five-days), [U07B · Check the figures](user_guide/reports/read_metrics.md) and [U08B · Find the recovery](user_guide/charts/drawdown_path.md) |
-| Could someone repeat my result? | [U09A · Record the inputs](user_guide/research/run_record.md) and [U09C · Ask another reader to check](user_guide/research/research_review.md) |
+| Can I use my own prices? | [Check a CSV](user_guide/data_to_bars.md) or [Choose a free data source](user_guide/provider_setup.md) |
+| Where do I enter my Alpaca or Massive keys? | [Use your keys outside Workbench](user_guide/datafeed_settings.md) |
+| Can I reuse the bars I imported? | [Find your data after reopening](user_guide/setup/workspace_files.md) |
+| Why is my strategy list empty? | [Find and load a strategy](user_guide/answers/empty_strategy_list.md) |
+| What happens if I change the entry rule? | [Make a copy](user_guide/strategy/strategy_copy.md) and [Test the threshold](user_guide/strategy/entry_check.md) |
+| How do I measure a drawdown? | [Run five days](user_guide/backtests/run_range.md#five-days), [Check the figures](user_guide/reports/read_metrics.md) and [Find the recovery](user_guide/charts/drawdown_path.md) |
+| Could someone repeat my result? | [Record the inputs](user_guide/research/run_record.md) and [Ask another reader to check](user_guide/research/research_review.md) |
 
-[Open the full U series](user_guide/README.md) · [See what changed in the guides](guide_changes.md)
+[U · User Guides](user_guide/README.md) · [See what changed in the guides](guide_changes.md)
 
 [![Historical prices enter the local research workflow. Researchers share results for review with a separate trading desk.](research_workflow.png)](research_workflow.png)
 
@@ -44,11 +44,10 @@ Pick a task in the **[U · User Guides](user_guide/README.md)**. Each guide tell
 
 <a id="strategy-essentials"></a>
 <a id="technical-reference"></a>
-<a id="t04--technical-reference"></a>
 
 ## Further reading
 
-[T · Published technical articles](engineering/README.md) explore trade costs, strategy code and timing. For a specific calculation, [look up bar boundaries or trading days](technical_reference/README.md).
+[T · Technical Articles](engineering/README.md) explore trade costs, strategy code and timing. For a specific calculation, [look up bar boundaries or trading days](technical_reference/README.md).
 
 ## Early access
 
@@ -66,7 +65,7 @@ Keep your strategy code, market data and account details private.
 
 ## Community and feedback
 
-- [U02 · Workbench Answers](user_guide/README.md#workbench-answers) for problems with strategies, data or results.
+- [Troubleshooting](user_guide/README.md#workbench-answers) for problems with strategies, data or results.
 - [Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) about the guide or a strategy example.
 - [Report a problem](../../SUPPORT.md#workbench-preview) with the instructions or sample data.
 - [Follow announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) for product updates.

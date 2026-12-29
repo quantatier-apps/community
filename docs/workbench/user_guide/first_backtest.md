@@ -1,12 +1,12 @@
-<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [U01 · Getting Started](README.md#getting-started)</sub>
+<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [Getting Started](README.md#getting-started)</sub>
 
 <a id="trace-a-simulated-fill-across-a-trading-break"></a>
 
-# U01C · Trace a simulated fill across a trading break
+# U [Getting Started] Trace a Simulated Trade Across a Trading Break
 
 **Historical case · Community 0.1.12**
 
-You can check the calculations here without a download. The original price file is unavailable. For a complete local exercise, [use the 75 invented bars in U01A](one_fill.md).
+You can check the calculations here without a download. The original price file is unavailable. For a complete local exercise, [use the 75 invented bars in the first backtest](one_fill.md).
 
 Why did a signal at 11:30 produce a fill at 13:30? Follow one order from a minute file to the daily result. Then change only the slippage assumption and predict the new result before pressing **Run Backtest** again.
 
@@ -14,17 +14,17 @@ To follow the trade on paper, [go directly to step 4](#4-trace-the-fill). Replay
 
 ## 1. Open the preview and save the strategy
 
-1. Follow [U04A · Install the Ubuntu preview](setup/install_community.md) if you need to set up the application.
-2. Use the [practice strategy from U01A](one_fill.md#load-the-strategy). If you already have **MovingAverageThresholdStrategy** with the three-point threshold, use that copy.
+1. Follow [Install the Ubuntu preview](setup/install_community.md) if you need to set up the application.
+2. Use the [practice strategy from the first backtest](one_fill.md#load-the-strategy). If you already have **MovingAverageThresholdStrategy** with the three-point threshold, use that copy.
 3. Return here once the class appears in **Run setup**. This historical exercise uses your own minute file and the dates below.
 
 ## 2. Match your data and clock
 
-Follow [U01B · Check your data before the first backtest](data_to_bars.md) to import and inspect the bars. Select your own series at **1 minute**. The example uses `rb99.SHFE`. If it’s already in **Data Inventory**, check the series before importing another copy. Importing replaces matching bars.
+Follow [Check your data before the first backtest](data_to_bars.md) to import and inspect the bars. Select your own series at **1 minute**. The example uses `rb99.SHFE`. If it’s already in **Data Inventory**, check the series before importing another copy. Importing replaces matching bars.
 
 The figures below use `Asia/Shanghai`. If **Data Manager → Data time zone** shows that value and your file matches the example, select **2 January 2018** in **Historical Bars** and choose **View Bars**. Expect 345 rows from 09:00 through 22:59.
 
-If **Data time zone** differs, keep your settings. Use the dates shown in **Historical Bars** and compare the same minutes. A session can cross midnight on your screen, changing the daily totals. Always set **Source time zone** to match the file. [T04B · Time Zones and Trading Days](../technical_reference/time_zones_and_trading_days.md) gives a worked example.
+If **Data time zone** differs, keep your settings. Use the dates shown in **Historical Bars** and compare the same minutes. A session can cross midnight on your screen, changing the daily totals. Always set **Source time zone** to match the file. [Time Zones and Trading Day Boundaries](../technical_reference/time_zones_and_trading_days.md) gives a worked example.
 
 ## 3. Run just one day
 
@@ -61,7 +61,7 @@ The strategy checks each 15-minute close against the average of the last two com
 - **11:29** is the label on the minute that finishes at **11:30**. Its close, 3856.1753, triggers the rule. A tick size of 1 rounds the buy limit to 3856.
 - **13:30** is the next row in the file. Its open is 3856.9233 and its low is 3853.9949. The simulator fills the order at its limit. The timestamp identifies the minute. These bars cannot establish the exact second.
 
-For the calculations, see [T02C · Check the signal](https://github.com/quantatier-apps/community/discussions/26) and [T02D · Verify the fill](https://github.com/quantatier-apps/community/discussions/27).
+For the calculations, see [Check the signal](https://github.com/quantatier-apps/community/discussions/26) and [Verify the fill](https://github.com/quantatier-apps/community/discussions/27).
 
 ## 5. Reconcile the daily result and keep a copy
 
@@ -106,6 +106,6 @@ The fill time, price and volume stay the same. Slippage is charged separately. T
 
 **Next → [Compare a rule change with a cost change](answers/compare_runs.md)**
 
-[All chapters](README.md#all-chapters) · [U01 · Getting Started](README.md#getting-started) · [Start here](README.md)
+[All chapters](README.md#all-chapters) · [Getting Started](README.md#getting-started) · [Start here](README.md)
 
-Related guides · [U01B · Check your data](data_to_bars.md) · [T02 · Writing a Strategy](../engineering/README.md#writing-a-strategy) · [T01B · Check trade costs](https://github.com/quantatier-apps/community/discussions/22)
+Related guides · [Check your data](data_to_bars.md) · [Strategy Development](../engineering/README.md#writing-a-strategy) · [Check trade costs](https://github.com/quantatier-apps/community/discussions/22)

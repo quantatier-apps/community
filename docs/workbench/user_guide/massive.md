@@ -1,16 +1,16 @@
-<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [U03 · Market Data](README.md#market-data)</sub>
+<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [Market Data](README.md#market-data)</sub>
 
 <a id="download-daily-stock-bars-from-massive"></a>
 
-# U03A · Download daily stock bars from Massive
+# U [Market Data] Download Daily Stock Data from Massive
 
 **Community 0.1.12 · Free US stock daily bars**
 
 Get five completed AAPL sessions with [Massive Stocks Basic](https://massive.com/pricing?product=stocks). The free plan lists two years of history and five requests per minute. Pick a completed week inside that window.
 
-You’ll request data outside Workbench and import a CSV. If you just want to run a strategy, [U01A includes the files you need](one_fill.md#prepare-the-example).
+You’ll request data outside Workbench and import a CSV. If you just want to run a strategy, [the first backtest guide includes the files you need](one_fill.md#prepare-the-example).
 
-[U03C · Where do I enter my Massive key?](datafeed_settings.md)
+[Use your Massive API key outside Workbench](datafeed_settings.md)
 
 ## 1. Set up a free account
 
@@ -34,12 +34,12 @@ Check that `ticker` is `AAPL`, `adjusted` is `false` and `results` contains five
 2. Convert `t` from Unix milliseconds to the trading date in `America/New_York`. Write the date as `YYYY-MM-DD 00:00:00`. Rename the columns to `datetime,open,high,low,close,volume` and export a UTF-8 CSV.
 3. [Import your CSV](data_to_bars.md) with `AAPL`, `NASDAQ` and **1 day**. Choose `America/New_York` if prompted. In **Historical Bars**, check 5–9 January 2026 and compare the final close with `c` on the last row.
 
-This short sample checks the import. The first strategy needs two completed half hours. Use the [75 one-minute bars in U01A](one_fill.md) to reproduce the fill.
+This short sample checks the import. The first strategy needs two completed half hours. Use the [75 one-minute bars in the first backtest](one_fill.md) to reproduce the fill.
 
 ---
 
 **Next → [Import and verify your CSV](data_to_bars.md)**
 
-[All chapters](README.md#all-chapters) · [U03 · Market Data](README.md#market-data) · [Start here](README.md)
+[All chapters](README.md#all-chapters) · [Market Data](README.md#market-data) · [Start here](README.md)
 
 Related guides · [Choose a data source](provider_setup.md) · [Historical Market Data](../data/README.md)

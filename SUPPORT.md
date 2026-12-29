@@ -4,7 +4,7 @@ Choose the channel that best matches your question so others can find and follow
 
 ## Workbench preview
 
-Check [U02A · Strategy list](docs/workbench/user_guide/answers/empty_strategy_list.md), [U02B · Stored bars](docs/workbench/user_guide/answers/find_my_bars.md) or [U02C · Different results](docs/workbench/user_guide/answers/compare_runs.md) first. Include your version and the earliest step where your result differed.
+Check [Strategy list](docs/workbench/user_guide/answers/empty_strategy_list.md), [Stored bars](docs/workbench/user_guide/answers/find_my_bars.md) or [Different results](docs/workbench/user_guide/answers/compare_runs.md) first. Include your version and the earliest step where your result differed.
 
 For questions about the [U · User Guides](docs/workbench/user_guide/README.md) or [Historical Market Data](docs/workbench/data/README.md) page, use [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
 

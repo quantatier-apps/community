@@ -1,8 +1,8 @@
-<sub>[Workbench Documentation](../README.md) / [U07 · Reading Reports](../README.md#reading-reports)</sub>
+<sub>[Workbench Documentation](../README.md) / [Reports](../README.md#reading-reports)</sub>
 
-# U07B · Check net return and maximum drawdown
+# U [Reports] Verify Net Return and Maximum Drawdown
 
-A backtest can finish with a gain after losing more than that gain along the way. Open **Backtest report** for [U06A · Run the five-day example](../backtests/run_range.md#five-days). Use the [U07C · Daily CSV](save_report.md) for all five days. If you stopped on Thursday, restore **To** to 16 January and choose **Run Backtest** again.
+A backtest can finish with a gain after losing more than that gain along the way. Open **Backtest report** for [Run the five-day example](../backtests/run_range.md#five-days). Use the [Daily CSV](save_report.md) for all five days. If you stopped on Thursday, restore **To** to 16 January and choose **Run Backtest** again.
 
 ## Check net return against initial capital
 
@@ -28,12 +28,12 @@ Compare the second value with **Max drawdown**. The two checks use different sta
 
 ## Count observations before interpreting the result
 
-This exercise gives five daily returns. The [U01A · 75-bar baseline](../one_fill.md) gives only one. A single day cannot establish how much returns vary across days. Even the five-day sample is too short to draw a reliable conclusion from the annualized **Sharpe ratio**. Use these runs to check the calculations.
+This exercise gives five daily returns. The [75-bar baseline](../one_fill.md) gives only one. A single day cannot establish how much returns vary across days. Even the five-day sample is too short to draw a reliable conclusion from the annualized **Sharpe ratio**. Use these runs to check the calculations.
 
 ---
 
 **Next → [Trace the loss on Wednesday](../charts/equity_curve.md)**
 
-[All chapters](../README.md#all-chapters) · [U07 · Reading Reports](../README.md#reading-reports) · [Start here](../README.md)
+[All chapters](../README.md#all-chapters) · [Reports](../README.md#reading-reports) · [Start here](../README.md)
 
-Related guides · [U07C · Save both tables](save_report.md)
+Related guides · [Save both tables](save_report.md)

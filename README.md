@@ -13,7 +13,7 @@ Backtest a Python strategy on your desktop. Trace each simulated trade and see h
 
 ## Start here
 
-| 01 · [Install Workbench](docs/workbench/user_guide/setup/install_community.md) | 02 · [Run your first backtest](docs/workbench/user_guide/one_fill.md) | 03 · [Save your results](docs/workbench/user_guide/reports/save_report.md) |
+| [Install Workbench](docs/workbench/user_guide/setup/install_community.md) | [Run your first backtest](docs/workbench/user_guide/one_fill.md) | [Save your results](docs/workbench/user_guide/reports/save_report.md) |
 | --- | --- | --- |
 | Have the `.deb`? [Install in Terminal](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal). | Trace one simulated trade. | Export trades and daily results. |
 
@@ -30,27 +30,27 @@ For a longer test, try [five days of prices](docs/workbench/user_guide/backtests
 
 ## Workbench Documentation
 
-[All 27 guides](docs/workbench/user_guide/README.md) · [Technical articles](docs/workbench/engineering/README.md) · [Get help](SUPPORT.md#workbench-preview)
+[U · User Guides](docs/workbench/user_guide/README.md) · [T · Technical Articles](docs/workbench/engineering/README.md) · [Get help](SUPPORT.md#workbench-preview)
 
 <details open>
 <summary><strong>Installation &amp; Setup</strong></summary>
 
-- [U04A · Install Community and open your first workspace](docs/workbench/user_guide/setup/install_community.md)
-- [U04B · Find your strategy, market data and results after reopening](docs/workbench/user_guide/setup/workspace_files.md)
-- [U04C · Check your work before and after an upgrade](docs/workbench/user_guide/setup/upgrade_check.md)
+- [U \[Installation & Setup\] Install Quanta Workbench Community on Ubuntu](docs/workbench/user_guide/setup/install_community.md)
+- [U \[Installation & Setup\] Locate Strategies, Market Data and Exported Results](docs/workbench/user_guide/setup/workspace_files.md)
+- [U \[Installation & Setup\] Back Up Your Workspace and Verify an Upgrade](docs/workbench/user_guide/setup/upgrade_check.md)
 
-<sub>[Open chapter U04](docs/workbench/user_guide/README.md#installation-and-setup)</sub>
+<sub>[Browse Installation & Setup](docs/workbench/user_guide/README.md#installation-and-setup)</sub>
 
 </details>
 
 <details>
 <summary><strong>Getting Started</strong></summary>
 
-- [U01A · Your first backtest with 75 one-minute bars](docs/workbench/user_guide/one_fill.md)
-- [U01B · Check your data before the first backtest](docs/workbench/user_guide/data_to_bars.md)
-- [U01C · Trace a simulated fill across a trading break](docs/workbench/user_guide/first_backtest.md)
+- [U \[Getting Started\] Run Your First Backtest with Sample Data](docs/workbench/user_guide/one_fill.md)
+- [U \[Getting Started\] Import and Verify Historical Market Data](docs/workbench/user_guide/data_to_bars.md)
+- [U \[Getting Started\] Trace a Simulated Trade Across a Trading Break](docs/workbench/user_guide/first_backtest.md)
 
-<sub>[Open chapter U01](docs/workbench/user_guide/README.md#getting-started)</sub>
+<sub>[Browse Getting Started](docs/workbench/user_guide/README.md#getting-started)</sub>
 
 </details>
 
@@ -59,77 +59,77 @@ For a longer test, try [five days of prices](docs/workbench/user_guide/backtests
 
 [Use your own CSV](docs/workbench/user_guide/data_to_bars.md) · [Choose a data source](docs/workbench/user_guide/provider_setup.md) · [Find imported bars](docs/workbench/user_guide/data_to_bars.md#3-check-the-stored-rows)
 
-- [U03A · Download daily stock bars from Massive](docs/workbench/user_guide/massive.md)
-- [U03B · Download one-minute stock bars from Alpaca](docs/workbench/user_guide/alpaca.md)
-- [U03C · Do I need to set up Datafeed or enter API keys?](docs/workbench/user_guide/datafeed_settings.md)
+- [U \[Market Data\] Download Daily Stock Data from Massive](docs/workbench/user_guide/massive.md)
+- [U \[Market Data\] Download One-Minute Stock Data from Alpaca](docs/workbench/user_guide/alpaca.md)
+- [U \[Market Data\] Import CSV Files Without Configuring Datafeed](docs/workbench/user_guide/datafeed_settings.md)
 
-<sub>[Open chapter U03](docs/workbench/user_guide/README.md#market-data)</sub>
+<sub>[Browse Market Data](docs/workbench/user_guide/README.md#market-data)</sub>
 
 </details>
 
 <details>
 <summary><strong>Strategy Development</strong></summary>
 
-- [U05A · Make a working copy of a strategy](docs/workbench/user_guide/strategy/strategy_copy.md)
-- [U05B · Test an entry rule at the exact threshold](docs/workbench/user_guide/strategy/entry_check.md)
-- [U05C · Find out why a strategy produced no fills](docs/workbench/user_guide/strategy/debug_strategy.md)
+- [U \[Strategy Development\] Create a Working Copy of a Python Strategy](docs/workbench/user_guide/strategy/strategy_copy.md)
+- [U \[Strategy Development\] Test Entry Conditions at the Threshold](docs/workbench/user_guide/strategy/entry_check.md)
+- [U \[Strategy Development\] Troubleshoot a Strategy with No Fills](docs/workbench/user_guide/strategy/debug_strategy.md)
 
-<sub>[Open chapter U05](docs/workbench/user_guide/README.md#strategy-development)</sub>
-
-</details>
-
-<details>
-<summary><strong>Running Backtests</strong></summary>
-
-- [U06A · Set the contract, bar interval and test dates](docs/workbench/user_guide/backtests/run_range.md)
-- [U06B · Enter trading costs in the right units](docs/workbench/user_guide/backtests/cost_inputs.md)
-- [U06C · Verify the settings that actually ran](docs/workbench/user_guide/backtests/run_checks.md)
-
-<sub>[Open chapter U06](docs/workbench/user_guide/README.md#running-backtests)</sub>
+<sub>[Browse Strategy Development](docs/workbench/user_guide/README.md#strategy-development)</sub>
 
 </details>
 
 <details>
-<summary><strong>Reading Reports</strong></summary>
+<summary><strong>Backtesting</strong></summary>
 
-- [U07A · Match a simulated fill to the closing position](docs/workbench/user_guide/reports/reconcile_fill.md)
-- [U07B · Check net return and maximum drawdown](docs/workbench/user_guide/reports/read_metrics.md)
-- [U07C · Save trades, daily results and run assumptions](docs/workbench/user_guide/reports/save_report.md)
+- [U \[Backtesting\] Set the Contract, Bar Interval and Date Range](docs/workbench/user_guide/backtests/run_range.md)
+- [U \[Backtesting\] Configure Commission, Slippage and Contract Settings](docs/workbench/user_guide/backtests/cost_inputs.md)
+- [U \[Backtesting\] Verify the Settings Used in a Completed Backtest](docs/workbench/user_guide/backtests/run_checks.md)
 
-<sub>[Open chapter U07](docs/workbench/user_guide/README.md#reading-reports)</sub>
+<sub>[Browse Backtesting](docs/workbench/user_guide/README.md#running-backtests)</sub>
+
+</details>
+
+<details>
+<summary><strong>Reports</strong></summary>
+
+- [U \[Reports\] Reconcile Simulated Fills and Closing Positions](docs/workbench/user_guide/reports/reconcile_fill.md)
+- [U \[Reports\] Verify Net Return and Maximum Drawdown](docs/workbench/user_guide/reports/read_metrics.md)
+- [U \[Reports\] Export Trades and Daily Results and Record Backtest Settings](docs/workbench/user_guide/reports/save_report.md)
+
+<sub>[Browse Reports](docs/workbench/user_guide/README.md#reading-reports)</sub>
 
 </details>
 
 <details>
 <summary><strong>Charts &amp; Visualization</strong></summary>
 
-- [U08A · Trace a drop in equity to a day with no fills](docs/workbench/user_guide/charts/equity_curve.md)
-- [U08B · Check whether a drawdown has recovered](docs/workbench/user_guide/charts/drawdown_path.md)
-- [U08C · Plot a simulated fill against minute prices](docs/workbench/user_guide/charts/price_context.md)
+- [U \[Charts\] Trace Equity Changes on Days Without Trades](docs/workbench/user_guide/charts/equity_curve.md)
+- [U \[Charts\] Identify Drawdown and Recovery Periods](docs/workbench/user_guide/charts/drawdown_path.md)
+- [U \[Charts\] Plot Simulated Trades Against Minute Prices in a Spreadsheet](docs/workbench/user_guide/charts/price_context.md)
 
-<sub>[Open chapter U08](docs/workbench/user_guide/README.md#charts-and-visualization)</sub>
+<sub>[Browse Charts](docs/workbench/user_guide/README.md#charts-and-visualization)</sub>
 
 </details>
 
 <details>
 <summary><strong>Research Workflow</strong></summary>
 
-- [U09A · Keep a research record you can use again](docs/workbench/user_guide/research/run_record.md)
-- [U09B · Run a control before and after a change](docs/workbench/user_guide/research/repeat_run.md)
-- [U09C · Ask someone else to reproduce one result](docs/workbench/user_guide/research/research_review.md)
+- [U \[Research Workflow\] Record Backtest Inputs and Results](docs/workbench/user_guide/research/run_record.md)
+- [U \[Research Workflow\] Repeat a Baseline Backtest After Changing Commission](docs/workbench/user_guide/research/repeat_run.md)
+- [U \[Research Workflow\] Prepare a Backtest for Independent Reproduction](docs/workbench/user_guide/research/research_review.md)
 
-<sub>[Open chapter U09](docs/workbench/user_guide/README.md#research-workflow)</sub>
+<sub>[Browse Research Workflow](docs/workbench/user_guide/README.md#research-workflow)</sub>
 
 </details>
 
 <details>
 <summary><strong>Troubleshooting</strong></summary>
 
-- [U02A · Why is my strategy list empty?](docs/workbench/user_guide/answers/empty_strategy_list.md)
-- [U02B · I opened my CSV. Where are the rest of my bars?](docs/workbench/user_guide/answers/find_my_bars.md)
-- [U02C · Why did my backtest change?](docs/workbench/user_guide/answers/compare_runs.md)
+- [U \[Troubleshooting\] Resolve an Empty Strategy List](docs/workbench/user_guide/answers/empty_strategy_list.md)
+- [U \[Troubleshooting\] Locate Missing Historical Bars After CSV Import](docs/workbench/user_guide/answers/find_my_bars.md)
+- [U \[Troubleshooting\] Identify Differences Between Backtest Results](docs/workbench/user_guide/answers/compare_runs.md)
 
-<sub>[Open chapter U02](docs/workbench/user_guide/README.md#workbench-answers)</sub>
+<sub>[Browse Troubleshooting](docs/workbench/user_guide/README.md#workbench-answers)</sub>
 
 </details>
 

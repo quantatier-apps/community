@@ -1,6 +1,6 @@
-<sub>[Quanta Workbench Community](../README.md) / [Technical Reference](README.md) / 02</sub>
+<sub>[Quanta Workbench Community](../README.md) / [Technical Reference](README.md)</sub>
 
-# Time Zones and Trading Days
+# T [Market Data] Time Zones and Trading Day Boundaries
 
 **Choose backtest dates in the time zone shown in Data Manager.** Community uses one time zone per database. The same clock determines which intraday bars enter a backtest, when [bar windows](bar_construction.md#time-boundaries) start and which date receives each fill.
 
@@ -43,4 +43,6 @@ Before comparing daily returns or drawdowns with an exchange report, check **Dai
 
 ---
 
-[01 · Bar Construction](bar_construction.md) · [User Guide](../user_guide/README.md)
+[Bar Aggregation and Time Boundaries](bar_construction.md) · [User Guide](../user_guide/README.md)
+
+Related reading · [Import and Verify Historical Market Data](../user_guide/data_to_bars.md) · [Set the Contract, Bar Interval and Date Range](../user_guide/backtests/run_range.md)

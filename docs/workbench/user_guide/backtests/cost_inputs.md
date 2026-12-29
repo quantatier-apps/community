@@ -1,12 +1,12 @@
-<sub>[Workbench Documentation](../README.md) / [U06 · Running Backtests](../README.md#running-backtests)</sub>
+<sub>[Workbench Documentation](../README.md) / [Backtesting](../README.md#running-backtests)</sub>
 
-# U06B · Enter trading costs in the right units
+# U [Backtesting] Configure Commission, Slippage and Contract Settings
 
 Suppose your fee assumption is 0.01% of the value traded. What should you type into **Commission rate**? Check it on one buy where you already know the price and quantity.
 
 ## Match each field to its unit
 
-If you just ran five days, save those exports and switch back to `demo01.LOCAL`. Run the [U01A · 75-minute baseline](../one_fill.md#run-the-baseline). Keep the original strategy and 9 January 2026 for both dates. The following values are practice assumptions.
+If you just ran five days, save those exports and switch back to `demo01.LOCAL`. Run the [75-minute baseline](../one_fill.md#run-the-baseline). Keep the original strategy and 9 January 2026 for both dates. The following values are practice assumptions.
 
 | Field | Entry | How to read it |
 | --- | ---: | --- |
@@ -37,6 +37,8 @@ Use the export to compare decimal places hidden by the display. A charge of 21.4
 
 **Next → [Verify the settings used for the run](run_checks.md)**
 
-[All chapters](../README.md#all-chapters) · [U06 · Running Backtests](../README.md#running-backtests) · [Start here](../README.md)
+[All chapters](../README.md#all-chapters) · [Backtesting](../README.md#running-backtests) · [Start here](../README.md)
 
-Related guides · [U06A · Set the date range](run_range.md)
+Related guides · [Set the date range](run_range.md)
+
+Related reading · [Tick Size, Tick Value and Contract Multiplier](https://github.com/quantatier-apps/community/discussions/21) · [Commission and Slippage Calculation](https://github.com/quantatier-apps/community/discussions/22)

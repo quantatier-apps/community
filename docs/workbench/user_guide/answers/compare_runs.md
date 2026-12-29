@@ -1,14 +1,14 @@
-<sub>[Workbench Documentation](../README.md) / [U02 · Workbench Answers](../README.md#workbench-answers)</sub>
+<sub>[Workbench Documentation](../README.md) / [Troubleshooting](../README.md#workbench-answers)</sub>
 
 <a id="why-did-my-backtest-change"></a>
 
-# U02C · Why did my backtest change?
+# U [Troubleshooting] Identify Differences Between Backtest Results
 
 **Compare the trades first.** Two runs can finish with different balances even when every execution matches. Keep a copy of both runs before trying to explain the difference.
 
 ## Start with one baseline
 
-Use the [U01A baseline](../one_fill.md#run-the-baseline) on `demo01.LOCAL` for 9 January 2026. Keep the original three-point rule and start with slippage of 1. Save the [trade and daily exports](../reports/save_report.md) in `slippage_1`. Record your inputs. For each comparison, wait for a fresh **Backtest completed** message in **Logs**, then check **Run assumptions and metric definitions** in the report.
+Use the [first backtest baseline](../one_fill.md#run-the-baseline) on `demo01.LOCAL` for 9 January 2026. Keep the original three-point rule and start with slippage of 1. Save the [trade and daily exports](../reports/save_report.md) in `slippage_1`. Record your inputs. For each comparison, wait for a fresh **Backtest completed** message in **Logs**, then check **Run assumptions and metric definitions** in the report.
 
 ## Change one thing at a time
 
@@ -25,7 +25,7 @@ Use the [U01A baseline](../one_fill.md#run-the-baseline) on `demo01.LOCAL` for 9
 <details>
 <summary>Compare the earlier example across the lunch break</summary>
 
-The [U01C case](../first_backtest.md) used a different series in Shanghai time on 2 January 2018. Matching historical data is needed to replay it. With a threshold of three and slippage of one, the fill was at 13:30 at 3856 and net P&L was −205.59. Raising slippage to two gave −225.59. With slippage restored to one, [T02D](https://github.com/quantatier-apps/community/discussions/27) lowered the threshold to two. The fill moved to 11:15 at 3812.6708, with net P&L of +661.08.
+The [historical example](../first_backtest.md) used a different series in Shanghai time on 2 January 2018. Matching historical data is needed to replay it. With a threshold of three and slippage of one, the fill was at 13:30 at 3856 and net P&L was −205.59. Raising slippage to two gave −225.59. With slippage restored to one, [the fill verification example](https://github.com/quantatier-apps/community/discussions/27) lowered the threshold to two. The fill moved to 11:15 at 3812.6708, with net P&L of +661.08.
 
 </details>
 
@@ -41,6 +41,6 @@ One day can reveal how a rule behaves. It is too little evidence to choose a thr
 
 **Next → [Check the position in the one-day example](../reports/reconcile_fill.md)**
 
-[All chapters](../README.md#all-chapters) · [U02 · Workbench Answers](../README.md#workbench-answers) · [Start here](../README.md)
+[All chapters](../README.md#all-chapters) · [Troubleshooting](../README.md#workbench-answers) · [Start here](../README.md)
 
-Related guides · [U02B · Where are my bars?](find_my_bars.md) · [T01B · How costs are calculated](https://github.com/quantatier-apps/community/discussions/22)
+Related guides · [Locate imported bars](find_my_bars.md) · [How costs are calculated](https://github.com/quantatier-apps/community/discussions/22)

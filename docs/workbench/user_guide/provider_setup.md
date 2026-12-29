@@ -1,20 +1,20 @@
-<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [U03 · Market Data](README.md#market-data)</sub>
+<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [Market Data](README.md#market-data)</sub>
 
 # Choose your market data
 
 **Community 0.1.12 · Ubuntu desktop preview**
 
-**Here for your first backtest?** [Use the two files in U01A](one_fill.md#prepare-the-example). You can check your first fill without opening a data account or converting a file.
+**Here for your first backtest?** [Use the sample files for your first backtest](one_fill.md#prepare-the-example). You can check your first fill without opening a data account or converting a file.
 
 | What you have or need | Start here | What to check |
 | --- | --- | --- |
-| Your own prices | [U01B · Import your CSV](data_to_bars.md) | Symbol, interval and time zone |
-| US stock daily bars | [U03A · Massive Stocks Basic](massive.md) | Five completed sessions for AAPL |
-| US stock minute bars | [U03B · Alpaca Paper](alpaca.md) | Ten opening minutes on IEX |
+| Your own prices | [Import your CSV](data_to_bars.md) | Symbol, interval and time zone |
+| US stock daily bars | [Massive Stocks Basic](massive.md) | Five completed sessions for AAPL |
+| US stock minute bars | [Alpaca Paper](alpaca.md) | Ten opening minutes on IEX |
 
 **Using Massive or Alpaca?** Each example uses your own free account, an external API client to request prices and a local table editor to convert the JSON response to CSV. In Community 0.1.12, use **Import CSV** for these providers. Leave **Settings → Datafeed** unchanged.
 
-[U03C · Where do I enter my API keys?](datafeed_settings.md)
+[Use API keys outside Workbench](datafeed_settings.md)
 
 | In the provider response | In the CSV |
 | --- | --- |

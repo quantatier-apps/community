@@ -1,8 +1,8 @@
-<sub>[Workbench Documentation](../README.md) / [U05 · Strategy Development](../README.md#strategy-development)</sub>
+<sub>[Workbench Documentation](../README.md) / [Strategy Development](../README.md#strategy-development)</sub>
 
-# U05C · Find out why a strategy produced no fills
+# U [Strategy Development] Troubleshoot a Strategy with No Fills
 
-You expected a buy at 10:00 and **Trades** shows nothing. Before changing the rule, find the last step that worked. Use the [U01A · Practice run](../one_fill.md) as a reference.
+You expected a buy at 10:00 and **Trades** shows nothing. Before changing the rule, find the last step that worked. Use the [Practice run](../one_fill.md) as a reference.
 
 ## Check the current run
 
@@ -10,8 +10,8 @@ Open **Logs** before starting another run. Find the latest backtest for `demo01.
 
 | What you see | What to check next |
 | --- | --- |
-| The class is missing or you see “Failed to load strategy module” | Check the filename and the line mentioned in the error. [U02A · Strategy list](../answers/empty_strategy_list.md) covers saving and loading the class. |
-| “Backtest failed: no historical data.” | In **Historical Bars**, check the contract, interval and date. [U02B · Historical bars](../answers/find_my_bars.md) explains how to find the stored rows. |
+| The class is missing or you see “Failed to load strategy module” | Check the filename and the line mentioned in the error. [Strategy list](../answers/empty_strategy_list.md) covers saving and loading the class. |
+| “Backtest failed: no historical data.” | In **Historical Bars**, check the contract, interval and date. [Historical bars](../answers/find_my_bars.md) explains how to find the stored rows. |
 | “Backtest stopped because of an exception” | Read the error and locate the referenced line in your strategy. Fix that error before interpreting any partial result. |
 | “Backtest completed” with zero simulated fills | Check that the expected minutes were present, then inspect the condition below. |
 
@@ -19,7 +19,7 @@ Open **Logs** before starting another run. Find the latest backtest for `demo01.
 
 For 9 January 2026, check that the sample has 75 one-minute bars. In **Historical Bars**, find the 09:59 close of 108 and the next open of 107. Check that **Run setup** names the class you edited.
 
-For this sample, the largest difference between a 15-minute close and the available average is four points. With a threshold of five, a completed run with no fills is expected. The [U05B · Four-point test](entry_check.md) should restore the fill in **ThresholdTrial**. Return to the original **MovingAverageThresholdStrategy** for the five-day example. In your own strategy, an order can also remain unfilled if the price never reaches its limit.
+For this sample, the largest difference between a 15-minute close and the available average is four points. With a threshold of five, a completed run with no fills is expected. The [Four-point test](entry_check.md) should restore the fill in **ThresholdTrial**. Return to the original **MovingAverageThresholdStrategy** for the five-day example. In your own strategy, an order can also remain unfilled if the price never reaches its limit.
 
 ## Confirm the fix
 
@@ -29,6 +29,8 @@ Change one thing, reopen Workbench after a Python edit and repeat the same run. 
 
 **Next → [Set the backtest range](../backtests/run_range.md)**
 
-[All chapters](../README.md#all-chapters) · [U05 · Strategy Development](../README.md#strategy-development) · [Start here](../README.md)
+[All chapters](../README.md#all-chapters) · [Strategy Development](../README.md#strategy-development) · [Start here](../README.md)
 
-Related guides · [U05B · Test the threshold](entry_check.md)
+Related guides · [Test the threshold](entry_check.md)
+
+Related reading · [Moving Average Direction and Historical Data Requirements](https://github.com/quantatier-apps/community/discussions/28) · [Managing Pending Orders and Preventing Duplicate Entries](https://github.com/quantatier-apps/community/discussions/30)

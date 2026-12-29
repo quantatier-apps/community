@@ -1,10 +1,10 @@
-<sub>[Workbench Documentation](../README.md) / [U08 · Charts & Visualization](../README.md#charts-and-visualization)</sub>
+<sub>[Workbench Documentation](../README.md) / [Charts](../README.md#charts-and-visualization)</sub>
 
-# U08B · Check whether a drawdown has recovered
+# U [Charts] Identify Drawdown and Recovery Periods
 
 Thursday earns 40. Has the account recovered? Compare two reports that differ by one day. You can verify the answer from the daily rows even if the equity curve looks nearly flat.
 
-Use [U06A · Run the five-day example](../backtests/run_range.md#five-days) with the original strategy and costs. If you have the full run open, [save both tables](../reports/save_report.md) before changing the dates. If both runs are already saved, compare their daily rows with the two charts below.
+Use [Run the five-day example](../backtests/run_range.md#five-days) with the original strategy and costs. If you have the full run open, [save both tables](../reports/save_report.md) before changing the dates. If both runs are already saved, compare their daily rows with the two charts below.
 
 ## End the test on Thursday
 
@@ -37,6 +37,6 @@ Friday closed 40 above Tuesday's peak. The daily chart establishes which close r
 
 **Next → [Have a second reader check the five-day result](../research/research_review.md)**
 
-[All chapters](../README.md#all-chapters) · [U08 · Charts & Visualization](../README.md#charts-and-visualization) · [Start here](../README.md)
+[All chapters](../README.md#all-chapters) · [Charts](../README.md#charts-and-visualization) · [Start here](../README.md)
 
-Related guides · [U08A · Trace a drop in equity](equity_curve.md) · [U08C · Plot a one-day fill in a spreadsheet](price_context.md)
+Related guides · [Trace a drop in equity](equity_curve.md) · [Plot a one-day fill in a spreadsheet](price_context.md)

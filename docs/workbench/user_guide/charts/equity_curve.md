@@ -1,10 +1,10 @@
-<sub>[Workbench Documentation](../README.md) / [U08 · Charts & Visualization](../README.md#charts-and-visualization)</sub>
+<sub>[Workbench Documentation](../README.md) / [Charts](../README.md#charts-and-visualization)</sub>
 
-# U08A · Trace a drop in equity to a day with no fills
+# U [Charts] Trace Equity Changes on Days Without Trades
 
 The simulated account loses 160 on Wednesday. The trade list has no Wednesday entry. Use the chart to find the day, then check which position caused the loss.
 
-Start with [U06A · Run the five-day example](../backtests/run_range.md#five-days). Check that the report covers **demo05.LOCAL** from 12 to 16 January 2026. If you ran the shorter comparison, restore **To** to 16 January and choose **Run Backtest**. The 75-minute exercise gives only one daily close.
+Start with [Run the five-day example](../backtests/run_range.md#five-days). Check that the report covers **demo05.LOCAL** from 12 to 16 January 2026. If you ran the shorter comparison, restore **To** to 16 January and choose **Run Backtest**. The 75-minute exercise gives only one daily close.
 
 ![The five-day report shows a drop on 14 January and a new high on 16 January](five_days.svg)
 
@@ -35,6 +35,6 @@ On your own chart, start with the same two rows. If Wednesday also had fills, ch
 
 **Next → [Follow the recovery](drawdown_path.md)**
 
-[All chapters](../README.md#all-chapters) · [U08 · Charts & Visualization](../README.md#charts-and-visualization) · [Start here](../README.md)
+[All chapters](../README.md#all-chapters) · [Charts](../README.md#charts-and-visualization) · [Start here](../README.md)
 
-Related guides · [U07B · Check the figures](../reports/read_metrics.md)
+Related guides · [Check the figures](../reports/read_metrics.md)

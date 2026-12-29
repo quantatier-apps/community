@@ -1,8 +1,8 @@
-<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [U01 · Getting Started](README.md#getting-started)</sub>
+<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [Getting Started](README.md#getting-started)</sub>
 
 <a id="your-first-backtest-with-75-one-minute-bars"></a>
 
-# U01A · Your first backtest with 75 one-minute bars
+# U [Getting Started] Run Your First Backtest with Sample Data
 
 Run a strategy on your desktop, find **one simulated buy of two contracts at 107**, then check why the day ends with a loss of **60.214**. Both practice files and all the steps are here. You do not need to write Python.
 
@@ -94,7 +94,7 @@ The backtest uses these saved bars. You can [find them again after reopening Wor
 
 </details>
 
-[U02B · Only seeing 50 rows?](answers/find_my_bars.md)
+[Check the 50-row CSV preview limit](answers/find_my_bars.md)
 
 ## Run the baseline
 
@@ -164,6 +164,6 @@ Use the files in `slippage_1` to [check the position](reports/reconcile_fill.md)
 
 **Next → [Check the exports from both runs](reports/save_report.md)**
 
-[All chapters](README.md#all-chapters) · [U01 · Getting Started](README.md#getting-started) · [Start here](README.md)
+[All chapters](README.md#all-chapters) · [Getting Started](README.md#getting-started) · [Start here](README.md)
 
-Related guides · [U04B · Locate your files after reopening](setup/workspace_files.md) · [U01B · Check your own data](data_to_bars.md) · [U06A · Try five days](backtests/run_range.md#five-days) · [U02C · Why did my backtest change?](answers/compare_runs.md)
+Related guides · [Locate your files after reopening](setup/workspace_files.md) · [Check your own data](data_to_bars.md) · [Try five days](backtests/run_range.md#five-days) · [Compare backtest results](answers/compare_runs.md)

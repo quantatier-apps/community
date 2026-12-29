@@ -1,6 +1,6 @@
-<sub>[Workbench Documentation](../README.md) / [U04 · Installation & Setup](../README.md#installation-and-setup)</sub>
+<sub>[Workbench Documentation](../README.md) / [Installation & Setup](../README.md#installation-and-setup)</sub>
 
-# U04A · Install Community and open your first workspace
+# U [Installation & Setup] Install Quanta Workbench Community on Ubuntu
 
 **Community 0.1.12** · Ubuntu 22.04 LTS · amd64
 
@@ -75,12 +75,12 @@ Choose **Quanta → Welcome** if an editor opens. Select **Import Market Data** 
 
 An empty inventory and an empty strategy selector are expected on a new profile. You may see **Strategy files loaded** in **Logs** while the form says **No strategy classes were loaded**. Check the **Strategy** list to see which strategies are available. If the application or either form fails to open, note the last step you reached, your OS and the package version for [preview support](../../../../SUPPORT.md#workbench-preview).
 
-[U01A · Your first backtest](../one_fill.md) includes both the complete strategy and 75 minutes of practice prices.
+[Your first backtest](../one_fill.md) includes both the complete strategy and 75 minutes of practice prices.
 
 ---
 
 **Next → [Run your first backtest](../one_fill.md)**
 
-[All chapters](../README.md#all-chapters) · [U04 · Installation & Setup](../README.md#installation-and-setup) · [Start here](../README.md)
+[All chapters](../README.md#all-chapters) · [Installation & Setup](../README.md#installation-and-setup) · [Start here](../README.md)
 
-Related guides · [U04B · Find your files](workspace_files.md)
+Related guides · [Find your files](workspace_files.md)

@@ -1,12 +1,12 @@
-<sub>[Workbench Documentation](../README.md) / [U09 · Research Workflow](../README.md#research-workflow)</sub>
+<sub>[Workbench Documentation](../README.md) / [Research Workflow](../README.md#research-workflow)</sub>
 
-# U09B · Run a control before and after a change
+# U [Research Workflow] Repeat a Baseline Backtest After Changing Commission
 
 Two reports differ after you change a fee. Could the original result also have changed on its own? Run the original setup a second time after the experiment. This gives you a check on whether you restored the starting conditions.
 
 ## Make three runs
 
-Use [U09A · Prepare the run record](run_record.md) and [U06B · Enter the practice costs](../backtests/cost_inputs.md). Choose the original `MovingAverageThresholdStrategy` on `demo01.LOCAL`. Keep 9 January 2026 and slippage 1 throughout. Save each result before proceeding.
+Use [Prepare the run record](run_record.md) and [Enter the practice costs](../backtests/cost_inputs.md). Choose the original `MovingAverageThresholdStrategy` on `demo01.LOCAL`. Keep 9 January 2026 and slippage 1 throughout. Save each result before proceeding.
 
 | Folder | Commission rate | What to do |
 | --- | ---: | --- |
@@ -32,6 +32,6 @@ A strategy that uses costs in its entry rule can behave differently. Limit your 
 
 **Next → [Try a five-day check with a second reader](research_review.md)**
 
-[All chapters](../README.md#all-chapters) · [U09 · Research Workflow](../README.md#research-workflow) · [Start here](../README.md)
+[All chapters](../README.md#all-chapters) · [Research Workflow](../README.md#research-workflow) · [Start here](../README.md)
 
-Related guides · [U09A · Record the test](run_record.md)
+Related guides · [Record the test](run_record.md)

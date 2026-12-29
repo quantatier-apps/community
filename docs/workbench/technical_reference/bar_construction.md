@@ -1,6 +1,6 @@
-<sub>[Quanta Workbench Community](../README.md) / [Technical Reference](README.md) / 01</sub>
+<sub>[Quanta Workbench Community](../README.md) / [Technical Reference](README.md)</sub>
 
-# Bar Construction
+# T [Market Data] Bar Aggregation and Time Boundaries
 
 **Why does the 10:00 hourly bar contain only 45 one-minute bars?** On 2 January 2018, RB99 trading paused from 10:15 to 10:30. The hour still ended at 11:00. Workbench used the 45 minutes available within that hour.
 
@@ -23,7 +23,7 @@ A bar carries its **start time**. Its window includes the start and excludes the
 
 Intraday windows start at fixed intervals from midnight in the replay time zone. An hourly window always starts on the hour, even if trading opens at 09:30. A break or a late first observation leaves the boundaries in place. If the first available minute is 09:05, the first 15-minute bar still carries the label 09:00 and opens at the 09:05 open.
 
-When built from one-minute data, daily bars start at midnight, weekly bars on Monday and monthly bars on the first day of the month. An overnight session can therefore cross a daily boundary. See [Time Zones and Trading Days](time_zones_and_trading_days.md) to check which minutes fall on each date in your database.
+When built from one-minute data, daily bars start at midnight, weekly bars on Monday and monthly bars on the first day of the month. An overnight session can therefore cross a daily boundary. See [Time Zones and Trading Day Boundaries](time_zones_and_trading_days.md) to check which minutes fall on each date in your database.
 
 ## The first 15 minutes
 
@@ -83,3 +83,5 @@ Workbench updates each period’s indicator history immediately before its callb
 ---
 
 [See a strategy use these callbacks →](https://github.com/quantatier-apps/community/discussions/26)
+
+Related reading · [Input Bar Intervals and Strategy Callback Timing](https://github.com/quantatier-apps/community/discussions/29) · [Import and Verify Historical Market Data](../user_guide/data_to_bars.md)

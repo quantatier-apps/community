@@ -1,6 +1,6 @@
-<sub>[Workbench Documentation](../README.md) / [U06 · Running Backtests](../README.md#running-backtests)</sub>
+<sub>[Workbench Documentation](../README.md) / [Backtesting](../README.md#running-backtests)</sub>
 
-# U06A · Set the contract, bar interval and test dates
+# U [Backtesting] Set the Contract, Bar Interval and Date Range
 
 A single day can show you one execution. To see what the same open position does over several days, use this five-day practice file. Expect **one buy, five daily rows and a position of two at the end**.
 
@@ -10,7 +10,7 @@ Already comfortable with a short run? [Try 400,000 minutes over 1,000 sessions](
 
 ## Run the five-day example
 
-1. Load the original `MovingAverageThresholdStrategy` using [U01A · Prepare the example](../one_fill.md#prepare-the-example). Keep the three-point entry rule. If you made a working copy, select the original for this exercise.
+1. Load the original `MovingAverageThresholdStrategy` using [Prepare the example](../one_fill.md#prepare-the-example). Keep the three-point entry rule. If you made a working copy, select the original for this exercise.
 2. Save [demo05_LOCAL_1m.csv](../../data/demo05_LOCAL_1m.csv). On GitHub choose **Download raw file**. These are invented prices. Each date has 75 minutes from 09:00 to 10:14. Choose **LOCAL** for this fictional instrument.
 3. Choose **Quanta → Welcome → Import Market Data**. Check **Data Inventory** first. If `demo05.LOCAL` is in use for other work, stop here. Importing replaces matching bars. If you already imported the exercise, [check the saved bars](../data_to_bars.md#3-check-the-stored-rows). Otherwise choose **Import CSV** and enter `demo05`, `LOCAL` and **1 minute**. For this practice file, match **Source time zone** to **Data time zone**. For real prices, use the time zone of the file.
 4. Check for **375 bars**. In this file, the four longer intervals reported in **Logs** each run from 10:14 one day to 09:00 the next. All 75 minutes within each practice day are present. For real data, check gaps against the source and the trading calendar.
@@ -84,6 +84,8 @@ The report rounds ending equity to **1,003,876.01**. The daily CSV keeps the ext
 
 **Next → [Save the report before another run](../reports/save_report.md)**
 
-[All chapters](../README.md#all-chapters) · [U06 · Running Backtests](../README.md#running-backtests) · [Start here](../README.md)
+[All chapters](../README.md#all-chapters) · [Backtesting](../README.md#running-backtests) · [Start here](../README.md)
 
-Using the single-day example? [U06B · Check trading costs](cost_inputs.md)
+Using the single-day example? [Check trading costs](cost_inputs.md)
+
+Related reading · [Input Bar Intervals and Strategy Callback Timing](https://github.com/quantatier-apps/community/discussions/29) · [Time Zones and Trading Day Boundaries](../../technical_reference/time_zones_and_trading_days.md)

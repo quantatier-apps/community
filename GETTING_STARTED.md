@@ -6,7 +6,7 @@ Use this community to find product information, follow updates, and get help wit
 
 **[Workbench Documentation →](docs/workbench/user_guide/README.md)**
 
-**[U01A · Run your first backtest](docs/workbench/user_guide/one_fill.md)** includes a Python strategy and 75 fictional prices. The exercise needs no data account.
+**[Run your first backtest](docs/workbench/user_guide/one_fill.md)** includes a Python strategy and 75 fictional prices. The exercise needs no data account.
 
 1. [Request an invitation](docs/workbench/README.md#early-access) or [install the Ubuntu preview](docs/workbench/user_guide/setup/install_community.md) if you have one.
 2. [Save the example files](docs/workbench/user_guide/one_fill.md#prepare-the-example) and [load the strategy](docs/workbench/user_guide/one_fill.md#load-the-strategy).
@@ -15,7 +15,7 @@ Use this community to find product information, follow updates, and get help wit
 
 Next, [run five days](docs/workbench/user_guide/backtests/run_range.md#five-days), [check your own CSV](docs/workbench/user_guide/data_to_bars.md) or [choose a free data source](docs/workbench/user_guide/provider_setup.md).
 
-[U02 · Workbench Answers](docs/workbench/user_guide/README.md#workbench-answers) · [Workbench overview](docs/workbench/README.md)
+[Troubleshooting](docs/workbench/user_guide/README.md#workbench-answers) · [Workbench overview](docs/workbench/README.md)
 
 ## Start with Darwin
 
