@@ -8,7 +8,7 @@
 
 ## Check your invitation and computer
 
-Get the `.deb` file through your [Workbench invitation](../../README.md#early-access). GitHub hosts the [practice files](../one_fill.md#prepare-the-example). If you only have the CSV, you can [check the example on paper](../one_fill.md#explain-the-fill) while you wait for the installer.
+Get the `.deb` file through your [Workbench invitation](../../../../GETTING_STARTED.md#early-access). GitHub hosts the [practice files](../one_fill.md#prepare-the-example). If you only have the CSV, you can [check the example on paper](../one_fill.md#explain-the-fill) while you wait for the installer.
 
 This guide covers **Ubuntu 22.04 LTS on amd64** (64-bit Intel or AMD). The preview was checked in an isolated Ubuntu 22.04.5 environment. You need permission to install software and may need an internet connection for dependencies. If your invitation specifies a different build or platform, follow its instructions.
 

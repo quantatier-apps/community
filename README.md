@@ -1,3 +1,5 @@
+<p align="right"><strong>GitHub</strong> · <a href="GETTING_STARTED.md">Getting Started</a> · <a href="https://quantatier-apps.github.io/qtstrategy-showcase/">Showcase</a>　|　<strong>English</strong> · <a href="README_zh.md">简体中文</a></p>
+
 <a id="quanta-workbench-community"></a>
 <h1 align="center">
   <img src="assets/quantatier-header-q-corner-v1.1r2.png" alt="" width="64"><br>
@@ -12,10 +14,10 @@
   <strong>Community</strong> · Free preview by invitation · Ubuntu 22.04 LTS (amd64)
 </p>
 
-| [For individuals](#your-first-backtest) | [For research teams ↗](https://quantatier-apps.github.io/qtstrategy-showcase/#custom) |
+| [For individuals](#getting-started) | [For research teams ↗](https://quantatier-apps.github.io/qtstrategy-showcase/#custom) |
 | :--- | :--- |
 | Run your first backtest with sample data, or [check a trade by hand](docs/workbench/user_guide/one_fill.md#explain-the-fill) before installing. | See how Workbench fits into your team's research process, from market data to performance review. |
-| **[Get started](GETTING_STARTED.md)** · [Request access](docs/workbench/README.md#early-access) · [User guides](https://github.com/quantatier-apps/community/discussions/1) | **[Explore solutions ↗](https://quantatier-apps.github.io/qtstrategy-showcase/#custom)** · [Deployment and integration ↗](https://quantatier-apps.github.io/qtstrategy-showcase/#integration) |
+| **[Get started](GETTING_STARTED.md)** · [Request access](GETTING_STARTED.md#early-access) · [User guides](https://github.com/quantatier-apps/community/discussions/1) | **[Explore solutions ↗](https://quantatier-apps.github.io/qtstrategy-showcase/#custom)** · [Deployment and integration ↗](https://quantatier-apps.github.io/qtstrategy-showcase/#integration) |
 
 [![Quanta Workbench on Ubuntu showing the strategy settings, equity and drawdown curves, monthly returns and trading costs for 1,000 simulated sessions.](docs/workbench/user_guide/screens/long_report.png)](https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/user_guide/screens/long_report.png)
 
@@ -38,7 +40,7 @@ You can export trades and daily results for review. Risk approval, live trading 
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/research_workflow.png">View full diagram</a> &nbsp;·&nbsp;
-  <a href="docs/workbench/README.md#how-workbench-works">How Workbench Works</a> &nbsp;·&nbsp;
+  <a href="docs/workbench/README.md#community-overview">Community reference</a> &nbsp;·&nbsp;
   <a href="docs/workbench/README.md#data-import-export">Data import &amp; export</a> &nbsp;·&nbsp;
   <a href="docs/workbench/README.md#reproducing-a-backtest">Reproduce a backtest</a><br>
   <sub>Illustration by xiang chen</sub>
@@ -48,23 +50,19 @@ You can export trades and daily results for review. Risk approval, live trading 
 
 For custom projects, see [deployment and integration options](https://quantatier-apps.github.io/qtstrategy-showcase/#integration) or email [qtstrategy_web@foxmail.com](mailto:qtstrategy_web@foxmail.com). Leave out private data, strategy code and credentials.
 
-<a id="getting-started"></a>
+---
+
 <a id="start-with-workbench"></a>
 <a id="start-here"></a>
+<a id="your-first-backtest"></a>
 
-## Your first backtest
+## Getting started
 
-**New to Community?** [Request an invitation](docs/workbench/README.md#early-access) for Ubuntu 22.04 LTS (amd64). There is no public Workbench installer.
+[Open the five-step guide →](GETTING_STARTED.md)　Run a sample strategy and verify the first trade in your report.
 
-**Want to see the result first?** [Check one simulated trade by hand](docs/workbench/user_guide/one_fill.md#explain-the-fill). Two contracts fill at 107. Why does doubling slippage increase the loss by 20 while the fill stays the same?
+[![Five steps to a repeatable backtest. Check the prices, load a strategy, simulate trades, read the report and repeat the test.](docs/workbench/getting_started_steps.png)](GETTING_STARTED.md)
 
-**Already have the package?** [Get started](GETTING_STARTED.md) with a Python strategy and 75 synthetic one-minute bars. You can run the exercise offline without writing code or signing up for market data.
-
-| [Install](docs/workbench/user_guide/setup/install_community.md) | [Backtest](docs/workbench/user_guide/one_fill.md) | [Export](docs/workbench/user_guide/reports/save_report.md) |
-| --- | --- | --- |
-| Install the `.deb` with the [Terminal commands](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal). | Check that two contracts fill at 107. | Save trades and daily results as CSV files. |
-
-[Compare the two runs](docs/workbench/README.md#same-fill-different-costs). Then try the [five-day exercise](docs/workbench/user_guide/backtests/run_range.md#five-days) and compare your drawdown with the [five-day report](docs/workbench/user_guide/screens/five_day_report.png). All three exercises use synthetic prices on the **LOCAL** exchange.
+[Request access](GETTING_STARTED.md#early-access) · [Install](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal) · [First backtest](GETTING_STARTED.md#run-your-first-backtest)
 
 <a id="community-guides"></a>
 <a id="workbench-documentation"></a>
@@ -82,7 +80,7 @@ For custom projects, see [deployment and integration options](https://quantatier
 <details>
 <summary>Browse all nine guide topics on this page</summary>
 
-[First backtest walkthrough](#start-here) · [Historical market data](docs/workbench/data/README.md)
+[First backtest walkthrough](GETTING_STARTED.md) · [Historical market data](docs/workbench/data/README.md)
 
 **[Installation &amp; Setup](docs/workbench/user_guide/README.md#installation-and-setup)**
 
@@ -140,6 +138,8 @@ For custom projects, see [deployment and integration options](https://quantatier
 - [U \[Troubleshooting\] Identify Differences Between Backtest Results](docs/workbench/user_guide/answers/compare_runs.md)
 
 [Back to the guide index](#workbench-documentation)
+
+[Ubuntu terminal commands](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal) · [Compare slippage costs](docs/workbench/user_guide/one_fill.md#keep-the-evidence-and-change-one-number) · [Five-day exercise](docs/workbench/user_guide/backtests/run_range.md#five-days) · [Five-day report](docs/workbench/user_guide/screens/five_day_report.png)
 
 </details>
 

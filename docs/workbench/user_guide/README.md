@@ -5,7 +5,7 @@
 
 # U · User Guides
 
-Community 0.1.12 · Ubuntu desktop preview · [Request access](../README.md#early-access) · [How Workbench Works](../README.md#how-workbench-works)
+Community 0.1.12 · Ubuntu desktop preview · [Request access](../../../GETTING_STARTED.md#early-access) · [Getting started](../../../GETTING_STARTED.md)
 
 [First backtest](#start-here) · [All chapters](#all-chapters) · [Find a task](#choose-your-next-task) · [Troubleshooting](#workbench-answers)
 
@@ -158,7 +158,7 @@ For the short exercise, [The 75-bar guide](one_fill.md) has both files and all t
 
 The desktop preview is available by invitation. There is no public installer yet.
 
-1. [Request an invitation](../README.md#early-access) with your operating system and a question you want to test.
+1. [Request an invitation](../../../GETTING_STARTED.md#early-access) with your operating system and a question you want to test.
 2. Once you have the Ubuntu `.deb` file, [install it in Terminal](setup/install_community.md#install-the-deb-in-terminal). This works even if double-clicking opens Archive Manager.
 3. Launch **Quanta Workbench Community** from your applications menu. If a folder trust prompt appears, [check the workspace first](setup/install_community.md#open-the-installed-application). If a previous workspace opens, choose **Quanta → Welcome**.
 4. Choose **Skip** if **Account** appears. If necessary, save your reviewed strategy file in the **strategies** folder and reopen the app. Select **Import Market Data** to open **Data Manager**.

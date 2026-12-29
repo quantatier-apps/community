@@ -4,7 +4,7 @@
 
 # T · Technical Articles
 
-[How Workbench Works](../README.md#how-workbench-works) · [First backtest](../user_guide/one_fill.md) · [User Guides](../user_guide/README.md)
+[Getting started](../../../GETTING_STARTED.md) · [First backtest](../user_guide/one_fill.md) · [User Guides](../user_guide/README.md)
 
 Start with market data, follow a strategy to its first order, then check how the backtest accounts for the trade.
 

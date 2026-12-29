@@ -6,7 +6,7 @@
 
 ## Desktop preview
 
-**Ubuntu 22.04 LTS · amd64** — [Request a free invitation](docs/workbench/README.md#early-access). There is no public installer. If you already have the package, [follow the Ubuntu installation steps](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal).
+**Ubuntu 22.04 LTS · amd64** — [Request a free invitation](GETTING_STARTED.md#early-access). There is no public installer. If you already have the package, [follow the Ubuntu installation steps](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal).
 
 ## Practice files
 
