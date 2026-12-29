@@ -12,39 +12,41 @@
   <strong>Community</strong> · Free preview by invitation · Ubuntu 22.04 LTS (amd64)
 </p>
 
-| For individuals | For research teams |
+| [For individuals](#your-first-backtest) | [For research teams ↗](https://quantatier-apps.github.io/qtstrategy-showcase/#custom) |
 | :--- | :--- |
-| [Run your first backtest](#your-first-backtest) with sample data, or [check a trade by hand](docs/workbench/user_guide/one_fill.md#explain-the-fill) before installing. | [See where Workbench fits](#solution-overview) in a research team and [what to share for review](docs/workbench/README.md#team-review). |
-| **[Request access](docs/workbench/README.md#early-access)** · [User guides](https://github.com/quantatier-apps/community/discussions/1) | **[Discuss integration](#business-inquiries)** · [Technical articles](https://github.com/quantatier-apps/community/discussions/11) |
+| Run your first backtest with sample data, or [check a trade by hand](docs/workbench/user_guide/one_fill.md#explain-the-fill) before installing. | See how Workbench fits into your team's research process, from market data to performance review. |
+| **[Get started](GETTING_STARTED.md)** · [Request access](docs/workbench/README.md#early-access) · [User guides](https://github.com/quantatier-apps/community/discussions/1) | **[Explore solutions ↗](https://quantatier-apps.github.io/qtstrategy-showcase/#custom)** · [Deployment and integration ↗](https://quantatier-apps.github.io/qtstrategy-showcase/#integration) |
 
 [![Quanta Workbench on Ubuntu showing the strategy settings, equity and drawdown curves, monthly returns and trading costs for 1,000 simulated sessions.](docs/workbench/user_guide/screens/long_report.png)](https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/user_guide/screens/long_report.png)
 
 <p align="center">
   <strong>Community backtest</strong> · 1,000 sessions · 400,000 synthetic bars<br>
   <a href="https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/user_guide/screens/long_report.png">View full size</a> &nbsp;·&nbsp;
-  <a href="docs/workbench/user_guide/backtests/run_range.md#long-run">Reproduce this report</a>
+  <a href="docs/workbench/user_guide/backtests/run_range.md#long-run">Reproduce this report</a> &nbsp;·&nbsp;
+  <a href="#solution-overview">Community workflow</a>
 </p>
 
-## Solution Overview
+<a id="solution-overview"></a>
 
-Quantatier builds software for quantitative research. With Workbench, you can trace a simulated trade from the original prices and strategy rules to the costs in the daily report.
+## Community Research Workflow
 
-The green area shows **Quanta Workbench Community** in a research team's workflow. Researchers import historical prices, test a strategy and export trades and daily results. The firm uses its own systems for risk approval, live trading and broker reconciliation.
+The green area shows what you can do on your desktop with **Quanta Workbench Community**. Import historical prices, backtest a Python strategy and trace each simulated trade to the costs and P&L in the daily report.
+
+You can export trades and daily results for review. Risk approval, live trading and broker reconciliation stay with your firm's systems.
 
 [![Research workflow showing how Workbench connects historical prices, strategy testing and performance review, with the trading desk and broker outside the desktop application.](docs/workbench/research_workflow.png)](https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/research_workflow.png)
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/research_workflow.png">View full diagram</a> &nbsp;·&nbsp;
   <a href="docs/workbench/README.md#how-workbench-works">How Workbench Works</a> &nbsp;·&nbsp;
-  <a href="docs/workbench/README.md#team-review">What a reviewer receives</a><br>
+  <a href="docs/workbench/README.md#team-review">What a reviewer receives</a> &nbsp;·&nbsp;
+  <a href="docs/workbench/README.md#integration">CSV inputs and exports</a><br>
   <sub>Illustration by xiang chen</sub>
 </p>
 
 ### Business Inquiries
 
-Start with the [CSV inputs and exports](docs/workbench/README.md#team-review). If your team needs to connect a data warehouse or an internal review system, [discuss the integration](docs/workbench/README.md#integration) with Quantatier. Custom development is scoped separately from Community.
-
-Email [qtstrategy_web@foxmail.com](mailto:qtstrategy_web@foxmail.com) with the format you use and the result you need. Leave out private data, strategy code and credentials.
+For custom projects, see [deployment and integration options](https://quantatier-apps.github.io/qtstrategy-showcase/#integration) or email [qtstrategy_web@foxmail.com](mailto:qtstrategy_web@foxmail.com). Leave out private data, strategy code and credentials.
 
 <a id="getting-started"></a>
 <a id="start-with-workbench"></a>
