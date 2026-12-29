@@ -32,7 +32,7 @@ Follow the [step-by-step guide](docs/workbench/user_guide/one_fill.md) in Workbe
 
 - [Run five days](docs/workbench/user_guide/backtests/run_range.md#five-days) and [find the drawdown](docs/workbench/user_guide/charts/drawdown_path.md).
 - [Choose a longer practice file](DOWNLOADS.md#workbench), [check your own CSV](docs/workbench/user_guide/data_to_bars.md) or [choose a data source](docs/workbench/user_guide/provider_setup.md).
-- [Share the inputs and results for independent review](docs/workbench/README.md#team-review).
+- [Reproduce the baseline backtest](docs/workbench/README.md#reproducing-a-backtest) and check the trade and daily P&L.
 
 ## If you get stuck
 

@@ -2,7 +2,7 @@
 
 # Quanta Workbench documentation
 
-**[Get started with Community](../GETTING_STARTED.md)** · [Request access](workbench/README.md#early-access) · [Practice files](../DOWNLOADS.md#workbench)
+**[How Workbench Works](workbench/README.md#how-workbench-works)** · [Get started with Community](../GETTING_STARTED.md) · [Request access](workbench/README.md#early-access) · [Practice files](../DOWNLOADS.md#workbench)
 
 ## For individuals
 
@@ -13,12 +13,11 @@
 | Follow a task from setup to review | [U · User Guides](https://github.com/quantatier-apps/community/discussions/1) · [Browse all chapters](workbench/user_guide/README.md#all-chapters) |
 | Understand how prices, signals and costs affect a backtest | [T · Technical Articles](https://github.com/quantatier-apps/community/discussions/11) · [Browse by topic](workbench/engineering/README.md) |
 | Use your own prices | [Choose a data source](workbench/user_guide/provider_setup.md) · [Check the CSV format](workbench/data/README.md#read-the-csv-format) |
+| Keep a backtest you can repeat | [Data import and export](workbench/README.md#data-import-export) · [Reproduce a backtest](workbench/README.md#reproducing-a-backtest) |
 | Investigate an unexpected result | [Troubleshooting](workbench/user_guide/README.md#workbench-answers) · [Get help](../SUPPORT.md#workbench-preview) |
 
 ## For research teams
 
-- [How Workbench Works](workbench/README.md#how-workbench-works) shows the steps Community covers and where the firm's own systems take over.
-- [Team review](workbench/README.md#team-review) lists the files and settings another researcher needs to repeat a run.
-- [Integration](workbench/README.md#integration) explains the CSV workflow and how to discuss other requirements.
+[Explore the Workbench solution for research teams ↗](https://quantatier-apps.github.io/qtstrategy-showcase/#custom) · [Deployment and integration ↗](https://quantatier-apps.github.io/qtstrategy-showcase/#integration)
 
 [Product News & Updates](https://github.com/quantatier-apps/community/discussions/31) · [Issues](https://github.com/quantatier-apps/community/issues/new/choose) · [Business inquiries](../README.md#business-inquiries)

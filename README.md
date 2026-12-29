@@ -39,8 +39,8 @@ You can export trades and daily results for review. Risk approval, live trading 
 <p align="center">
   <a href="https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/research_workflow.png">View full diagram</a> &nbsp;·&nbsp;
   <a href="docs/workbench/README.md#how-workbench-works">How Workbench Works</a> &nbsp;·&nbsp;
-  <a href="docs/workbench/README.md#team-review">What a reviewer receives</a> &nbsp;·&nbsp;
-  <a href="docs/workbench/README.md#integration">CSV inputs and exports</a><br>
+  <a href="docs/workbench/README.md#data-import-export">Data import &amp; export</a> &nbsp;·&nbsp;
+  <a href="docs/workbench/README.md#reproducing-a-backtest">Reproduce a backtest</a><br>
   <sub>Illustration by xiang chen</sub>
 </p>
 
