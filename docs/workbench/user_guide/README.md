@@ -108,7 +108,7 @@ The [equity](charts/equity_curve.md) and [drawdown](charts/drawdown_path.md) gui
 - [U \[Troubleshooting\] Locate Missing Historical Bars After CSV Import](answers/find_my_bars.md)
 - [U \[Troubleshooting\] Identify Differences Between Backtest Results](answers/compare_runs.md)
 
-[Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) · [Report a problem](../../../SUPPORT.md#workbench-preview)
+[Ask a question or report a problem](https://github.com/quantatier-apps/community/issues/new?template=01_problem_report.yml) · [What to include](../../../SUPPORT.md#workbench-preview)
 
 ## Choose your next task
 

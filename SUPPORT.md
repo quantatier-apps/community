@@ -1,20 +1,18 @@
 # Support
 
-Choose the channel that best matches your question so others can find and follow the answer.
+Use [GitHub Issues](https://github.com/quantatier-apps/community/issues/new/choose) for questions, problems and suggestions. We reply in the same issue.
 
 ## Workbench preview
 
 Check [Strategy list](docs/workbench/user_guide/answers/empty_strategy_list.md), [Stored bars](docs/workbench/user_guide/answers/find_my_bars.md) or [Different results](docs/workbench/user_guide/answers/compare_runs.md) first. Include your version and the earliest step where your result differed.
 
-For questions about the [U · User Guides](docs/workbench/user_guide/README.md) or [Historical Market Data](docs/workbench/data/README.md) page, use [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
+For help following the [U · User Guides](docs/workbench/user_guide/README.md) or importing [Historical Market Data](docs/workbench/data/README.md), open a [Problem Report](https://github.com/quantatier-apps/community/issues/new?template=01_problem_report.yml).
 
-For a failed import, choose **Bug Report**. For a broken link or an unclear step, choose **Documentation Feedback**. If you used your own file, share only the column names and remove any private information.
+If an import fails, include the sample filename and selected time zone. If you used your own file, share only the column names and remove any private information.
 
 ## Ask a usage question
 
-Create a post in [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a) for installation, configuration, product use, or an outcome you do not understand. If you are unsure whether something is a bug, start there.
-
-Search existing discussions and the relevant [product guide](GETTING_STARTED.md) first. A useful title names the product, feature, and problem.
+If the [product guide](GETTING_STARTED.md) leaves you unsure what to do next, choose **Problem Report**. A short question is enough. You can ask even if you are unsure whether something is a bug.
 
 ## Report a problem or suggest an improvement
 
@@ -22,31 +20,13 @@ Search [existing issues](https://github.com/quantatier-apps/community/issues) fi
 
 | Form | What to include | Automatic label |
 | --- | --- | --- |
-| [Bug Report](https://github.com/quantatier-apps/community/issues/new?template=01_bug_report.yml) | Version, steps, expected and actual results | `bug` |
+| [Problem Report](https://github.com/quantatier-apps/community/issues/new?template=01_problem_report.yml) | Your question or where you got stuck | `problem` |
 | [Feature Request](https://github.com/quantatier-apps/community/issues/new?template=02_feature_request.yml) | Your task and the change that would help | `enhancement` |
 | [Documentation Feedback](https://github.com/quantatier-apps/community/issues/new?template=03_documentation_feedback.yml) | Page or step and the correction needed | `documentation` |
 
 ## Information to include
 
-The issue forms ask for the details we need. For a Q&A post, you can use the relevant parts of this outline.
-
-```text
-Product and app or feature:
-Product version:
-Operating system and version:
-
-What I am trying to do:
-
-Steps to reproduce:
-1.
-2.
-3.
-
-Expected result:
-Actual result:
-
-Relevant error message or log excerpt:
-```
+If something failed, include the product version, operating system, steps, expected result and what happened instead. Quote the error message if it is safe to share.
 
 If a workflow uses both Darwin and Cloud, include both versions when available. Say which steps succeeded and where the behavior changed.
 
@@ -60,7 +40,7 @@ Write public questions and reports in English. Include enough context in the pos
 
 All three forms go to the same [issue list](https://github.com/quantatier-apps/community/issues). We follow up in the original thread while the issue is **Open**. When we close it, we explain the outcome and link to the relevant release or updated guide when available.
 
-Reusable answers may be incorporated into the relevant guide, with a link back to the discussion.
+Reusable answers may be incorporated into the relevant guide, with a link back to the issue.
 
 You do not need to upload a proprietary strategy or an unredacted log to ask for help.
 

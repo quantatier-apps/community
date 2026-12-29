@@ -1,0 +1,29 @@
+name: Problem Report
+description: Ask how to use the product or report an error, failed step or unexpected result.
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Use sample data and omit account details, credentials, private strategies and restricted market data.
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need help with?
+      description: Tell us what you want to do and where you got stuck. A question is enough.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Product version and operating system
+      placeholder: Quanta Workbench Community 0.1.12 on Ubuntu 22.04
+    validations:
+      required: false
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you try and what happened?
+      description: If something failed, include the steps, expected result and any error message you can share safely.
+    validations:
+      required: false

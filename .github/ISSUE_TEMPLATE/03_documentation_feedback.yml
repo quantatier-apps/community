@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Issues are public. Use sample data and omit account details, credentials, private strategies and restricted market data.
-        For help using Workbench, ask in [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
+        For help using Workbench, open a [Problem Report](https://github.com/quantatier-apps/community/issues/new?template=01_problem_report.yml).
   - type: input
     id: page
     attributes:

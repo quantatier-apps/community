@@ -150,7 +150,7 @@ For a longer test, try [five days of prices](docs/workbench/user_guide/backtests
 
 ## Community
 
-[Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) · [Report an issue](https://github.com/quantatier-apps/community/issues/new/choose) · [All announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) · [Engineering discussions](https://github.com/quantatier-apps/community/discussions/categories/engineering)
+[Ask a question or report an issue](https://github.com/quantatier-apps/community/issues/new/choose) · [All announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) · [Engineering discussions](https://github.com/quantatier-apps/community/discussions/categories/engineering)
 
 Use the [support guide](SUPPORT.md) to describe a problem or the [contributing guide](CONTRIBUTING.md) to suggest a change to the documentation. **Keep passwords, API keys, account details and private strategies out of public posts.**
 
@@ -168,7 +168,7 @@ Use the [support guide](SUPPORT.md) to describe a problem or the [contributing g
 
 For custom development, integration, or other business inquiries, please contact [qtstrategy_web@foxmail.com](mailto:qtstrategy_web@foxmail.com).
 
-For product questions and feedback, visit [Discussions](https://github.com/quantatier-apps/community/discussions) or [Issues](https://github.com/quantatier-apps/community/issues).
+For product questions and feedback, use [Issues](https://github.com/quantatier-apps/community/issues/new/choose).
 
 Please do not post confidential business information in public discussions or issues.
 

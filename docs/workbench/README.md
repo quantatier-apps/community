@@ -66,11 +66,11 @@ Keep your strategy code, market data and account details private.
 ## Community and feedback
 
 - [Troubleshooting](user_guide/README.md#workbench-answers) for problems with strategies, data or results.
-- [Ask a question](https://github.com/quantatier-apps/community/discussions/categories/q-a) about the guide or a strategy example.
-- [Report a problem](../../SUPPORT.md#workbench-preview) with the instructions or sample data.
+- [Ask a question or report a problem](https://github.com/quantatier-apps/community/issues/new?template=01_problem_report.yml) about Workbench, a strategy example or sample data.
+- [See what to include](../../SUPPORT.md#workbench-preview) if an import or backtest fails.
 - [Follow announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) for product updates.
 
-Keep personal information, account details, private strategies and restricted data out of public discussions.
+Keep personal information, account details, private strategies and restricted data out of public posts.
 
 ## Design and credits
 

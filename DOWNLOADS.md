@@ -67,4 +67,4 @@ In Darwin, choose **Application center → Backtest Pro → Enable**. An active 
 
 ## Release history and help
 
-[All GitHub Releases](https://github.com/quantatier-apps/community/releases) · [Local backtesting](docs/darwin/local-backtesting.md) · [Backtest Pro guide](docs/darwin/cta-backtester-plus.md) · [Community Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a)
+[All GitHub Releases](https://github.com/quantatier-apps/community/releases) · [Local backtesting](docs/darwin/local-backtesting.md) · [Backtest Pro guide](docs/darwin/cta-backtester-plus.md) · [Ask a question or report a problem](https://github.com/quantatier-apps/community/issues/new?template=01_problem_report.yml)

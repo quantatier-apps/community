@@ -53,12 +53,11 @@ Product access and supported platforms are described in the instructions accompa
 
 - [Announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) contains official user-facing product updates, fixes, compatibility notes, and availability information.
 - [Engineering](https://github.com/quantatier-apps/community/discussions/categories/engineering) contains maintainer-written series on quantitative systems and engineering. Readers can comment and reply.
-- [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a) is open for product and workflow questions.
-- [Issues](https://github.com/quantatier-apps/community/issues/new/choose) is for specific problems and proposed improvements.
+- Use [Issues](https://github.com/quantatier-apps/community/issues/new/choose) for product questions, problems, feature requests and documentation feedback.
 
 ## If you get stuck
 
-Read [Support](SUPPORT.md) for a short question and bug-report template. Include your product, version, operating system, and the steps that led to the problem.
+Open a [Problem Report](https://github.com/quantatier-apps/community/issues/new?template=01_problem_report.yml) and describe where you got stuck. If something failed, see [Support](SUPPORT.md) for the details that help us reproduce it.
 
 Use English for public questions and contributions. Share only the information needed to explain the issue, with credentials and private data removed.
 
