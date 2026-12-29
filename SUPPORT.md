@@ -8,7 +8,7 @@ Check [Strategy list](docs/workbench/user_guide/answers/empty_strategy_list.md),
 
 For questions about the [U · User Guides](docs/workbench/user_guide/README.md) or [Historical Market Data](docs/workbench/data/README.md) page, use [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
 
-For a broken link or an import problem, [choose **Workbench preview feedback**](https://github.com/quantatier-apps/community/issues/new/choose). Name the file, step and error message. If you used your own file, share only the column names and remove any private information.
+For a failed import, choose **Bug Report**. For a broken link or an unclear step, choose **Documentation Feedback**. If you used your own file, share only the column names and remove any private information.
 
 ## Ask a usage question
 
@@ -18,13 +18,17 @@ Search existing discussions and the relevant [product guide](GETTING_STARTED.md)
 
 ## Report a problem or suggest an improvement
 
-Use [Issues](https://github.com/quantatier-apps/community/issues/new/choose) for a specific fault or improvement that can be described and followed up. Search existing issues before opening another report, and add relevant information to an existing report when it matches your case.
+Search [existing issues](https://github.com/quantatier-apps/community/issues) first. If someone has already reported the problem, add your details there. Otherwise, [open one issue](https://github.com/quantatier-apps/community/issues/new/choose) and choose the form that fits.
 
-For a bug, provide the smallest example that demonstrates the problem. For an improvement, explain what you are trying to accomplish and how the current behavior gets in the way.
+| Form | What to include | Automatic label |
+| --- | --- | --- |
+| [Bug Report](https://github.com/quantatier-apps/community/issues/new?template=01_bug_report.yml) | Version, steps, expected and actual results | `bug` |
+| [Feature Request](https://github.com/quantatier-apps/community/issues/new?template=02_feature_request.yml) | Your task and the change that would help | `enhancement` |
+| [Documentation Feedback](https://github.com/quantatier-apps/community/issues/new?template=03_documentation_feedback.yml) | Page or step and the correction needed | `documentation` |
 
 ## Information to include
 
-Copy the following into your question or report and complete the relevant fields.
+The issue forms ask for the details we need. For a Q&A post, you can use the relevant parts of this outline.
 
 ```text
 Product and app or feature:
@@ -54,7 +58,9 @@ Write public questions and reports in English. Include enough context in the pos
 
 ## Follow an existing report
 
-Add relevant details to the existing issue or discussion rather than opening a duplicate. For a confirmed issue, follow its recorded status and linked product notes. Reusable answers may be incorporated into the relevant guide, with a link back to the discussion.
+All three forms go to the same [issue list](https://github.com/quantatier-apps/community/issues). We follow up in the original thread while the issue is **Open**. When we close it, we explain the outcome and link to the relevant release or updated guide when available.
+
+Reusable answers may be incorporated into the relevant guide, with a link back to the discussion.
 
 You do not need to upload a proprietary strategy or an unredacted log to ask for help.
 

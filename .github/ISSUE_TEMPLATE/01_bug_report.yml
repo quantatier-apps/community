@@ -1,0 +1,30 @@
+name: Bug Report
+description: Report an error, an unexpected result or a step that fails in the app.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Use sample data and omit account details, credentials, private strategies and restricted market data.
+        For help using Workbench, ask in [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
+  - type: input
+    id: environment
+    attributes:
+      label: Product version and operating system
+      placeholder: Quanta Workbench Community 0.1.12 on Ubuntu 22.04
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      description: Give the shortest sequence of steps. For an import problem, include the sample filename and selected time zone.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect and what happened instead?
+      description: Include the exact error message if you can share it safely.
+    validations:
+      required: true

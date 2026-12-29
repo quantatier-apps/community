@@ -1,0 +1,23 @@
+name: Documentation Feedback
+description: Report a broken link, an unclear step or a mistake in a guide or example.
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Use sample data and omit account details, credentials, private strategies and restricted market data.
+        For help using Workbench, ask in [Q&A](https://github.com/quantatier-apps/community/discussions/categories/q-a).
+  - type: input
+    id: page
+    attributes:
+      label: Which page or step needs attention?
+      description: Paste the public link or give the article title and section.
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What needs to change?
+      description: Tell us what was unclear, missing or incorrect.
+    validations:
+      required: true
