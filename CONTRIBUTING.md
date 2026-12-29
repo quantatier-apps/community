@@ -1,8 +1,8 @@
-<sub>[Home](README.md) · [How Workbench Works](docs/workbench/README.md#how-workbench-works) · [User Guides](docs/workbench/user_guide/README.md) · [Technical Articles](docs/workbench/engineering/README.md)</sub>
+<sub>[Home](README.md) / [Workbench documentation](docs/README.md) / Contributing</sub>
 
 # Contributing
 
-You can help improve Quantatier's community resources by asking clear questions, sharing reproducible problems, correcting documentation, and contributing to discussions.
+You can help improve Quanta Workbench Community by asking questions, sharing reproducible problems, correcting documentation and discussing research examples.
 
 Use English for public contributions so readers can follow the same discussion.
 
@@ -11,8 +11,9 @@ Use English for public contributions so readers can follow the same discussion.
 | Area | Purpose | How to participate |
 | --- | --- | --- |
 | [Issues](https://github.com/quantatier-apps/community/issues/new/choose) | Product questions, problems, feature requests and documentation feedback. | Choose one form or add details to an existing issue. |
-| [Announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) | Official user-facing updates, fixes, availability, and compatibility notes. | Maintainers publish posts; readers can comment and reply. |
-| [Engineering](https://github.com/quantatier-apps/community/discussions/categories/engineering) | Maintainer-written series on quantitative system design, decisions, and experiments. | Read the series and discuss the articles in comments. |
+| [User Guides](https://github.com/quantatier-apps/community/discussions/1) | Workbench setup, data, backtests and results. | Follow an exercise and [suggest a correction](https://github.com/quantatier-apps/community/issues/new?template=03_documentation_feedback.yml). |
+| [Technical Articles](https://github.com/quantatier-apps/community/discussions/11) | Strategy mechanics and research experiments. | Discuss the methods and examples in the article comments. |
+| [Product News & Updates](https://github.com/quantatier-apps/community/discussions/31) | Workbench availability and guide changes. | Read the latest notes or comment on an announcement. |
 
 Technical implementation notes and internal refactoring details belong outside user-facing product announcements. Engineering articles are organized around an ongoing topic or question.
 

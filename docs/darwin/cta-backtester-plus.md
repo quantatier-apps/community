@@ -1,6 +1,8 @@
-<sub>[Home](../../README.md) / [Documentation](../README.md) / [Darwin](../../GETTING_STARTED.md#start-with-darwin)</sub>
+<sub>[Workbench home](../../README.md) / [Archived Darwin guides](./)</sub>
 
 # Backtest Pro
+
+> **Archived Darwin guide.** Public downloads of Darwin and Backtest Pro are paused. [Get started with Quanta Workbench](../../GETTING_STARTED.md).
 
 Part of **Quantatier · Darwin**
 

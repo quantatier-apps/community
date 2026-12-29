@@ -1,6 +1,8 @@
-<sub>[Home](../../README.md) / [Documentation](../README.md) / [Cloud](../../GETTING_STARTED.md#cloud-guides)</sub>
+<sub>[Workbench home](../../README.md) / [Archived Cloud guides for Darwin](./)</sub>
 
 # Strategy Workspace
+
+> **Archived Cloud workflow for Darwin.** Public downloads of Darwin and Backtest Pro are paused. [Get started with Quanta Workbench](../../GETTING_STARTED.md).
 
 Part of **Quantatier · Cloud**
 

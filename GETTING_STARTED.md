@@ -1,68 +1,41 @@
-<sub>[Home](README.md) · [How Workbench Works](docs/workbench/README.md#how-workbench-works) · [User Guides](docs/workbench/user_guide/README.md) · [Technical Articles](docs/workbench/engineering/README.md)</sub>
+<sub>[Home](README.md) / [Workbench documentation](docs/README.md) / Getting started</sub>
 
-# Getting Started
+# Get started with Quanta Workbench
 
-[Workbench](#start-with-quanta-workbench) · [Darwin](#start-with-darwin) · [Cloud](#cloud-guides) · [Get help](#if-you-get-stuck)
+Follow one simulated purchase from the price file to the daily report. The example includes a Python strategy and 75 synthetic one-minute bars. You can do it without writing code or opening a market data account.
 
-## Start with Quanta Workbench
+<a id="start-with-quanta-workbench"></a>
 
-**[Run your first backtest](docs/workbench/user_guide/one_fill.md)** includes a Python strategy and 75 fictional prices. The exercise needs no data account.
+## Choose where to begin
 
-1. [Request an invitation](docs/workbench/README.md#early-access) or [install the Ubuntu preview](docs/workbench/user_guide/setup/install_community.md) if you have one.
-2. [Save the example files](docs/workbench/user_guide/one_fill.md#prepare-the-example) and [load the strategy](docs/workbench/user_guide/one_fill.md#load-the-strategy).
-3. [Import the minute bars](docs/workbench/user_guide/one_fill.md#check-the-data-before-running), [run one day](docs/workbench/user_guide/one_fill.md#run-the-baseline) and [check the trade](docs/workbench/user_guide/one_fill.md#explain-the-fill).
-4. [Save the two tables and change slippage](docs/workbench/user_guide/one_fill.md#keep-the-evidence-and-change-one-number).
-
-Next, [run five days](docs/workbench/user_guide/backtests/run_range.md#five-days), [check your own CSV](docs/workbench/user_guide/data_to_bars.md) or [choose a free data source](docs/workbench/user_guide/provider_setup.md).
-
-[Troubleshooting](docs/workbench/user_guide/README.md#workbench-answers) · [Workbench overview](docs/workbench/README.md) · [Technical Articles](docs/workbench/engineering/README.md)
-
-## Start with Darwin
-
-### Default research setup
-
-Start with **Backtest** for historical strategy research and **Data Manager** for the local market data used in that research. Follow the installation instructions supplied with your Darwin distribution to prepare these apps.
-
-| App | Guide |
+| What you have | Next step |
 | --- | --- |
-| [Backtest](docs/darwin/local-backtesting.md) | Configure historical backtests, optimize supported strategy parameters, and review results. |
-| [Data Manager](docs/darwin/data-manager.md) | Inspect local historical data, exchange supported CSV files, and download history through configured data services. |
+| A browser | [Check the trade by hand](docs/workbench/user_guide/one_fill.md#explain-the-fill). See why the strategy buys at 107 when its limit is 108. |
+| Ubuntu 22.04 LTS on amd64 | [Request a free Community invitation](docs/workbench/README.md#early-access). The desktop installer is available by invitation only. |
+| The Community installer | [Install the package in Terminal](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal), then open Workbench. |
+| An open workspace | [Get the sample strategy and prices](docs/workbench/user_guide/one_fill.md#prepare-the-example). |
 
-### Backtest Pro
+## Run your first backtest
 
-[Backtest Pro](docs/darwin/cta-backtester-plus.md) executes Cloud-submitted backtest tasks on Darwin, saves their results, and returns status and reports to Cloud. Its guide explains authorization, the Cloud connection, strategy preparation, and local historical data requirements.
+Follow the [step-by-step guide](docs/workbench/user_guide/one_fill.md) in Workbench. Use these checks to see whether your run matches the example.
 
-### Prepare your first workflow
-
-1. Follow the installation and setup instructions supplied with your Darwin distribution.
-2. Check the product version and the instructions for the feature you want to use.
-3. Prepare the strategy, historical data, or supported data connection required by that feature.
-4. Run a small example using data you are permitted to use.
-5. Review the available results and logs before moving to a larger workflow.
-
-Product access and supported platforms are described in the instructions accompanying your distribution.
-
-## Cloud guides
-
-| Guide | What it covers |
+| Step | What you should see |
 | --- | --- |
-| [Strategy Workspace](docs/cloud/strategy-workspace.md) | Preparing strategy drafts, versions, and parameters. |
-| [Tasks & Results](docs/cloud/tasks-and-results.md) | Following task execution and reviewing returned reports. |
+| [Load the strategy](docs/workbench/user_guide/one_fill.md#load-the-strategy) | The sample strategy appears in the strategy list. |
+| [Import the price file](docs/workbench/user_guide/one_fill.md#check-the-data-before-running) | Data Manager shows 75 one-minute bars for `demo01.LOCAL` on 9 January 2026. |
+| [Run the backtest](docs/workbench/user_guide/one_fill.md#run-the-baseline) | Trades shows one buy of two contracts at 107 at 10:00. |
+| [Export the results](docs/workbench/user_guide/one_fill.md#keep-the-evidence-and-change-one-number) | The daily CSV shows a closing position of 2 and net P&L of −60.214. |
 
-## Find the right community area
+**Try one change.** Keep the first run's files. Increase slippage from 1 to 2 and run the same test again. [Compare both results](docs/workbench/README.md#same-fill-different-costs). The trade stays the same, while costs rise by 20.
 
-- [Announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) contains official user-facing product updates, fixes, compatibility notes, and availability information.
-- [Engineering](https://github.com/quantatier-apps/community/discussions/categories/engineering) contains maintainer-written series on quantitative systems and engineering. Readers can comment and reply.
-- Use [Issues](https://github.com/quantatier-apps/community/issues/new/choose) for product questions, problems, feature requests and documentation feedback.
+## What to try next
+
+- [Run five days](docs/workbench/user_guide/backtests/run_range.md#five-days) and [find the drawdown](docs/workbench/user_guide/charts/drawdown_path.md).
+- [Choose a longer practice file](DOWNLOADS.md#workbench), [check your own CSV](docs/workbench/user_guide/data_to_bars.md) or [choose a data source](docs/workbench/user_guide/provider_setup.md).
+- [Share the inputs and results for independent review](docs/workbench/README.md#team-review).
 
 ## If you get stuck
 
-Open a [Problem Report](https://github.com/quantatier-apps/community/issues/new?template=01_problem_report.yml) and describe where you got stuck. If something failed, see [Support](SUPPORT.md) for the details that help us reproduce it.
+[Check common problems](docs/workbench/user_guide/README.md#workbench-answers) or [ask a question in Issues](https://github.com/quantatier-apps/community/issues/new?template=01_problem_report.yml). Mention your version and the first step that differed. [Support](SUPPORT.md) explains what you can share safely.
 
-Use English for public questions and contributions. Share only the information needed to explain the issue, with credentials and private data removed.
-
-## Help improve the guides
-
-Read [Contributing](CONTRIBUTING.md) to suggest a documentation correction, share a reproducible problem, or contribute to an existing discussion.
-
-[Back to the community home](README.md)
+[User Guides](https://github.com/quantatier-apps/community/discussions/1) · [Technical Articles](https://github.com/quantatier-apps/community/discussions/11) · [Product News & Updates](https://github.com/quantatier-apps/community/discussions/31)

@@ -1,19 +1,24 @@
 <sub>[Home](../README.md) / Documentation</sub>
 
-# Quantatier Documentation
+# Quanta Workbench documentation
 
-## [Quanta Workbench Community](workbench/README.md)
+**[Get started with Community](../GETTING_STARTED.md)** · [Request access](workbench/README.md#early-access) · [Practice files](../DOWNLOADS.md#workbench)
 
-[How Workbench Works](workbench/README.md#how-workbench-works) · [Get help](../SUPPORT.md#workbench-preview)
+## For individuals
 
-**First backtest** — [Install Community](workbench/user_guide/setup/install_community.md) → [Run the example](workbench/user_guide/one_fill.md) → [Check the result](workbench/user_guide/reports/reconcile_fill.md)
+[Install Community](workbench/user_guide/setup/install_community.md) → [Run the sample strategy](workbench/user_guide/one_fill.md) → [Check the trade](workbench/user_guide/reports/reconcile_fill.md) → [Export the results](workbench/user_guide/reports/save_report.md)
 
-- [U · User Guides](workbench/user_guide/README.md) — Follow a task from setup to review.
-- [T · Technical Articles](workbench/engineering/README.md) — Check how market data, signals and costs affect the result.
-- [Practice files](workbench/data/README.md) — Choose one day, five days or 1,000 sessions.
+| What you want to do | Where to go |
+| --- | --- |
+| Follow a task from setup to review | [U · User Guides](https://github.com/quantatier-apps/community/discussions/1) · [Browse all chapters](workbench/user_guide/README.md#all-chapters) |
+| Understand how prices, signals and costs affect a backtest | [T · Technical Articles](https://github.com/quantatier-apps/community/discussions/11) · [Browse by topic](workbench/engineering/README.md) |
+| Use your own prices | [Choose a data source](workbench/user_guide/provider_setup.md) · [Check the CSV format](workbench/data/README.md#read-the-csv-format) |
+| Investigate an unexpected result | [Troubleshooting](workbench/user_guide/README.md#workbench-answers) · [Get help](../SUPPORT.md#workbench-preview) |
 
-## Other products
+## For research teams
 
-[Darwin](../GETTING_STARTED.md#start-with-darwin) · [Cloud](../GETTING_STARTED.md#cloud-guides)
+- [How Workbench Works](workbench/README.md#how-workbench-works) shows the steps Community covers and where the firm's own systems take over.
+- [Team review](workbench/README.md#team-review) lists the files and settings another researcher needs to repeat a run.
+- [Integration](workbench/README.md#integration) explains the CSV workflow and how to discuss other requirements.
 
-[Back to Quantatier](../README.md)
+[Product News & Updates](https://github.com/quantatier-apps/community/discussions/31) · [Issues](https://github.com/quantatier-apps/community/issues/new/choose) · [Business inquiries](../README.md#business-inquiries)

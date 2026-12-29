@@ -1,40 +1,50 @@
 <a id="quanta-workbench-community"></a>
 <h1 align="center">
-  <img src="assets/quantatier-header-q-corner-v1.1r2.png" alt="" width="80"><br>
-  Quanta Workbench Community
+  <img src="assets/quantatier-header-q-corner-v1.1r2.png" alt="" width="64"><br>
+  Quanta Workbench
 </h1>
 
 <p align="center">
-  Backtest Python strategies on your desktop. See how costs change your results.
+  Quantatier’s desktop workspace for testing Python strategies and reviewing simulated trades.
 </p>
 
 <p align="center">
-  <strong><a href="docs/workbench/user_guide/README.md#start-here">Get&nbsp;Started</a></strong> &nbsp;·&nbsp;
-  <a href="docs/workbench/README.md#how-workbench-works">How&nbsp;Workbench&nbsp;Works</a> &nbsp;·&nbsp;
-  <a href="https://github.com/quantatier-apps/community/discussions/1">User&nbsp;Guides</a> &nbsp;·&nbsp;
-  <a href="https://github.com/quantatier-apps/community/discussions/11">Technical&nbsp;Articles</a> &nbsp;·&nbsp;
-  <a href="https://github.com/quantatier-apps/community/issues/new/choose">Issues</a>
+  <strong>Community</strong> · Free preview by invitation · Ubuntu 22.04 LTS (amd64)
 </p>
+
+| For individuals | For research teams |
+| :--- | :--- |
+| [Run your first backtest](#your-first-backtest) with sample data, or [check a trade by hand](docs/workbench/user_guide/one_fill.md#explain-the-fill) before installing. | [See where Workbench fits](#solution-overview) in a research team and [what to share for review](docs/workbench/README.md#team-review). |
+| **[Request access](docs/workbench/README.md#early-access)** · [User guides](https://github.com/quantatier-apps/community/discussions/1) | **[Discuss integration](#business-inquiries)** · [Technical articles](https://github.com/quantatier-apps/community/discussions/11) |
 
 [![Quanta Workbench on Ubuntu showing the strategy settings, equity and drawdown curves, monthly returns and trading costs for 1,000 simulated sessions.](docs/workbench/user_guide/screens/long_report.png)](https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/user_guide/screens/long_report.png)
 
 <p align="center">
-  <strong>1,000 sessions</strong> · 400,000 synthetic bars<br>
+  <strong>Community backtest</strong> · 1,000 sessions · 400,000 synthetic bars<br>
   <a href="https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/user_guide/screens/long_report.png">View full size</a> &nbsp;·&nbsp;
   <a href="docs/workbench/user_guide/backtests/run_range.md#long-run">Reproduce this report</a>
 </p>
 
 ## Solution Overview
 
-The green area shows where Workbench fits into the research process. Import historical prices, test a strategy and export trades and daily results for review.
+Quantatier builds software for quantitative research. With Workbench, you can trace a simulated trade from the original prices and strategy rules to the costs in the daily report.
+
+The green area shows **Quanta Workbench Community** in a research team's workflow. Researchers import historical prices, test a strategy and export trades and daily results. The firm uses its own systems for risk approval, live trading and broker reconciliation.
 
 [![Research workflow showing how Workbench connects historical prices, strategy testing and performance review, with the trading desk and broker outside the desktop application.](docs/workbench/research_workflow.png)](https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/research_workflow.png)
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/research_workflow.png">View full diagram</a> &nbsp;·&nbsp;
-  <a href="docs/workbench/README.md#how-workbench-works">How Workbench Works</a><br>
+  <a href="docs/workbench/README.md#how-workbench-works">How Workbench Works</a> &nbsp;·&nbsp;
+  <a href="docs/workbench/README.md#team-review">What a reviewer receives</a><br>
   <sub>Illustration by xiang chen</sub>
 </p>
+
+### Business Inquiries
+
+Start with the [CSV inputs and exports](docs/workbench/README.md#team-review). If your team needs to connect a data warehouse or an internal review system, [discuss the integration](docs/workbench/README.md#integration) with Quantatier. Custom development is scoped separately from Community.
+
+Email [qtstrategy_web@foxmail.com](mailto:qtstrategy_web@foxmail.com) with the format you use and the result you need. Leave out private data, strategy code and credentials.
 
 <a id="getting-started"></a>
 <a id="start-with-workbench"></a>
@@ -42,15 +52,17 @@ The green area shows where Workbench fits into the research process. Import hist
 
 ## Your first backtest
 
-**Ubuntu 22.04 LTS** (amd64) · [Request&nbsp;access](docs/workbench/README.md#early-access)
+**New to Community?** [Request an invitation](docs/workbench/README.md#early-access) for Ubuntu 22.04 LTS (amd64). There is no public Workbench installer.
 
-The first exercise includes a Python strategy and 75 synthetic one-minute bars. You can run it without writing code or signing up for market data.
+**Want to see the result first?** [Check one simulated trade by hand](docs/workbench/user_guide/one_fill.md#explain-the-fill). Two contracts fill at 107. Why does doubling slippage increase the loss by 20 while the fill stays the same?
+
+**Already have the package?** [Get started](GETTING_STARTED.md) with a Python strategy and 75 synthetic one-minute bars. You can run the exercise offline without writing code or signing up for market data.
 
 | [Install](docs/workbench/user_guide/setup/install_community.md) | [Backtest](docs/workbench/user_guide/one_fill.md) | [Export](docs/workbench/user_guide/reports/save_report.md) |
 | --- | --- | --- |
 | Install the `.deb` with the [Terminal commands](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal). | Check that two contracts fill at 107. | Save trades and daily results as CSV files. |
 
-Double the slippage and check why the loss increases by 20. Then try the [five-day exercise](docs/workbench/user_guide/backtests/run_range.md#five-days) and compare your drawdown with the [five-day report](docs/workbench/user_guide/screens/five_day_report.png). All three exercises use synthetic prices on the **LOCAL** exchange.
+[Compare the two runs](docs/workbench/README.md#same-fill-different-costs). Then try the [five-day exercise](docs/workbench/user_guide/backtests/run_range.md#five-days) and compare your drawdown with the [five-day report](docs/workbench/user_guide/screens/five_day_report.png). All three exercises use synthetic prices on the **LOCAL** exchange.
 
 <a id="community-guides"></a>
 <a id="workbench-documentation"></a>
@@ -135,30 +147,19 @@ Double the slippage and check why the loss increases by 20. Then try the [five-d
 
 ## Updates and support
 
-[Product News & Updates](https://github.com/quantatier-apps/community/discussions/31) · [Releases](https://github.com/quantatier-apps/community/releases) · [Get help](SUPPORT.md#workbench-preview)
+[Product News & Updates](https://github.com/quantatier-apps/community/discussions/31) · [Practice files](DOWNLOADS.md#workbench) · [Get help](SUPPORT.md#workbench-preview)
 
 [Search existing issues](https://github.com/quantatier-apps/community/issues) or [open a new issue](https://github.com/quantatier-apps/community/issues/new/choose). Keep passwords, API keys, account details and private strategies out of public posts.
 
 <a id="products"></a>
-<a id="darwin"></a>
-<a id="apps-in-darwin"></a>
-<a id="backtest"></a>
-<a id="backtest-pro"></a>
-<a id="start-with-darwin"></a>
-<a id="cloud"></a>
 
 <details>
-<summary>More product and community links</summary>
+<summary>More Workbench resources</summary>
 
-- [Workbench overview](docs/workbench/README.md) · [Desktop screenshot](docs/workbench/welcome.png) · [Preview availability](DOWNLOADS.md#workbench)
-- [Product guides](GETTING_STARTED.md) · [Documentation home](docs/README.md) · [Support](SUPPORT.md) · [Contributing](CONTRIBUTING.md)
-- [Discussions](https://github.com/quantatier-apps/community/discussions) · [All announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) · [Engineering discussions](https://github.com/quantatier-apps/community/discussions/categories/engineering)
+- [Documentation](docs/README.md) · [Desktop screenshot](docs/workbench/welcome.png) · [Guide changes](docs/workbench/guide_changes.md)
+- [Discussions](https://github.com/quantatier-apps/community/discussions) · [Support](SUPPORT.md) · [Contributing](CONTRIBUTING.md)
 
 </details>
-
-## Business Inquiries
-
-For custom development, integration or business inquiries, contact [qtstrategy_web@foxmail.com](mailto:qtstrategy_web@foxmail.com). Keep confidential information out of public issues and discussions.
 
 <details>
 <summary>Third-party projects and acknowledgements</summary>

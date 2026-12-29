@@ -1,45 +1,27 @@
-<sub>[Home](README.md) · [How Workbench Works](docs/workbench/README.md#how-workbench-works) · [User Guides](docs/workbench/user_guide/README.md) · [Technical Articles](docs/workbench/engineering/README.md)</sub>
+<sub>[Home](README.md) / [Workbench documentation](docs/README.md) / Downloads</sub>
 
-# Downloads
+# Quanta Workbench Community downloads
 
-[Workbench preview and practice files](#workbench) · [Darwin (installer temporarily unavailable)](#darwin)
+<a id="workbench"></a>
 
-## Workbench
+## Desktop preview
 
-**Community preview** · Ubuntu 22.04 LTS · amd64
+**Ubuntu 22.04 LTS · amd64** — [Request a free invitation](docs/workbench/README.md#early-access). There is no public installer. If you already have the package, [follow the Ubuntu installation steps](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal).
 
-| What you need | Where to start |
-| --- | --- |
-| Workbench installer | [Request an invitation](docs/workbench/README.md#early-access). There is no public installer yet. |
-| Ubuntu installation steps | [Install your `.deb` file in Terminal](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal) |
-| First trade · 75 bars | [demo01_LOCAL_1m.csv](docs/workbench/data/demo01_LOCAL_1m.csv) · [Run one day](docs/workbench/user_guide/one_fill.md) |
-| Drawdown and recovery · 375 bars | [demo05_LOCAL_1m.csv](docs/workbench/data/demo05_LOCAL_1m.csv) · [Run five days](docs/workbench/user_guide/backtests/run_range.md#five-days) |
-| Longer test · 400,000 bars | [demo99_LOCAL_1m.csv](docs/workbench/data/demo99_LOCAL_1m.csv) (26.2 MB) · [Run 1,000 sessions](docs/workbench/user_guide/backtests/run_range.md#long-run) |
+## Practice files
 
-Open a CSV and choose **Download raw file**. GitHub may skip the preview for the largest file. All three contain synthetic one-minute bars. Use **LOCAL** as the exchange in Data Manager.
+To start, [open the first backtest guide](docs/workbench/user_guide/one_fill.md#prepare-the-example). It includes the sample strategy and the one-day CSV. You can use the same strategy for all three exercises.
 
-You can [run the first Workbench exercise](docs/workbench/user_guide/one_fill.md) offline without a broker connection.
+| Goal | Price file | Guide |
+| --- | --- | --- |
+| Trace one trade · 75 bars | [demo01_LOCAL_1m.csv](docs/workbench/data/demo01_LOCAL_1m.csv) | [Run one day](docs/workbench/user_guide/one_fill.md) |
+| Study a drawdown · 375 bars | [demo05_LOCAL_1m.csv](docs/workbench/data/demo05_LOCAL_1m.csv) | [Run five days](docs/workbench/user_guide/backtests/run_range.md#five-days) |
+| Compare a longer period · 400,000 bars | [demo99_LOCAL_1m.csv](docs/workbench/data/demo99_LOCAL_1m.csv) (26.2 MB) | [Run 1,000 sessions](docs/workbench/user_guide/backtests/run_range.md#long-run) |
 
-[U · User Guides](docs/workbench/user_guide/README.md) · [File format](docs/workbench/data/README.md#read-the-csv-format) · [Use your own CSV or get free stock bars](docs/workbench/user_guide/provider_setup.md)
+Open a CSV on GitHub and choose **Download raw file**. The largest file may have no preview. All three contain synthetic one-minute bars. In Data Manager select **LOCAL** for the exchange and **1 minute** for the interval.
 
-## Darwin
+[Check the CSV format](docs/workbench/data/README.md#read-the-csv-format) · [Import your own data](docs/workbench/user_guide/data_to_bars.md) · [Choose a free data source](docs/workbench/user_guide/provider_setup.md)
 
-<a id="install-darwin"></a>
+## Updates and help
 
-**Public downloads of the Darwin installer are temporarily paused.** The apps below are for existing Darwin installations.
-
-### Apps in Darwin
-
-#### [Backtest](docs/darwin/local-backtesting.md)
-
-Included with Darwin.
-
-#### Backtest Pro
-
-<a id="install-backtest-pro"></a>
-
-**Public downloads of Backtest Pro are temporarily paused.** Existing Darwin users can still read the [Backtest Pro guide](docs/darwin/cta-backtester-plus.md).
-
-## Release history and help
-
-[All GitHub Releases](https://github.com/quantatier-apps/community/releases) · [Local backtesting](docs/darwin/local-backtesting.md) · [Backtest Pro guide](docs/darwin/cta-backtester-plus.md) · [Ask a question or report a problem](https://github.com/quantatier-apps/community/issues/new?template=01_problem_report.yml)
+[Product News & Updates](https://github.com/quantatier-apps/community/discussions/31) · [User Guides](https://github.com/quantatier-apps/community/discussions/1) · [Report a problem](https://github.com/quantatier-apps/community/issues/new?template=01_problem_report.yml)

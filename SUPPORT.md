@@ -1,6 +1,6 @@
-<sub>[Home](README.md) · [How Workbench Works](docs/workbench/README.md#how-workbench-works) · [User Guides](docs/workbench/user_guide/README.md) · [Technical Articles](docs/workbench/engineering/README.md)</sub>
+<sub>[Home](README.md) / [Workbench documentation](docs/README.md) / Support</sub>
 
-# Support
+# Quanta Workbench support
 
 Use [GitHub Issues](https://github.com/quantatier-apps/community/issues/new/choose) for questions, problems and suggestions. We reply in the same issue.
 
@@ -14,7 +14,7 @@ If an import fails, include the sample filename and selected time zone. If you u
 
 ## Ask a usage question
 
-If the [product guide](GETTING_STARTED.md) leaves you unsure what to do next, choose **Problem Report**. A short question is enough. You can ask even if you are unsure whether something is a bug.
+If you get stuck while [setting up Workbench or running your first backtest](GETTING_STARTED.md), choose **Problem Report**. A short question is enough, even if you are unsure whether something is a bug.
 
 ## Report a problem or suggest an improvement
 
@@ -30,7 +30,7 @@ Search [existing issues](https://github.com/quantatier-apps/community/issues) fi
 
 If something failed, include the product version, operating system, steps, expected result and what happened instead. Quote the error message if it is safe to share.
 
-If a workflow uses both Darwin and Cloud, include both versions when available. Say which steps succeeded and where the behavior changed.
+For a backtest, mention the example you followed, the date range and the first result that differed. If you can reproduce the problem with a [practice file](DOWNLOADS.md#workbench), include its filename.
 
 ## Share a safe example
 
@@ -48,7 +48,7 @@ You do not need to upload a proprietary strategy or an unredacted log to ask for
 
 ## Product updates and business inquiries
 
-Follow [Announcements](https://github.com/quantatier-apps/community/discussions/categories/announcements) for official product updates and compatibility notes.
+See [Product News & Updates](https://github.com/quantatier-apps/community/discussions/31) for Workbench preview availability and guide changes.
 
 For custom development, integration, or confidential business inquiries, use the contact listed under [Business Inquiries](README.md#business-inquiries).
 
