@@ -34,36 +34,11 @@ You can [run the first Workbench exercise](docs/workbench/user_guide/one_fill.md
 
 Included with Darwin.
 
-#### [Backtest Pro](https://github.com/quantatier-apps/community/releases/download/backtest-pro-v0.5.2/quantadarwin_ctabacktester_plus-0.5.2-cp310-cp310-macosx_15_0_arm64.whl)
+#### Backtest Pro
 
-Optional app · 0.5.2 · Wheel · [SHA-256](https://github.com/quantatier-apps/community/releases/download/backtest-pro-v0.5.2/quantadarwin_ctabacktester_plus-0.5.2-cp310-cp310-macosx_15_0_arm64.whl.sha256) · [Release notes](https://github.com/quantatier-apps/community/releases/tag/backtest-pro-v0.5.2)
+<a id="install-backtest-pro"></a>
 
-##### Install Backtest Pro
-
-Requires **Darwin 0.21.5 or 0.21.4**, an Apple Silicon Mac, and **macOS 15 or later**. Darwin supplies the runtime dependencies, including `psutil`.
-
-**Darwin 0.21.5** · Download the wheel and its SHA-256 file. After verifying the download, open **Application center → Install from File** and select the `.whl`. Darwin installs it into its own Python environment and refreshes the app list.
-
-<details>
-<summary>Terminal installation for Darwin 0.21.4</summary>
-
-1. Install Darwin 0.21.4 and open it once to update its local Python environment. Quit Darwin.
-2. Save the wheel and its SHA-256 file from the links above into Downloads.
-3. Run these commands in Terminal:
-
-```bash
-cd "$HOME/Downloads" &&
-shasum -a 256 -c quantadarwin_ctabacktester_plus-0.5.2-cp310-cp310-macosx_15_0_arm64.whl.sha256 &&
-"$HOME/Library/Application Support/QuantaDarwin Preview/runtime/bin/python3.10" \
-  -I -B -m pip --isolated install --no-index --only-binary=:all: \
-  ./quantadarwin_ctabacktester_plus-0.5.2-cp310-cp310-macosx_15_0_arm64.whl &&
-"$HOME/Library/Application Support/QuantaDarwin Preview/runtime/bin/python3.10" \
-  -I -B -m pip --isolated check
-```
-
-</details>
-
-In Darwin, choose **Application center → Backtest Pro → Enable**. An active Cloud connection and a valid Backtest Pro entitlement are required. Opening Backtest Pro takes you to Cloud Tasks.
+**Public downloads of Backtest Pro are temporarily paused.** Existing Darwin users can still read the [Backtest Pro guide](docs/darwin/cta-backtester-plus.md).
 
 ## Release history and help
 
