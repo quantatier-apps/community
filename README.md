@@ -24,6 +24,18 @@
   <a href="docs/workbench/user_guide/backtests/run_range.md#long-run">Reproduce this report</a>
 </p>
 
+## Solution Overview
+
+The green area shows where Workbench fits into the research process. Import historical prices, test a strategy and export trades and daily results for review.
+
+[![Research workflow showing how Workbench connects historical prices, strategy testing and performance review, with the trading desk and broker outside the desktop application.](docs/workbench/research_workflow.png)](https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/research_workflow.png)
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/research_workflow.png">View full diagram</a> &nbsp;·&nbsp;
+  <a href="docs/workbench/README.md#how-workbench-works">How Workbench Works</a><br>
+  <sub>Illustration by xiang chen</sub>
+</p>
+
 <a id="getting-started"></a>
 <a id="start-with-workbench"></a>
 <a id="start-here"></a>
