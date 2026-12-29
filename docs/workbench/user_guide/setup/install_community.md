@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Installation & Setup](../README.md#installation-and-setup)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Installation & Setup](../README.md#installation-and-setup)</sub>
 
 # U [Installation & Setup] Install Quanta Workbench Community on Ubuntu
 
@@ -81,6 +81,6 @@ An empty inventory and an empty strategy selector are expected on a new profile.
 
 **Next → [Run your first backtest](../one_fill.md)**
 
-[All chapters](../README.md#all-chapters) · [Installation & Setup](../README.md#installation-and-setup) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Find your files](workspace_files.md)

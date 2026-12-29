@@ -1,3 +1,5 @@
+<sub>[Home](README.md) · [How Workbench Works](docs/workbench/README.md#how-workbench-works) · [User Guides](docs/workbench/user_guide/README.md) · [Technical Articles](docs/workbench/engineering/README.md)</sub>
+
 # Contributing
 
 You can help improve Quantatier's community resources by asking clear questions, sharing reproducible problems, correcting documentation, and contributing to discussions.

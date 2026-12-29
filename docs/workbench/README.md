@@ -4,27 +4,66 @@
 
 <h1 align="center">Quanta Workbench Community</h1>
 
-<p align="center">Backtest a Python strategy on your desktop. Follow a signal from the price chart to the daily result.</p>
+[Home](../../README.md) · [Get Started](#get-started) · [User Guides](user_guide/README.md) · [Technical Articles](engineering/README.md) · [Issues](https://github.com/quantatier-apps/community/issues/new/choose)
+
+## How Workbench Works
+
+Workbench combines a local price history with a Python strategy and your trading assumptions. It simulates trades and produces a daily report. You can trace a result back to the prices and rules that produced it.
+
+[![Historical prices enter the local research workflow. Researchers share results for review with a separate trading desk.](research_workflow.png)](research_workflow.png)
+
+<sub>[Open the full diagram](research_workflow.png) · Illustration by xiang chen</sub>
+
+In the green area, you import a price CSV, run a backtest and export trades and daily results for review. The trading desk and broker use separate systems. Community 0.1.12 has no live trading connection.
+
+### Research workflow
+
+Start with a question you can test. Fix the data and the rule, record a baseline, then change one assumption. Compare individual trades before you compare total profit and loss.
+
+**What happens if slippage doubles?** Write down your prediction and follow one trade through both runs. The example uses 75 synthetic one-minute bars for `demo01.LOCAL`.
+
+| Step | What to check in Workbench |
+| --- | --- |
+| [Check the prices](user_guide/one_fill.md#check-the-data-before-running) | In Data Manager, verify the symbol, time zone and 75 rows for 9 January 2026. |
+| [Define the rule](user_guide/one_fill.md#load-the-strategy) | Buy two contracts when the completed 15-minute close is at least three points above the average of the last two completed 30-minute closes. |
+| [Run the baseline](user_guide/one_fill.md#run-the-baseline) | In Backtest Manager, set the multiplier to 10, commission to 0.0001 and slippage to 1. Record the settings. |
+| [Trace the fill](user_guide/one_fill.md#explain-the-fill) | The 09:59 close of 108 is four points above the average of 104. The buy limit is 108. The next minute opens at 107 and the simulated order fills there. |
+| [Check the report](user_guide/reports/reconcile_fill.md) | Match the fill to the closing position of two. [Save the trades and daily results](user_guide/reports/save_report.md) before the next run. |
+| [Change one setting](user_guide/one_fill.md#keep-the-evidence-and-change-one-number) | Increase slippage to 2. Compare the two trade rows before comparing net profit and loss. |
+
+#### Same fill, different costs
+
+| From the exports | Baseline | Second run |
+| --- | ---: | ---: |
+| Buy at 10:00 | 2 at 107 | 2 at 107 |
+| Gross P&L at the last close of 105 | −40.000 | −40.000 |
+| Commission | 0.214 | 0.214 |
+| Slippage cost | 20.000 | 40.000 |
+| **Net P&L** | **−60.214** | **−80.214** |
+
+One extra point costs **1 × 2 contracts × 10 = 20**. In this example Workbench accounts for slippage separately, so the fill stays at 107. If your trade changes, [compare the inputs](user_guide/answers/compare_runs.md) before attributing the difference to slippage.
+
+Restore slippage to 1 and check that the original trade and net P&L return. Keep the [run record](user_guide/research/run_record.md) so another reader can [check the results independently](user_guide/research/research_review.md). Then [try the same method with commission](user_guide/research/repeat_run.md).
 
 ## Get started
 
-**[Workbench Documentation →](user_guide/README.md)** · [Install Community](user_guide/setup/install_community.md) · [Request an invitation](#early-access)
+Community 0.1.12 is an invitation-only preview for Ubuntu 22.04 LTS on amd64. [Request an invitation](#early-access) or [install Community](user_guide/setup/install_community.md) if you have the package.
 
-[Run your first backtest with 75 one-minute bars](user_guide/one_fill.md). The guide includes a Python strategy and fictional prices. Import the CSV, run one day and find a single simulated buy of two contracts at 107. You can complete the exercise offline once you have the files.
+**[Run your first backtest with 75 one-minute bars](user_guide/one_fill.md)**. The guide includes a Python strategy and fictional prices. Once you have both files, you can complete the exercise offline.
 
-Community 0.1.12 is an invitation-only preview for Ubuntu 22.04 LTS on amd64. You can [work through the numbers](user_guide/one_fill.md#explain-the-fill) while you wait.
+<details>
+<summary>Compare the example with the Trades tab</summary>
 
 [![The completed backtest shows a buy of two contracts at 107 in Trades.](user_guide/screens/practice_trade.png)](user_guide/one_fill.md#explain-the-fill)
 
-## Research workflow
-
-**Why does the same trade cost 20 more on the second run?** With two contracts and a multiplier of ten, one extra point of slippage costs 2 × 10 × 1. The fill stays at 107. Daily net P&L moves from −60.214 to −80.214.
-
-[Save the first report](user_guide/reports/save_report.md) before you [change slippage](user_guide/one_fill.md#keep-the-evidence-and-change-one-number). If the trade itself changes, [compare the inputs](user_guide/answers/compare_runs.md).
+</details>
 
 ## Reading series
 
-Pick a task in the **[U · User Guides](user_guide/README.md)**. Each guide tells you what to check on screen.
+[U · User Guides](user_guide/README.md) · [Guide changes](guide_changes.md)
+
+<details>
+<summary>Find a guide by question</summary>
 
 | Your next question | Where to start |
 | --- | --- |
@@ -36,16 +75,12 @@ Pick a task in the **[U · User Guides](user_guide/README.md)**. Each guide tell
 | How do I measure a drawdown? | [Run five days](user_guide/backtests/run_range.md#five-days), [Check the figures](user_guide/reports/read_metrics.md) and [Find the recovery](user_guide/charts/drawdown_path.md) |
 | Could someone repeat my result? | [Record the inputs](user_guide/research/run_record.md) and [Ask another reader to check](user_guide/research/research_review.md) |
 
-[U · User Guides](user_guide/README.md) · [See what changed in the guides](guide_changes.md)
-
-[![Historical prices enter the local research workflow. Researchers share results for review with a separate trading desk.](research_workflow.png)](research_workflow.png)
-
-<sub>Illustration by xiang chen. The trading desk uses separate systems. This preview has no broker gateway or live trading.</sub>
+</details>
 
 <a id="strategy-essentials"></a>
 <a id="technical-reference"></a>
 
-## Further reading
+### Further reading
 
 [T · Technical Articles](engineering/README.md) explore trade costs, strategy code and timing. For a specific calculation, [look up bar boundaries or trading days](technical_reference/README.md).
 
@@ -91,4 +126,4 @@ xiang chen, *Quanta Workbench Community*, Quantatier, 2026.
 
 ---
 
-[← All Quantatier products](../../README.md#products)
+[Home](../../README.md) · [Products](../../README.md#products) · [Back to the diagram](#how-workbench-works)

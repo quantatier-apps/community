@@ -1,4 +1,4 @@
-<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [Market Data](README.md#market-data)</sub>
+<sub>[Home](../../../README.md) / [Workbench](../README.md) / [User Guides](README.md) / [Market Data](README.md#market-data)</sub>
 
 <a id="download-one-minute-stock-bars-from-alpaca"></a>
 
@@ -39,6 +39,6 @@ This short sample checks the import. The first strategy needs two completed half
 
 **Next → [Import and verify your CSV](data_to_bars.md)**
 
-[All chapters](README.md#all-chapters) · [Market Data](README.md#market-data) · [Start here](README.md)
+<sub>[All chapters](README.md#all-chapters)</sub>
 
 Related guides · [Choose a data source](provider_setup.md) · [Historical Market Data](../data/README.md)

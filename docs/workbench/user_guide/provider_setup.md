@@ -1,4 +1,4 @@
-<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [Market Data](README.md#market-data)</sub>
+<sub>[Home](../../../README.md) / [Workbench](../README.md) / [User Guides](README.md) / [Market Data](README.md#market-data)</sub>
 
 # Choose your market data
 
@@ -33,4 +33,4 @@ Use these short samples to check prices and dates. To reproduce the first simula
 
 [See the CSV template and import steps](data_to_bars.md) · [Try the 75-bar practice file](one_fill.md)
 
-[All chapters](README.md#all-chapters) · [Start here](README.md)
+<sub>[All chapters](README.md#all-chapters)</sub>

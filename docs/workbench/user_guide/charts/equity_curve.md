@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Charts](../README.md#charts-and-visualization)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Charts](../README.md#charts-and-visualization)</sub>
 
 # U [Charts] Trace Equity Changes on Days Without Trades
 
@@ -35,6 +35,6 @@ On your own chart, start with the same two rows. If Wednesday also had fills, ch
 
 **Next → [Follow the recovery](drawdown_path.md)**
 
-[All chapters](../README.md#all-chapters) · [Charts](../README.md#charts-and-visualization) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Check the figures](../reports/read_metrics.md)

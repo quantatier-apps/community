@@ -1,3 +1,5 @@
+<sub>[Home](README.md) · [How Workbench Works](docs/workbench/README.md#how-workbench-works) · [User Guides](docs/workbench/user_guide/README.md) · [Technical Articles](docs/workbench/engineering/README.md)</sub>
+
 # Support
 
 Use [GitHub Issues](https://github.com/quantatier-apps/community/issues/new/choose) for questions, problems and suggestions. We reply in the same issue.

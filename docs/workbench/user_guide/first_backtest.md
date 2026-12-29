@@ -1,4 +1,4 @@
-<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [Getting Started](README.md#getting-started)</sub>
+<sub>[Home](../../../README.md) / [Workbench](../README.md) / [User Guides](README.md) / [Getting Started](README.md#getting-started)</sub>
 
 <a id="trace-a-simulated-fill-across-a-trading-break"></a>
 
@@ -106,6 +106,6 @@ The fill time, price and volume stay the same. Slippage is charged separately. T
 
 **Next → [Compare a rule change with a cost change](answers/compare_runs.md)**
 
-[All chapters](README.md#all-chapters) · [Getting Started](README.md#getting-started) · [Start here](README.md)
+<sub>[All chapters](README.md#all-chapters)</sub>
 
 Related guides · [Check your data](data_to_bars.md) · [Strategy Development](../engineering/README.md#writing-a-strategy) · [Check trade costs](https://github.com/quantatier-apps/community/discussions/22)

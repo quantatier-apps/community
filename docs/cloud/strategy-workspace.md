@@ -1,3 +1,5 @@
+<sub>[Home](../../README.md) / [Documentation](../README.md) / [Cloud](../../GETTING_STARTED.md#cloud-guides)</sub>
+
 # Strategy Workspace
 
 Part of **Quantatier · Cloud**

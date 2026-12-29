@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Troubleshooting](../README.md#workbench-answers)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Troubleshooting](../README.md#workbench-answers)</sub>
 
 <a id="i-opened-my-csv-where-are-the-rest-of-my-bars"></a>
 
@@ -32,6 +32,6 @@ For real prices, set **Source time zone** to the time zone of the file. If **Dat
 
 **Next → [Verify your import](../data_to_bars.md)**
 
-[All chapters](../README.md#all-chapters) · [Troubleshooting](../README.md#workbench-answers) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Resolve an empty strategy list](empty_strategy_list.md) · [Compare backtest results](compare_runs.md) · [Check a date across midnight](../../technical_reference/time_zones_and_trading_days.md)

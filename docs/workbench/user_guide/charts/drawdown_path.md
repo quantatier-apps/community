@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Charts](../README.md#charts-and-visualization)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Charts](../README.md#charts-and-visualization)</sub>
 
 # U [Charts] Identify Drawdown and Recovery Periods
 
@@ -37,6 +37,6 @@ Friday closed 40 above Tuesday's peak. The daily chart establishes which close r
 
 **Next → [Have a second reader check the five-day result](../research/research_review.md)**
 
-[All chapters](../README.md#all-chapters) · [Charts](../README.md#charts-and-visualization) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Trace a drop in equity](equity_curve.md) · [Plot a one-day fill in a spreadsheet](price_context.md)

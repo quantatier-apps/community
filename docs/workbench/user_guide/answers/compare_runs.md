@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Troubleshooting](../README.md#workbench-answers)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Troubleshooting](../README.md#workbench-answers)</sub>
 
 <a id="why-did-my-backtest-change"></a>
 
@@ -41,6 +41,6 @@ One day can reveal how a rule behaves. It is too little evidence to choose a thr
 
 **Next → [Check the position in the one-day example](../reports/reconcile_fill.md)**
 
-[All chapters](../README.md#all-chapters) · [Troubleshooting](../README.md#workbench-answers) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Locate imported bars](find_my_bars.md) · [How costs are calculated](https://github.com/quantatier-apps/community/discussions/22)

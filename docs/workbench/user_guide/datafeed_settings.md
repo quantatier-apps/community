@@ -1,4 +1,4 @@
-<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [Market Data](README.md#market-data)</sub>
+<sub>[Home](../../../README.md) / [Workbench](../README.md) / [User Guides](README.md) / [Market Data](README.md#market-data)</sub>
 
 # U [Market Data] Import CSV Files Without Configuring Datafeed
 
@@ -43,6 +43,6 @@ These short samples check that your import worked. For a complete backtest, [use
 
 **Next → [Check your imported bars](data_to_bars.md#3-check-the-stored-rows)**
 
-[All chapters](README.md#all-chapters) · [Market Data](README.md#market-data) · [Choose a source](provider_setup.md) · [Missing bars](answers/find_my_bars.md)
+<sub>[All chapters](README.md#all-chapters) · [Choose a source](provider_setup.md) · [Missing bars](answers/find_my_bars.md)</sub>
 
 Provider references · [Alpaca API keys](https://docs.alpaca.markets/us/docs/getting-started-with-alpaca-market-data) · [Massive authentication](https://massive.com/docs/rest/quickstart)

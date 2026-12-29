@@ -1,13 +1,13 @@
-<sub>[Quantatier](../../../README.md) / [Workbench Community](../README.md) / Documentation</sub>
+<sub>[Home](../../../README.md) / [Workbench](../README.md) / User Guides</sub>
 
 <a id="user-guide"></a>
 <a id="workbench-documentation"></a>
 
 # U · User Guides
 
-Community 0.1.12 · Ubuntu desktop preview · [Request access](../README.md#early-access)
+Community 0.1.12 · Ubuntu desktop preview · [Request access](../README.md#early-access) · [How Workbench Works](../README.md#how-workbench-works)
 
-[Browse all 9 chapters](#all-chapters) · [Find a task](#choose-your-next-task) · [Get help](#workbench-answers)
+[First backtest](#start-here) · [All chapters](#all-chapters) · [Find a task](#choose-your-next-task) · [Troubleshooting](#workbench-answers)
 
 ## Start here
 
@@ -322,4 +322,4 @@ If the problem persists, [get help with Workbench](../../../SUPPORT.md#workbench
 
 ---
 
-[Troubleshooting](#workbench-answers) · [First backtest](one_fill.md) · [Back to the product overview](../README.md)
+[All chapters](#all-chapters) · [Technical Articles](../engineering/README.md) · [Issues](https://github.com/quantatier-apps/community/issues/new/choose)

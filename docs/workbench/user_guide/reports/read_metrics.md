@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Reports](../README.md#reading-reports)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Reports](../README.md#reading-reports)</sub>
 
 # U [Reports] Verify Net Return and Maximum Drawdown
 
@@ -34,6 +34,6 @@ This exercise gives five daily returns. The [75-bar baseline](../one_fill.md) gi
 
 **Next → [Trace the loss on Wednesday](../charts/equity_curve.md)**
 
-[All chapters](../README.md#all-chapters) · [Reports](../README.md#reading-reports) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Save both tables](save_report.md)

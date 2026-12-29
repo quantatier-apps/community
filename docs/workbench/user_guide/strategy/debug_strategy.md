@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Strategy Development](../README.md#strategy-development)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Strategy Development](../README.md#strategy-development)</sub>
 
 # U [Strategy Development] Troubleshoot a Strategy with No Fills
 
@@ -29,7 +29,7 @@ Change one thing, reopen Workbench after a Python edit and repeat the same run. 
 
 **Next → [Set the backtest range](../backtests/run_range.md)**
 
-[All chapters](../README.md#all-chapters) · [Strategy Development](../README.md#strategy-development) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Test the threshold](entry_check.md)
 

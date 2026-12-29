@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Strategy Development](../README.md#strategy-development)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Strategy Development](../README.md#strategy-development)</sub>
 
 # U [Strategy Development] Test Entry Conditions at the Threshold
 
@@ -31,7 +31,7 @@ If four also gives no fills, look closely at the comparison. With `>`, a differe
 
 **Next → [Investigate a missing fill](debug_strategy.md)**
 
-[All chapters](../README.md#all-chapters) · [Strategy Development](../README.md#strategy-development) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Make a copy](strategy_copy.md)
 

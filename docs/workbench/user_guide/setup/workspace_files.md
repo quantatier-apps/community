@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Installation & Setup](../README.md#installation-and-setup)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Installation & Setup](../README.md#installation-and-setup)</sub>
 
 # U [Installation & Setup] Locate Strategies, Market Data and Exported Results
 
@@ -27,6 +27,6 @@ If only one check fails, investigate that part first. [Locate a missing strategy
 
 **Next → [Make a working copy](../strategy/strategy_copy.md)**
 
-[All chapters](../README.md#all-chapters) · [Installation & Setup](../README.md#installation-and-setup) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Check an upgrade](upgrade_check.md)

@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Backtesting](../README.md#running-backtests)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Backtesting](../README.md#running-backtests)</sub>
 
 # U [Backtesting] Verify the Settings Used in a Completed Backtest
 
@@ -29,6 +29,6 @@ If you see five dates, check for the five-day `demo05` exercise. If you see a co
 
 **Next → [Check the one-day example](../reports/reconcile_fill.md)**
 
-[All chapters](../README.md#all-chapters) · [Backtesting](../README.md#running-backtests) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Enter trading costs](cost_inputs.md)

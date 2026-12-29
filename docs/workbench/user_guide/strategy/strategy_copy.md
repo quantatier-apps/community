@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Strategy Development](../README.md#strategy-development)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Strategy Development](../README.md#strategy-development)</sub>
 
 # U [Strategy Development] Create a Working Copy of a Python Strategy
 
@@ -29,7 +29,7 @@ Expect one opening buy of two contracts at 107 at 10:00. Save the experiment’s
 
 **Next → [Test the entry threshold](entry_check.md)**
 
-[All chapters](../README.md#all-chapters) · [Strategy Development](../README.md#strategy-development) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Check the baseline](../one_fill.md)
 

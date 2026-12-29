@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Reports](../README.md#reading-reports)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Reports](../README.md#reading-reports)</sub>
 
 # U [Reports] Reconcile Simulated Fills and Closing Positions
 
@@ -36,6 +36,6 @@ If your closing position is zero, check for a closing trade and confirm both fil
 
 **Next → [Plot the fill against minute prices](../charts/price_context.md)**
 
-[All chapters](../README.md#all-chapters) · [Reports](../README.md#reading-reports) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Run five days to verify net return and drawdown](../backtests/run_range.md#five-days)

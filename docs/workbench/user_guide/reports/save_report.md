@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Reports](../README.md#reading-reports)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Reports](../README.md#reading-reports)</sub>
 
 # U [Reports] Export Trades and Daily Results and Record Backtest Settings
 
@@ -44,4 +44,4 @@ The first two runs have identical trade rows. Check the slippage column in the d
 
 Using the five-day example? [Check net return and maximum drawdown](read_metrics.md).
 
-[All chapters](../README.md#all-chapters) · [Reports](../README.md#reading-reports) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>

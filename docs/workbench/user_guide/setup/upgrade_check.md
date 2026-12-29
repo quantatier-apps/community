@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Installation & Setup](../README.md#installation-and-setup)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Installation & Setup](../README.md#installation-and-setup)</sub>
 
 # U [Installation & Setup] Back Up Your Workspace and Verify an Upgrade
 
@@ -28,6 +28,6 @@ If a check fails, preserve both results. Record the earliest difference before c
 
 **Next → [Make a working copy](../strategy/strategy_copy.md)**
 
-[All chapters](../README.md#all-chapters) · [Installation & Setup](../README.md#installation-and-setup) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Locate your files](workspace_files.md)

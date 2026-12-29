@@ -1,4 +1,4 @@
-<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [Getting Started](README.md#getting-started)</sub>
+<sub>[Home](../../../README.md) / [Workbench](../README.md) / [User Guides](README.md) / [Getting Started](README.md#getting-started)</sub>
 
 <a id="your-first-backtest-with-75-one-minute-bars"></a>
 
@@ -164,6 +164,6 @@ Use the files in `slippage_1` to [check the position](reports/reconcile_fill.md)
 
 **Next → [Check the exports from both runs](reports/save_report.md)**
 
-[All chapters](README.md#all-chapters) · [Getting Started](README.md#getting-started) · [Start here](README.md)
+<sub>[All chapters](README.md#all-chapters)</sub>
 
 Related guides · [Locate your files after reopening](setup/workspace_files.md) · [Check your own data](data_to_bars.md) · [Try five days](backtests/run_range.md#five-days) · [Compare backtest results](answers/compare_runs.md)

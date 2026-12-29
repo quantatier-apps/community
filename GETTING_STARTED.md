@@ -1,10 +1,10 @@
+<sub>[Home](README.md) · [How Workbench Works](docs/workbench/README.md#how-workbench-works) · [User Guides](docs/workbench/user_guide/README.md) · [Technical Articles](docs/workbench/engineering/README.md)</sub>
+
 # Getting Started
 
-Use this community to find product information, follow updates, and get help with Quantatier products.
+[Workbench](#start-with-quanta-workbench) · [Darwin](#start-with-darwin) · [Cloud](#cloud-guides) · [Get help](#if-you-get-stuck)
 
 ## Start with Quanta Workbench
-
-**[Workbench Documentation →](docs/workbench/user_guide/README.md)**
 
 **[Run your first backtest](docs/workbench/user_guide/one_fill.md)** includes a Python strategy and 75 fictional prices. The exercise needs no data account.
 
@@ -15,7 +15,7 @@ Use this community to find product information, follow updates, and get help wit
 
 Next, [run five days](docs/workbench/user_guide/backtests/run_range.md#five-days), [check your own CSV](docs/workbench/user_guide/data_to_bars.md) or [choose a free data source](docs/workbench/user_guide/provider_setup.md).
 
-[Troubleshooting](docs/workbench/user_guide/README.md#workbench-answers) · [Workbench overview](docs/workbench/README.md)
+[Troubleshooting](docs/workbench/user_guide/README.md#workbench-answers) · [Workbench overview](docs/workbench/README.md) · [Technical Articles](docs/workbench/engineering/README.md)
 
 ## Start with Darwin
 

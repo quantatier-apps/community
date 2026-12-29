@@ -1,4 +1,8 @@
+<sub>[Home](README.md) · [How Workbench Works](docs/workbench/README.md#how-workbench-works) · [User Guides](docs/workbench/user_guide/README.md) · [Technical Articles](docs/workbench/engineering/README.md)</sub>
+
 # Downloads
+
+[Workbench preview and practice files](#workbench) · [Darwin installer](#darwin)
 
 ## Workbench
 

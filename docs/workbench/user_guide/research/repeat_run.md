@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Research Workflow](../README.md#research-workflow)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Research Workflow](../README.md#research-workflow)</sub>
 
 # U [Research Workflow] Repeat a Baseline Backtest After Changing Commission
 
@@ -32,6 +32,6 @@ A strategy that uses costs in its entry rule can behave differently. Limit your 
 
 **Next → [Try a five-day check with a second reader](research_review.md)**
 
-[All chapters](../README.md#all-chapters) · [Research Workflow](../README.md#research-workflow) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Record the test](run_record.md)

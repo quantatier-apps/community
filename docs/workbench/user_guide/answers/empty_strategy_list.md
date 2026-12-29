@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Troubleshooting](../README.md#workbench-answers)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Troubleshooting](../README.md#workbench-answers)</sub>
 
 <a id="why-is-my-strategy-list-empty"></a>
 
@@ -24,6 +24,6 @@ Looking for **DoubleMaStrategy** from the older screenshots? That exercise requi
 
 **Next → [Resume the exercise and check your data](../one_fill.md#check-the-data-before-running)**
 
-[All chapters](../README.md#all-chapters) · [Troubleshooting](../README.md#workbench-answers) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Related guides · [Locate imported bars](find_my_bars.md) · [Get help](../../../../SUPPORT.md#workbench-preview)

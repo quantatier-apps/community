@@ -1,4 +1,4 @@
-<sub>[Workbench Documentation](../README.md) / [Backtesting](../README.md#running-backtests)</sub>
+<sub>[Home](../../../../README.md) / [Workbench](../../README.md) / [User Guides](../README.md) / [Backtesting](../README.md#running-backtests)</sub>
 
 # U [Backtesting] Set the Contract, Bar Interval and Date Range
 
@@ -84,7 +84,7 @@ The report rounds ending equity to **1,003,876.01**. The daily CSV keeps the ext
 
 **Next → [Save the report before another run](../reports/save_report.md)**
 
-[All chapters](../README.md#all-chapters) · [Backtesting](../README.md#running-backtests) · [Start here](../README.md)
+<sub>[All chapters](../README.md#all-chapters)</sub>
 
 Using the single-day example? [Check trading costs](cost_inputs.md)
 

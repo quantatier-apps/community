@@ -1,4 +1,4 @@
-<sub>[Workbench Community](../README.md) / [Documentation](README.md) / [Getting Started](README.md#getting-started)</sub>
+<sub>[Home](../../../README.md) / [Workbench](../README.md) / [User Guides](README.md) / [Getting Started](README.md#getting-started)</sub>
 
 <a id="check-your-data-before-the-first-backtest"></a>
 
@@ -96,7 +96,7 @@ Community 0.1.12 has no built-in connection to Massive or Alpaca. [Get daily or 
 
 **Next → [Check the settings for your next run](backtests/run_checks.md)**
 
-[All chapters](README.md#all-chapters) · [Getting Started](README.md#getting-started) · [Start here](README.md)
+<sub>[All chapters](README.md#all-chapters)</sub>
 
 Related guides · [Optional historical case](first_backtest.md) · [Locate imported bars](answers/find_my_bars.md) · [Get help with an import](../../../SUPPORT.md#workbench-preview)
 
