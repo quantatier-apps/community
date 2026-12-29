@@ -1,18 +1,28 @@
+<a id="quanta-workbench-community"></a>
+<h1 align="center">
+  <img src="../../assets/quantatier-header-q-corner-v1.1r2.png" alt="" width="80"><br>
+  Quanta Workbench Community
+</h1>
+
 <p align="center">
-  <img src="../../assets/quantatier-header-q-corner-v1.1r2.png" alt="Quantatier" width="58">
+  <a href="../../README.md">Home</a> &nbsp;·&nbsp;
+  <strong><a href="#get-started">Get Started</a></strong> &nbsp;·&nbsp;
+  <a href="user_guide/README.md">User Guides</a> &nbsp;·&nbsp;
+  <a href="engineering/README.md">Technical Articles</a> &nbsp;·&nbsp;
+  <a href="https://github.com/quantatier-apps/community/issues/new/choose">Issues</a>
 </p>
-
-<h1 align="center">Quanta Workbench Community</h1>
-
-[Home](../../README.md) · [Get Started](#get-started) · [User Guides](user_guide/README.md) · [Technical Articles](engineering/README.md) · [Issues](https://github.com/quantatier-apps/community/issues/new/choose)
 
 ## How Workbench Works
 
-Workbench combines a local price history with a Python strategy and your trading assumptions. It simulates trades and produces a daily report. You can trace a result back to the prices and rules that produced it.
+Follow a trading idea from historical prices to simulated fills, daily results and an independent review.
 
-[![Historical prices enter the local research workflow. Researchers share results for review with a separate trading desk.](research_workflow.png)](research_workflow.png)
+[![The green area shows the local Workbench workflow, with the data source, reviewers and trading desk outside it.](research_workflow.png)](https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/research_workflow.png)
 
-<sub>[Open the full diagram](research_workflow.png) · Illustration by xiang chen</sub>
+<p align="center">
+  <a href="https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/research_workflow.png">View full diagram</a> &nbsp;·&nbsp;
+  <a href="#research-workflow">Worked example</a><br>
+  <sub>Illustration by xiang chen</sub>
+</p>
 
 In the green area, you import a price CSV, run a backtest and export trades and daily results for review. The trading desk and broker use separate systems. Community 0.1.12 has no live trading connection.
 
@@ -54,7 +64,9 @@ Community 0.1.12 is an invitation-only preview for Ubuntu 22.04 LTS on amd64. [R
 <details>
 <summary>Compare the example with the Trades tab</summary>
 
-[![The completed backtest shows a buy of two contracts at 107 in Trades.](user_guide/screens/practice_trade.png)](user_guide/one_fill.md#explain-the-fill)
+[![The completed backtest shows a buy of two contracts at 107 in Trades.](user_guide/screens/practice_trade.png)](https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/user_guide/screens/practice_trade.png)
+
+[View full size](https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/user_guide/screens/practice_trade.png) · [Explain the fill](user_guide/one_fill.md#explain-the-fill)
 
 </details>
 

@@ -1,12 +1,28 @@
+<a id="quanta-workbench-community"></a>
+<h1 align="center">
+  <img src="assets/quantatier-header-q-corner-v1.1r2.png" alt="" width="80"><br>
+  Quanta Workbench Community
+</h1>
+
 <p align="center">
-  <img src="assets/quantatier-header-q-corner-v1.1r2.png" alt="Quantatier" width="58">
+  Backtest Python strategies on your desktop. See how costs change your results.
 </p>
 
-# Quanta Workbench Community
+<p align="center">
+  <strong><a href="docs/workbench/user_guide/README.md#start-here">Get&nbsp;Started</a></strong> &nbsp;·&nbsp;
+  <a href="docs/workbench/README.md#how-workbench-works">How&nbsp;Workbench&nbsp;Works</a> &nbsp;·&nbsp;
+  <a href="https://github.com/quantatier-apps/community/discussions/1">User&nbsp;Guides</a> &nbsp;·&nbsp;
+  <a href="https://github.com/quantatier-apps/community/discussions/11">Technical&nbsp;Articles</a> &nbsp;·&nbsp;
+  <a href="https://github.com/quantatier-apps/community/issues/new/choose">Issues</a>
+</p>
 
-Backtest a Python strategy on your desktop. Trace each trade from signal to net profit or loss.
+[![Quanta Workbench on Ubuntu showing the strategy settings, equity and drawdown curves, monthly returns and trading costs for 1,000 simulated sessions.](docs/workbench/user_guide/screens/long_report.png)](https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/user_guide/screens/long_report.png)
 
-**[Get Started](docs/workbench/user_guide/README.md#start-here)** · [How Workbench Works](docs/workbench/README.md#how-workbench-works) · [User Guides](https://github.com/quantatier-apps/community/discussions/1) · [Technical Articles](https://github.com/quantatier-apps/community/discussions/11) · [Issues](https://github.com/quantatier-apps/community/issues/new/choose)
+<p align="center">
+  <strong>1,000 sessions</strong> · 400,000 synthetic bars<br>
+  <a href="https://raw.githubusercontent.com/quantatier-apps/community/main/docs/workbench/user_guide/screens/long_report.png">View full size</a> &nbsp;·&nbsp;
+  <a href="docs/workbench/user_guide/backtests/run_range.md#long-run">Reproduce this report</a>
+</p>
 
 <a id="getting-started"></a>
 <a id="start-with-workbench"></a>
@@ -14,18 +30,15 @@ Backtest a Python strategy on your desktop. Trace each trade from signal to net 
 
 ## Your first backtest
 
-**Community preview** · Ubuntu 22.04 LTS · amd64 · [Request an invitation](docs/workbench/README.md#early-access)
+**Ubuntu 22.04 LTS** (amd64) · [Request&nbsp;access](docs/workbench/README.md#early-access)
 
-1. [Install Workbench](docs/workbench/user_guide/setup/install_community.md) with the [Ubuntu Terminal commands](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal).
-2. [Run the sample strategy](docs/workbench/user_guide/one_fill.md) on 75 synthetic minute bars. Look for one buy of two contracts at 107.
-3. [Save the results](docs/workbench/user_guide/reports/save_report.md) and check what changes when you increase slippage by one point.
+The first exercise includes a Python strategy and 75 synthetic one-minute bars. You can run it without writing code or signing up for market data.
 
-<p align="center">
-  <a href="docs/workbench/user_guide/backtests/run_range.md#five-days"><img src="docs/workbench/user_guide/screens/five_day_report.png" width="640" alt="Workbench report showing the equity curve, drawdown and recovery over five simulated trading days"></a><br>
-  <em>Sample report from the <a href="docs/workbench/user_guide/backtests/run_range.md#five-days">five-day exercise</a>.</em>
-</p>
+| [Install](docs/workbench/user_guide/setup/install_community.md) | [Backtest](docs/workbench/user_guide/one_fill.md) | [Export](docs/workbench/user_guide/reports/save_report.md) |
+| --- | --- | --- |
+| Install the `.deb` with the [Terminal commands](docs/workbench/user_guide/setup/install_community.md#install-the-deb-in-terminal). | Check that two contracts fill at 107. | Save trades and daily results as CSV files. |
 
-Try [five trading days](docs/workbench/user_guide/backtests/run_range.md#five-days) to trace a drawdown or [400,000 minute bars](docs/workbench/user_guide/backtests/run_range.md#long-run) for a longer test. All three files use synthetic prices on the **LOCAL** exchange. You can run them without a market data account.
+Double the slippage and check why the loss increases by 20. Then try the [five-day exercise](docs/workbench/user_guide/backtests/run_range.md#five-days) and compare your drawdown with the [five-day report](docs/workbench/user_guide/screens/five_day_report.png). All three exercises use synthetic prices on the **LOCAL** exchange.
 
 <a id="community-guides"></a>
 <a id="workbench-documentation"></a>
@@ -33,8 +46,10 @@ Try [five trading days](docs/workbench/user_guide/backtests/run_range.md#five-da
 
 ## Documentation
 
-- **[U · User Guides](docs/workbench/user_guide/README.md)** — Import data, run a strategy and verify a report.
-- **[T · Technical Articles](docs/workbench/engineering/README.md)** — Explore bar timing, order handling and trading costs.
+| [U · User Guides](https://github.com/quantatier-apps/community/discussions/1) | [T · Technical Articles](https://github.com/quantatier-apps/community/discussions/11) |
+| --- | --- |
+| Import prices, test a rule, read the report and repeat a study with the same inputs. | Investigate bar timing, order execution and how a backtest accounts for costs. |
+| [Browse by task →](docs/workbench/user_guide/README.md) | [Browse by topic →](docs/workbench/engineering/README.md) |
 
 <a id="quick-reference"></a>
 
